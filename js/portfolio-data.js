@@ -1,170 +1,746 @@
-/* ==========================================================================
-   MIDNIGHT SUN STUDIOS — PORTFOLIO DATA REPOSITORY
-   Multidisciplinary filmmaking portfolio inspired by Raaj Dhoundiyal
-   ========================================================================== */
-
-const portfolioProjects = [
+/* ==========================================================================\n   MIDNIGHT SUN STUDIOS — OFFICIAL WORKS PORTFOLIO REPOSITORY\n   Curated from official productions (Films, Sports, Songs, Commercials, Digital, Political)\n   ========================================================================== */\n\nconst portfolioProjects = [
   {
-    id: "solitary-horizon",
-    title: "Solitary Horizon",
-    tagline: "A haunting visual narrative set across the misty ridges of the Himalayas.",
-    category: ["direction", "cinematography", "color-grading"],
-    roles: ["Direction", "Cinematography", "Lead Colorist", "Screenplay"],
-    client: "Midnight Sun Originals & Indie Wave",
-    year: "2025",
-    duration: "19 min 40 sec",
-    laurels: "Winner — Best Cinematic Vision, Pune Independent Shorts 2025",
-    coverImage: "https://images.unsplash.com/photo-1518709268805-4e9042af9f23?q=80&w=1200&auto=format&fit=crop",
-    fallbackCover: "linear-gradient(135deg, #111827 0%, #1e1b4b 50%, #451a03 100%)",
-    synopsis: "Shot on location in remote Himalayan hamlets, 'Solitary Horizon' chronicles an aging cartographer who traverses untouched alpine ridges to map trails that exist only in memories. The visual palette blends natural fog, anamorphic lens flares, and calibrated golden hour tonalities to invoke deep existential nostalgia.",
-    technicalSpecs: {
-      camera: "ARRI Alexa Mini LF & Cooke Anamorphic /i Full Frame Plus",
-      aspectRatio: "2.39:1 CinemaScope",
-      grade: "DaVinci Resolve Studio 19 • ACEScc • P3-DCI Theatrical",
-      sound: "Dolby Atmos 7.1.4 Immersive Audio"
-    },
-    gallery: [
-      "https://images.unsplash.com/photo-1506744038136-46273834b3fb?q=80&w=800&auto=format&fit=crop",
-      "https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?q=80&w=800&auto=format&fit=crop",
-      "https://images.unsplash.com/photo-1534447677768-be436bb09401?q=80&w=800&auto=format&fit=crop"
+    "id": "dashavatar-theatrical-trailer",
+    "title": "Dashavatar \u2014 Official Trailer Cutdown",
+    "tagline": "High-octane dramatic trailer cutdown crafted for theatrical and digital release.",
+    "category": [
+      "films",
+      "editing"
     ],
-    videoEmbed: "https://www.youtube-nocookie.com/embed/dQw4w9WgXcQ?autoplay=0",
-    videoSample: "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/TearsOfSteel.mp4",
-    directorsNote: "Our mission was to let the mountain silences speak louder than dialogue. We filmed exclusively in natural morning twilight and candle-lit interiors, prioritizing organic optical texture over hyper-clean digital rendering."
+    "roles": [
+      "Lead Video Editor",
+      "Trailer Specialist",
+      "Sound Design"
+    ],
+    "client": "Theatrical Motion Picture",
+    "year": "2025",
+    "duration": "2 min 45 sec",
+    "laurels": "Official Theatrical Trailer Cutdown",
+    "youtubeId": "msTe090MuVM",
+    "coverImage": "https://img.youtube.com/vi/msTe090MuVM/hqdefault.jpg",
+    "fallbackCover": "linear-gradient(135deg, #111827 0%, #1e1b4b 50%, #451a03 100%)",
+    "synopsis": "A dynamic trailer edit engineered to amplify mystery, dramatic tension, and cinematic scale through kinetic sound synchronization and razor-sharp match-cuts.",
+    "technicalSpecs": {
+      "camera": "Theatrical Cinema Package",
+      "aspectRatio": "2.39:1 CinemaScope",
+      "grade": "DCI-P3 Theatrical Master",
+      "sound": "Dolby Atmos 5.1 / 7.1"
+    }
   },
   {
-    id: "echoes-of-echoes",
-    title: "Nocturne: City of Monoliths",
-    tagline: "High-octane neo-noir commercial film highlighting architectural precision and urban velocity.",
-    category: ["commercials", "cinematography", "editing"],
-    roles: ["Cinematography", "Lead Video Editor", "VFX Supervision"],
-    client: "Aura Hypercars & Lumina Design",
-    year: "2025",
-    duration: "2 min 15 sec",
-    laurels: "Official Selection — Berlin Commercial Film Festival 2025",
-    coverImage: "https://images.unsplash.com/photo-1509198397868-475647b2a1e5?q=80&w=1200&auto=format&fit=crop",
-    fallbackCover: "linear-gradient(135deg, #09090b 0%, #1e293b 50%, #0369a1 100%)",
-    synopsis: "A visceral journey through neon-drenched metropolis rainscapes, exploring reflections, aerodynamic silhouettes, and dynamic editorial rhythms. Built around precise match cuts, kinetic camera maneuvers, and custom optical halation.",
-    technicalSpecs: {
-      camera: "RED V-Raptor 8K VV & Atlas Orion Anamorphic Glass",
-      aspectRatio: "2.39:1 Anamorphic",
-      grade: "Custom Film Print Emulation (Kodak 2383 Inspired Curve)",
-      sound: "5.1 Surround Mastered at 24-bit 96kHz"
-    },
-    gallery: [
-      "https://images.unsplash.com/photo-1514565131-fce0801e5785?q=80&w=800&auto=format&fit=crop",
-      "https://images.unsplash.com/photo-1518709268805-4e9042af9f23?q=80&w=800&auto=format&fit=crop"
+    "id": "feature-trailer-cutdown",
+    "title": "Feature Film Dramatic Cutdown",
+    "tagline": "Narrative-driven promo edit balancing slow-burn intrigue with explosive sonic climaxes.",
+    "category": [
+      "films",
+      "editing"
     ],
-    videoSample: "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ElephantsDream.mp4",
-    directorsNote: "Every frame is timed to the heartbeat of synthetic percussion. The color grade pulls heavy teal into low-key shadows while guarding the amber sodium vapor highlights with surgical precision."
+    "roles": [
+      "Lead Video Editor",
+      "Pacing & Rhythm"
+    ],
+    "client": "Feature Film Studio",
+    "year": "2025",
+    "duration": "2 min 18 sec",
+    "laurels": "Selected Feature Trailer Edit",
+    "youtubeId": "8UtaJwij7Yo",
+    "coverImage": "https://img.youtube.com/vi/8UtaJwij7Yo/hqdefault.jpg",
+    "fallbackCover": "linear-gradient(135deg, #09090b 0%, #1c1917 50%, #78350f 100%)",
+    "synopsis": "Meticulously structured trailer cut that orchestrates narrative rhythm, rising percussion beats, and dramatic dialogue pauses for maximum audience anticipation.",
+    "technicalSpecs": {
+      "camera": "ARRI Alexa LF 4.5K",
+      "aspectRatio": "2.39:1 Anamorphic",
+      "grade": "DaVinci Resolve Studio 19",
+      "sound": "Surround Theatrical Master"
+    }
   },
   {
-    id: "rooh-music-video",
-    title: "Rooh (The Breath Within)",
-    tagline: "Sensory music video celebrating folk mysticism, classical dance, and elemental fire.",
-    category: ["music-video", "direction", "color-grading"],
-    roles: ["Direction", "Lead Colorist", "Production Design"],
-    client: "Sufi Beats & Global Soundscape Records",
-    year: "2024",
-    duration: "4 min 48 sec",
-    laurels: "Over 8.5M Views Across Streaming Platforms • IFP Music Video Feature",
-    coverImage: "https://images.unsplash.com/photo-1492691527719-9d1e07e534b4?q=80&w=1200&auto=format&fit=crop",
-    fallbackCover: "linear-gradient(135deg, #18181b 0%, #7c2d12 60%, #b45309 100%)",
-    synopsis: "Blending classical Kathak movements with ancient temple ruins and choreographed torchlight sequences. 'Rooh' captures the spiritual struggle between human restraint and ecstatic liberation, graded with deep earthen ochres, rich crimson velvets, and luminous candlelight.",
-    technicalSpecs: {
-      camera: "Sony FX9 Full-Frame & Angenieux Optimo Zooms",
-      aspectRatio: "2.00:1 Univisium",
-      grade: "DaVinci Resolve Studio • Dual HDR10 / Rec.709 Master",
-      sound: "Stereo Audiophile 24-bit / Dolby Atmos Music"
-    },
-    gallery: [
-      "https://images.unsplash.com/photo-1516450360452-9312f5e86fc7?q=80&w=800&auto=format&fit=crop",
-      "https://images.unsplash.com/photo-1507676184212-d03ab07a01bf?q=80&w=800&auto=format&fit=crop"
+    "id": "cinematic-teaser-cutdown",
+    "title": "Theatrical Teaser Cutdown",
+    "tagline": "Atmospheric teaser cutdown with high-contrast visuals and gripping acoustic motifs.",
+    "category": [
+      "films",
+      "editing"
     ],
-    videoSample: "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerBlazes.mp4",
-    directorsNote: "Directing 'Rooh' required capturing fluid choreography at 60fps and 120fps under fickle real firelight. The color grading balances warm embers with cool midnight blue sky tones."
+    "roles": [
+      "Editor",
+      "Post-Production"
+    ],
+    "client": "Independent Cinema",
+    "year": "2025",
+    "duration": "1 min 30 sec",
+    "laurels": "Digital Promo Showcase",
+    "youtubeId": "ZFsNZOuZHQQ",
+    "coverImage": "https://img.youtube.com/vi/ZFsNZOuZHQQ/hqdefault.jpg",
+    "fallbackCover": "linear-gradient(135deg, #0f172a 0%, #1e293b 50%, #0369a1 100%)",
+    "synopsis": "Engineered to generate viral buzz across digital channels, this cutdown focuses on visual poetry, high-tension jump cuts, and cinematic atmosphere.",
+    "technicalSpecs": {
+      "camera": "RED V-Raptor 8K",
+      "aspectRatio": "2.00:1 Univisium",
+      "grade": "Custom Film Emulation",
+      "sound": "Stereo Mastered 24-bit 96kHz"
+    }
   },
   {
-    id: "the-shadow-merchant",
-    title: "The Shadow Merchant",
-    tagline: "Psychological drama short exploring guilt, memory manipulation, and vintage audio reels.",
-    category: ["direction", "editing", "writing"],
-    roles: ["Screenwriter", "Director", "Offline & Online Editor"],
-    client: "CineGuild Independent Film Labs",
-    year: "2024",
-    duration: "16 min 12 sec",
-    laurels: "Winner — Best Screenplay & Best Editing, Mumbai International Shorts 2024",
-    coverImage: "https://images.unsplash.com/photo-1485846234645-a62644f84728?q=80&w=1200&auto=format&fit=crop",
-    fallbackCover: "linear-gradient(135deg, #020617 0%, #172554 50%, #1e1b4b 100%)",
-    synopsis: "Set inside a decaying analog recording studio during a monsoon night, an estranged audio archivist discovers an uncataloged master tape bearing the voice of a disappeared relative. The film employs tactile editing rhythms, sound design leitmotifs, and claustrophobic interior compositions.",
-    technicalSpecs: {
-      camera: "ARRI Amira & Vintage Super Baltar Primes",
-      aspectRatio: "1.66:1 European Theatrical",
-      grade: "35mm Grain Structure Emulation & Bleach Bypass Highlights",
-      sound: "Mono-to-Surround Experimental Sound Design"
-    },
-    gallery: [
-      "https://images.unsplash.com/photo-1598488035139-bdbb2231ce04?q=80&w=800&auto=format&fit=crop",
-      "https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?q=80&w=800&auto=format&fit=crop"
+    "id": "dashavatar-teaser-showcase",
+    "title": "Dashavatar \u2014 Teaser Trailer",
+    "tagline": "Mythological depth meets contemporary visual pacing in this official teaser cutdown.",
+    "category": [
+      "films",
+      "editing"
     ],
-    videoSample: "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerEscapes.mp4",
-    directorsNote: "We wrote the script with the acoustic space in mind. The cut maintains tension through prolonged pregnant pauses followed by sharp sonic detonations."
+    "roles": [
+      "Video Editor",
+      "Sound Design"
+    ],
+    "client": "Motion Picture Release",
+    "year": "2024",
+    "duration": "1 min 45 sec",
+    "laurels": "Official Promo Release",
+    "youtubeId": "hJnPuvDNss0",
+    "coverImage": "https://img.youtube.com/vi/hJnPuvDNss0/hqdefault.jpg",
+    "fallbackCover": "linear-gradient(135deg, #18181b 0%, #7c2d12 60%, #b45309 100%)",
+    "synopsis": "A commanding edit that weaves ancient mythology with modern visual effects and deep sonic booms to introduce audiences to the world of Dashavatar.",
+    "technicalSpecs": {
+      "camera": "Sony FX9 Full-Frame",
+      "aspectRatio": "2.39:1 DCI Scope",
+      "grade": "DaVinci Resolve Studio",
+      "sound": "Dolby Atmos 5.1"
+    }
   },
   {
-    id: "vanguard-titanium",
-    title: "Vanguard: Time Transcended",
-    tagline: "Macro-cinematography and extreme detail showcasing luxury horology craftsmanship.",
-    category: ["commercials", "cinematography", "color-grading"],
-    roles: ["Cinematography", "Macro Camera Operator", "Colorist"],
-    client: "Vanguard Timepieces Geneva",
-    year: "2025",
-    duration: "1 min 30 sec",
-    laurels: "Featured in British Cinematographer Showcase 2025",
-    coverImage: "https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9?q=80&w=1200&auto=format&fit=crop",
-    fallbackCover: "linear-gradient(135deg, #1c1917 0%, #44403c 50%, #78716c 100%)",
-    synopsis: "An exploration of micro-mechanics, sapphire crystals, and titanium bevels filmed with extreme macro optics and automated motion-control sliders. Light sweeps across brushed metal surfaces with poetic elegance.",
-    technicalSpecs: {
-      camera: "Phantom Flex 4K & Laowa 24mm T14 2X Periprobe Lens",
-      aspectRatio: "16:9 UHD 4K",
-      grade: "Spectral Separation Grade • Pure Metallic Contrast Curve",
-      sound: "Tactile Foley & Sub-bass Clockwork Synthesis"
-    },
-    gallery: [
-      "https://images.unsplash.com/photo-1524805444758-089113d48a6d?q=80&w=800&auto=format&fit=crop",
-      "https://images.unsplash.com/photo-1542496658-e33a6d0d50f6?q=80&w=800&auto=format&fit=crop"
+    "id": "percept-picture-company-showcase",
+    "title": "Percept Picture Company \u2014 Film Showcase",
+    "tagline": "Collaborative projects and cinematic film promotions handled for Percept Picture Company.",
+    "category": [
+      "films",
+      "commercials"
     ],
-    videoSample: "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerFun.mp4",
-    directorsNote: "Macro cinematography forgives zero dust and zero camera shake. We built custom miniature lighting baffles to create that signature specular sheen along the bevels."
+    "roles": [
+      "Post-Production",
+      "Editorial Direction"
+    ],
+    "client": "Percept Picture Company",
+    "year": "2024",
+    "duration": "2 min 10 sec",
+    "laurels": "Studio Partnership Feature",
+    "youtubeId": "-jWNbIq6T6E",
+    "coverImage": "https://img.youtube.com/vi/-jWNbIq6T6E/hqdefault.jpg",
+    "fallbackCover": "linear-gradient(135deg, #020617 0%, #172554 50%, #1e1b4b 100%)",
+    "synopsis": "Comprehensive promotional showcase highlighting production value, stellar cast performances, and high-energy narrative momentum for Percept Picture Company.",
+    "technicalSpecs": {
+      "camera": "ARRI Alexa Mini & Super Baltar Primes",
+      "aspectRatio": "2.39:1 Anamorphic",
+      "grade": "Custom Film Print Emulation (Kodak 2383)",
+      "sound": "Broadcast Master 5.1"
+    }
   },
   {
-    id: "silent-currents",
-    title: "Silent Currents",
-    tagline: "Eco-documentary capturing the endangered sacred springs of Northern India.",
-    category: ["direction", "cinematography", "editing"],
-    roles: ["Co-Director", "Underwater Cinematography", "Documentary Editor"],
-    client: "EarthScope Documentary Collective",
-    year: "2024",
-    duration: "24 min 00 sec",
-    laurels: "Official Selection — Jackson Wild Media Awards & Delhi Eco Shorts",
-    coverImage: "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?q=80&w=1200&auto=format&fit=crop",
-    fallbackCover: "linear-gradient(135deg, #022c22 0%, #064e3b 50%, #065f46 100%)",
-    synopsis: "Investigating the vanishing subterranean aquifers that feed rural mountain communities. Featuring mesmerizing underwater imagery, aerial perspectives of glacial valleys, and heartfelt testimonials from Himalayan elders.",
-    technicalSpecs: {
-      camera: "RED Komodo 6K in Nauticam Housing + DJI Inspire 3 Drone",
-      aspectRatio: "2.39:1 DCI",
-      grade: "Naturalistic Water Spectral Balance & Deep Forest Greens",
-      sound: "Ambisonic 3D Field Recording"
-    },
-    gallery: [
-      "https://images.unsplash.com/photo-1518837695005-2083093ee35b?q=80&w=800&auto=format&fit=crop",
-      "https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?q=80&w=800&auto=format&fit=crop"
+    "id": "t20-wc-2026-battle-of-sixes",
+    "title": "Battle of Sixes: 2026 T20 World Cup",
+    "tagline": "The most explosive ICC Men's T20 World Cup ever with 502+ massive sixes and counting.",
+    "category": [
+      "sports",
+      "digital"
     ],
-    videoSample: "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerJoyBlazes.mp4",
-    directorsNote: "Capturing clean sub-surface water clarity in shifting alpine currents tested our physical limits. The final film stands as an urgent testament to ecological preservation."
+    "roles": [
+      "Lead Sports Editor",
+      "Motion Graphics",
+      "Sound Sync"
+    ],
+    "client": "ICC Men's T20 World Cup 2026",
+    "year": "2026",
+    "duration": "1 min 55 sec",
+    "laurels": "Official Viral Tournament Cut",
+    "youtubeId": "Bi8wDjspkBw",
+    "coverImage": "https://img.youtube.com/vi/Bi8wDjspkBw/hqdefault.jpg",
+    "fallbackCover": "linear-gradient(135deg, #022c22 0%, #064e3b 50%, #065f46 100%)",
+    "synopsis": "High-octane compilation celebrating record-breaking maximums across the tournament. Super slow-motion bat-swings cut to hard-hitting rhythmic beats create an electrifying spectacle.",
+    "technicalSpecs": {
+      "camera": "Ultra-High Speed 1000fps Broadcast Cameras",
+      "aspectRatio": "16:9 Broadcast & 9:16 Social",
+      "grade": "High Dynamic Range (HDR) Rec.2020",
+      "sound": "Stadium Ambisonic Master"
+    }
+  },
+  {
+    "id": "ind-vs-pak-battle-of-sixes",
+    "title": "IND vs PAK: The Battle of Sixes (2026 T20 WC)",
+    "tagline": "The ultimate cricket rivalry edit captured with pulse-pounding intensity and stadium thunder.",
+    "category": [
+      "sports",
+      "digital"
+    ],
+    "roles": [
+      "Sports Video Editor",
+      "Sound Design"
+    ],
+    "client": "ICC T20 World Cup 2026",
+    "year": "2026",
+    "duration": "2 min 15 sec",
+    "laurels": "Tournament Marquee Highlight",
+    "youtubeId": "jm8s8ibPpM0",
+    "coverImage": "https://img.youtube.com/vi/jm8s8ibPpM0/hqdefault.jpg",
+    "fallbackCover": "linear-gradient(135deg, #172554 0%, #1e1b4b 50%, #7c2d12 100%)",
+    "synopsis": "The peak rivalry of international cricket framed through epic slow-motion crowd reactions, boundary clearing monster hits, and fierce bowler showdowns.",
+    "technicalSpecs": {
+      "camera": "4K Broadcast Feeds & Spidercam 4K",
+      "aspectRatio": "16:9 UHD",
+      "grade": "Dynamic Sports Broadcast Profile",
+      "sound": "Surround 5.1 Stadium Audio"
+    }
+  },
+  {
+    "id": "mr-360-suryas-masterclass",
+    "title": "Mr. 360\u00b0: Surya's Masterclass (2026 T20 WC)",
+    "tagline": "Kinetic visual breakdown celebrating Suryakumar Yadav's unmatched 360\u00b0 strokeplay.",
+    "category": [
+      "sports",
+      "digital"
+    ],
+    "roles": [
+      "Editor",
+      "Visual Breakdown"
+    ],
+    "client": "ICC T20 World Cup 2026",
+    "year": "2026",
+    "duration": "1 min 48 sec",
+    "laurels": "Player Spotlight Highlight",
+    "youtubeId": "q5LjxA3yNnU",
+    "coverImage": "https://img.youtube.com/vi/q5LjxA3yNnU/hqdefault.jpg",
+    "fallbackCover": "linear-gradient(135deg, #0f172a 0%, #1e3a8a 60%, #b45309 100%)",
+    "synopsis": "Every angle, ramp shot, and flick over fine leg broken down with synchronized match-sound effects, tempo manipulation, and sharp graphical motion.",
+    "technicalSpecs": {
+      "camera": "High-Speed Broadcast 500fps",
+      "aspectRatio": "16:9 UHD",
+      "grade": "Vibrant Stadium Saturation Grade",
+      "sound": "Stereo High-Definition Master"
+    }
+  },
+  {
+    "id": "abhishek-sharma-t20-phenom",
+    "title": "Abhishek Sharma: The T20 Phenom",
+    "tagline": "Fearless hitting and explosive young power showcased in this 2026 World Cup highlight reel.",
+    "category": [
+      "sports",
+      "digital"
+    ],
+    "roles": [
+      "Video Editor",
+      "Motion Sync"
+    ],
+    "client": "ICC T20 World Cup 2026",
+    "year": "2026",
+    "duration": "1 min 35 sec",
+    "laurels": "Next-Gen Spotlight",
+    "youtubeId": "h8NAAVoEMzk",
+    "coverImage": "https://img.youtube.com/vi/h8NAAVoEMzk/hqdefault.jpg",
+    "fallbackCover": "linear-gradient(135deg, #18181b 0%, #312e81 50%, #ea580c 100%)",
+    "synopsis": "Highlighting Abhishek Sharma's fearless approach from ball one. Power strokes cut to dynamic bass drops that echo the raw power of young Indian cricket.",
+    "technicalSpecs": {
+      "camera": "Broadcast 4K",
+      "aspectRatio": "16:9 Broadcast",
+      "grade": "Rec.709 Broadcast Clean",
+      "sound": "Dynamic Stereo Mix"
+    }
+  },
+  {
+    "id": "explosive-mi-ipl-2025",
+    "title": "Explosive MI: The Run-Fest Continues (IPL 2025)",
+    "tagline": "High-energy Mumbai Indians IPL hype edit with thunderous cuts and electric stadium energy.",
+    "category": [
+      "sports",
+      "digital"
+    ],
+    "roles": [
+      "Lead Editor",
+      "Hype Reel Direction"
+    ],
+    "client": "Mumbai Indians / IPL 2025",
+    "year": "2025",
+    "duration": "2 min 00 sec",
+    "laurels": "IPL 2025 Official Hype Campaign",
+    "youtubeId": "MVFfUGMqtuo",
+    "coverImage": "https://img.youtube.com/vi/MVFfUGMqtuo/hqdefault.jpg",
+    "fallbackCover": "linear-gradient(135deg, #0c4a6e 0%, #0369a1 50%, #f59e0b 100%)",
+    "synopsis": "Wankhede roar at full volume! A pulse-racing montage celebrating blue and gold dominance, explosive boundaries, and electric celebrations.",
+    "technicalSpecs": {
+      "camera": "Sony Broadcast 4K Feeds",
+      "aspectRatio": "16:9 UHD",
+      "grade": "Vibrant Mumbai Indians Blue & Gold Accent",
+      "sound": "Stadium Ambience Surround 5.1"
+    }
+  },
+  {
+    "id": "hero-isl-football-showcase",
+    "title": "Hero ISL \u2014 Football Showdown",
+    "tagline": "High-tempo match promo capturing the adrenaline of Indian Super League football.",
+    "category": [
+      "sports",
+      "editing"
+    ],
+    "roles": [
+      "Sports Editor",
+      "Broadcast Promo"
+    ],
+    "client": "Hero Indian Super League (ISL)",
+    "year": "2025",
+    "duration": "1 min 30 sec",
+    "laurels": "Broadcast Promo Selection",
+    "youtubeId": "Hj49-eGOlxw",
+    "coverImage": "https://img.youtube.com/vi/Hj49-eGOlxw/hqdefault.jpg",
+    "fallbackCover": "linear-gradient(135deg, #064e3b 0%, #047857 50%, #f97316 100%)",
+    "synopsis": "Showcasing the intensity of football on Indian soil: thrilling tackles, counter-attacking pace, and thunderous goals edited to an accelerating rhythm.",
+    "technicalSpecs": {
+      "camera": "Multi-Camera Broadcast Rig",
+      "aspectRatio": "16:9 HD",
+      "grade": "High-Contrast Turf Balance",
+      "sound": "Stereo Broadcast Mix"
+    }
+  },
+  {
+    "id": "pkl-2025-bhojpuri-bhaukaal",
+    "title": "Bhojpuri Bhaukaal on the Mat \u2014 PKL 2025",
+    "tagline": "Raw, high-impact Pro Kabaddi action edit with vibrant regional commentary and mat collisions.",
+    "category": [
+      "sports",
+      "digital"
+    ],
+    "roles": [
+      "Editor",
+      "Sound Design"
+    ],
+    "client": "Pro Kabaddi League 2025",
+    "year": "2025",
+    "duration": "1 min 40 sec",
+    "laurels": "Pro Kabaddi Special Promo",
+    "youtubeId": "zW74hSzY6e4",
+    "coverImage": "https://img.youtube.com/vi/zW74hSzY6e4/hqdefault.jpg",
+    "fallbackCover": "linear-gradient(135deg, #7c2d12 0%, #9a3412 50%, #f59e0b 100%)",
+    "synopsis": "Kabaddi in its fiercest avatar: bone-crunching ankle holds, super raids, and passionate crowd chants cut to match the swagger of Bhojpuri commentary.",
+    "technicalSpecs": {
+      "camera": "Slow Motion Mat Cam 500fps",
+      "aspectRatio": "16:9 HD",
+      "grade": "Gritty Clay-Mat Color Balance",
+      "sound": "Surround Mat Foley Sync"
+    }
+  },
+  {
+    "id": "pkl-2025-shadloui-defensive-destroyer",
+    "title": "Shadloui: The Defensive Destroyer \u2014 PKL 2025",
+    "tagline": "Relentless tackles and Iranian powerhouse defense featured in this PKL highlight reel.",
+    "category": [
+      "sports",
+      "digital"
+    ],
+    "roles": [
+      "Video Editor",
+      "Motion Pacing"
+    ],
+    "client": "Pro Kabaddi League 2025",
+    "year": "2025",
+    "duration": "1 min 25 sec",
+    "laurels": "Player Defense Spotlight",
+    "youtubeId": "GXpLuhD94vw",
+    "coverImage": "https://img.youtube.com/vi/GXpLuhD94vw/hqdefault.jpg",
+    "fallbackCover": "linear-gradient(135deg, #1e1b4b 0%, #312e81 50%, #4338ca 100%)",
+    "synopsis": "Focusing on Mohammadreza Shadloui Chiyaneh's ferocious tackles and unyielding mat dominance, synced to heavy industrial beats.",
+    "technicalSpecs": {
+      "camera": "High-Speed PKL Broadcast Cameras",
+      "aspectRatio": "16:9 HD",
+      "grade": "Desaturated Dramatic Shadow Curve",
+      "sound": "Stereo 24-bit 48kHz"
+    }
+  },
+  {
+    "id": "virat-vt-song-sports-persona",
+    "title": "Virat Kohli \u2014 Sports & Music VT",
+    "tagline": "Visual treatment combining music and sports persona for energetic fan engagement.",
+    "category": [
+      "sports",
+      "digital"
+    ],
+    "roles": [
+      "Director",
+      "Lead Editor",
+      "Visual Treatment"
+    ],
+    "client": "Cricket Persona & Brand Campaign",
+    "year": "2025",
+    "duration": "2 min 20 sec",
+    "laurels": "Viral Digital Fan Engagement",
+    "youtubeId": "zCwTyFZ0hHs",
+    "coverImage": "https://img.youtube.com/vi/zCwTyFZ0hHs/hqdefault.jpg",
+    "fallbackCover": "linear-gradient(135deg, #18181b 0%, #7f1d1d 50%, #b91c1c 100%)",
+    "synopsis": "A stylish, rhythmically edited visual tribute that merges hip-hop beats with Virat Kohli's iconic aggression, unmatched fitness, and legendary match finishes.",
+    "technicalSpecs": {
+      "camera": "Cinema Mixed Footage & 4K Broadcast",
+      "aspectRatio": "16:9 / 9:16 Social Master",
+      "grade": "Punchy Contrast with Bold Crimson Accents",
+      "sound": "Bass-Boosted Audiophile Mix"
+    }
+  },
+  {
+    "id": "google-apna-time-aayega",
+    "title": "Google \u2014 Apna Time Aayega",
+    "tagline": "Viral commercial campaign edit celebrating dreamers, technology, and next-gen momentum.",
+    "category": [
+      "commercials",
+      "editing"
+    ],
+    "roles": [
+      "Lead Video Editor",
+      "Offline & Online Editor"
+    ],
+    "client": "Google India",
+    "year": "2024",
+    "duration": "1 min 30 sec",
+    "laurels": "Google India Viral Campaign Showcase",
+    "youtubeId": "YdQPvLKQm2I",
+    "coverImage": "https://img.youtube.com/vi/YdQPvLKQm2I/hqdefault.jpg",
+    "fallbackCover": "linear-gradient(135deg, #1e293b 0%, #0284c7 50%, #f59e0b 100%)",
+    "synopsis": "An inspirational commercial film exploring how everyday Indian youth leverage Google tools to turn ambition into reality. Fast-paced editorial cuts paired with emotional storytelling.",
+    "technicalSpecs": {
+      "camera": "ARRI Alexa Mini & Cooke S4 Primes",
+      "aspectRatio": "16:9 Broadcast & 1:1 Social",
+      "grade": "Clean Commercial Pop Rec.709",
+      "sound": "Dolby Digital 5.1 & TV Broadcast"
+    }
+  },
+  {
+    "id": "high-impact-commercial-spot",
+    "title": "Cinematic Commercial Spot",
+    "tagline": "Sleek commercial film featuring precision cinematography, lighting, and seamless edit flow.",
+    "category": [
+      "commercials",
+      "editing",
+      "direction"
+    ],
+    "roles": [
+      "Director",
+      "Editor",
+      "Color Science"
+    ],
+    "client": "National Commercial Brand",
+    "year": "2025",
+    "duration": "1 min 15 sec",
+    "laurels": "Commercial Broadcast Spot",
+    "youtubeId": "GgLEgGogzBg",
+    "coverImage": "https://img.youtube.com/vi/GgLEgGogzBg/hqdefault.jpg",
+    "fallbackCover": "linear-gradient(135deg, #09090b 0%, #1e1b4b 50%, #4338ca 100%)",
+    "synopsis": "Precision product presentation and lifestyle emotion crafted for high-end television and OTT advertising, featuring dynamic match cuts and polished color grades.",
+    "technicalSpecs": {
+      "camera": "RED V-Raptor 8K VV",
+      "aspectRatio": "2.39:1 Anamorphic",
+      "grade": "DaVinci Resolve Commercial Master",
+      "sound": "Stereo Mastered at 24-bit 96kHz"
+    }
+  },
+  {
+    "id": "lifestyle-brand-tvc",
+    "title": "Premium Lifestyle Commercial Spot",
+    "tagline": "Kinetic visual pacing and urban elegance designed for cross-platform broadcasting.",
+    "category": [
+      "commercials",
+      "editing"
+    ],
+    "roles": [
+      "Lead Video Editor",
+      "VFX Cleanups"
+    ],
+    "client": "Lifestyle & Apparel Brand",
+    "year": "2025",
+    "duration": "1 min 00 sec",
+    "laurels": "Brand Television Showcase",
+    "youtubeId": "tZuBG3SEETI",
+    "coverImage": "https://img.youtube.com/vi/tZuBG3SEETI/hqdefault.jpg",
+    "fallbackCover": "linear-gradient(135deg, #1c1917 0%, #44403c 50%, #78716c 100%)",
+    "synopsis": "Refined editorial rhythm combining fluid camera movements, model performances, and crisp sound effects to create an unforgettable commercial identity.",
+    "technicalSpecs": {
+      "camera": "ARRI Amira Full HD / 4K",
+      "aspectRatio": "16:9 DCI",
+      "grade": "Soft Highlights & Deep Neutral Blacks",
+      "sound": "Broadcast Master 24-bit"
+    }
+  },
+  {
+    "id": "urban-velocity-commercial",
+    "title": "Commercial Film: Urban Velocity",
+    "tagline": "Fast-paced commercial storytelling engineered for high-energy modern audiences.",
+    "category": [
+      "commercials",
+      "direction"
+    ],
+    "roles": [
+      "Director",
+      "Lead Editor"
+    ],
+    "client": "Automotive & Velocity Brand",
+    "year": "2024",
+    "duration": "1 min 20 sec",
+    "laurels": "Digital Campaign Winner",
+    "youtubeId": "8IdUlQpdTNQ",
+    "coverImage": "https://img.youtube.com/vi/8IdUlQpdTNQ/hqdefault.jpg",
+    "fallbackCover": "linear-gradient(135deg, #030712 0%, #1f2937 50%, #b45309 100%)",
+    "synopsis": "Speed, architecture, and human drive converge in this commercial film featuring night-city visuals, neon reflections, and seamless transitions.",
+    "technicalSpecs": {
+      "camera": "Sony FX6 & Zeiss Supreme Primes",
+      "aspectRatio": "2.39:1 CinemaScope",
+      "grade": "Neo-Noir Teal & Amber Curve",
+      "sound": "5.1 Surround"
+    }
+  },
+  {
+    "id": "tuborg-pop-the-bottle",
+    "title": "Tuborg \u2014 Pop The Bottle",
+    "tagline": "High-octane commercial music video celebrating party culture, dance, and electric beats.",
+    "category": [
+      "songs",
+      "editing",
+      "direction"
+    ],
+    "roles": [
+      "Direction",
+      "Lead Editor",
+      "Colorist"
+    ],
+    "client": "Tuborg India",
+    "year": "2024",
+    "duration": "3 min 20 sec",
+    "laurels": "Multi-Million Views Music Campaign",
+    "youtubeId": "1EirCiX2ejU",
+    "coverImage": "https://img.youtube.com/vi/1EirCiX2ejU/hqdefault.jpg",
+    "fallbackCover": "linear-gradient(135deg, #052e16 0%, #166534 50%, #eab308 100%)",
+    "synopsis": "An explosion of green lasers, vibrant crowd choreography, and bass-heavy editorial cuts that define the Tuborg sound and brand energy.",
+    "technicalSpecs": {
+      "camera": "RED Komodo 6K & Anamorphic Optics",
+      "aspectRatio": "2.39:1 Widescreen",
+      "grade": "Electric Neon & Emerald Green Emulation",
+      "sound": "Dolby Atmos Mastered Music"
+    }
+  },
+  {
+    "id": "crazy-yaa-music-video",
+    "title": "Crazy Yaa (Official Music Video)",
+    "tagline": "Vibrant musical production with rhythmic match-cuts, choreography, and stylized grade.",
+    "category": [
+      "songs",
+      "editing"
+    ],
+    "roles": [
+      "Video Editor",
+      "Rhythm Assembly",
+      "Colorist"
+    ],
+    "client": "Official Music Release",
+    "year": "2024",
+    "duration": "3 min 45 sec",
+    "laurels": "Chart-Topping Music Track Feature",
+    "youtubeId": "Vl5NtFS3xNo",
+    "coverImage": "https://img.youtube.com/vi/Vl5NtFS3xNo/hqdefault.jpg",
+    "fallbackCover": "linear-gradient(135deg, #18181b 0%, #831843 50%, #db2777 100%)",
+    "synopsis": "Fast-paced musical edit full of kinetic dance choreography, eye-catching sets, and vibrant color harmonies timed to perfection with every synth beat.",
+    "technicalSpecs": {
+      "camera": "ARRI Alexa Mini & Master Anamorphic",
+      "aspectRatio": "2.39:1 CinemaScope",
+      "grade": "Vibrant Pop Color Palette",
+      "sound": "Lossless 24-bit 96kHz Master"
+    }
+  },
+  {
+    "id": "aaj-mood-ishqholic-hai",
+    "title": "Aaj Mood Ishqholic Hai",
+    "tagline": "Blockbuster track visual treatment featuring synchronized dance edits and romantic visual flair.",
+    "category": [
+      "songs",
+      "editing"
+    ],
+    "roles": [
+      "Lead Video Editor",
+      "Visual Treatment"
+    ],
+    "client": "T-Series / Hit Music Track",
+    "year": "2024",
+    "duration": "4 min 10 sec",
+    "laurels": "Over 50M+ Views Across Channels",
+    "youtubeId": "RQzZQsI97II",
+    "coverImage": "https://img.youtube.com/vi/RQzZQsI97II/hqdefault.jpg",
+    "fallbackCover": "linear-gradient(135deg, #3b0764 0%, #7e22ce 50%, #f43f5e 100%)",
+    "synopsis": "Energetic romantic visual cut, weaving stunning beach landscapes, luxury sports cars, and stellar artist performances into a seamless party anthem.",
+    "technicalSpecs": {
+      "camera": "RED Epic-W 8K Helium",
+      "aspectRatio": "2.35:1 Scope",
+      "grade": "Sun-Drenched Golden Hour LUT",
+      "sound": "Stereo High-Fidelity Audio"
+    }
+  },
+  {
+    "id": "tuborg-khul-jaaye-masti",
+    "title": "Tuborg \u2014 Khul Jaaye Masti",
+    "tagline": "Youth lifestyle anthem driven by dynamic color contrast, celebration, and festive energy.",
+    "category": [
+      "songs",
+      "editing"
+    ],
+    "roles": [
+      "Video Editor",
+      "Post-Production"
+    ],
+    "client": "Tuborg",
+    "year": "2024",
+    "duration": "3 min 05 sec",
+    "laurels": "Brand Music Feature",
+    "youtubeId": "uOSinF3TKVE",
+    "coverImage": "https://img.youtube.com/vi/uOSinF3TKVE/hqdefault.jpg",
+    "fallbackCover": "linear-gradient(135deg, #022c22 0%, #15803d 50%, #ca8a04 100%)",
+    "synopsis": "Capturing carefree laughter, impromptu party dance-offs, and radiant night-lights in this high-energy campaign film for Tuborg.",
+    "technicalSpecs": {
+      "camera": "Sony FX9 & G-Master Primes",
+      "aspectRatio": "16:9 DCI",
+      "grade": "Vivid Party Lights Spectrum Balance",
+      "sound": "Studio Master 24-bit"
+    }
+  },
+  {
+    "id": "dil-warda-song-aj-singh",
+    "title": "Dil Warda \u2014 Aj Singh",
+    "tagline": "Soulful acoustic narrative film blending romantic scenery and cinematic DaVinci grade.",
+    "category": [
+      "songs",
+      "direction",
+      "editing"
+    ],
+    "roles": [
+      "Director",
+      "Cinematography",
+      "Lead Editor"
+    ],
+    "client": "Aj Singh Music / Independent Record",
+    "year": "2024",
+    "duration": "4 min 30 sec",
+    "laurels": "Indie Music Film Feature",
+    "youtubeId": "iZeVPvWSqcg",
+    "coverImage": "https://img.youtube.com/vi/iZeVPvWSqcg/hqdefault.jpg",
+    "fallbackCover": "linear-gradient(135deg, #451a03 0%, #78350f 50%, #b45309 100%)",
+    "synopsis": "A heartfelt visual ballad framed against misty mountain meadows and rustic wooden bridges, captured with poetic anamorphic lighting.",
+    "technicalSpecs": {
+      "camera": "Blackmagic URSA Mini Pro 12K & Atlas Anamorphic",
+      "aspectRatio": "2.39:1 CinemaScope",
+      "grade": "Earthy Warm Tones & Filmic Glow",
+      "sound": "Dolby Atmos Master"
+    }
+  },
+  {
+    "id": "shivsena-election-campaign-2025",
+    "title": "Shivsena Election Campaign 2025 TVC",
+    "tagline": "State-wide election campaign film blending historic imagery, public rally energy, and leadership vision.",
+    "category": [
+      "political",
+      "editing",
+      "direction"
+    ],
+    "roles": [
+      "Director & Editor",
+      "Campaign Visuals",
+      "Sound Master"
+    ],
+    "client": "Shivsena State Campaign 2025",
+    "year": "2025",
+    "duration": "2 min 40 sec",
+    "laurels": "Official State Election Film Series",
+    "youtubeId": "OPlyUWJrcW8",
+    "coverImage": "https://img.youtube.com/vi/OPlyUWJrcW8/hqdefault.jpg",
+    "fallbackCover": "linear-gradient(135deg, #451a03 0%, #c2410c 50%, #f97316 100%)",
+    "synopsis": "A monumental political visual treatment capturing mammoth rallies across Maharashtra, landmark development projects, and charismatic mass appeals, driven by rousing orchestral brass.",
+    "technicalSpecs": {
+      "camera": "Multi-Drone 4K & Broadcast Shoulder Rigs",
+      "aspectRatio": "16:9 Broadcast & Social",
+      "grade": "Saffron & Gold High-Impact Grade",
+      "sound": "Stadium Orchestral Surround 5.1"
+    }
+  },
+  {
+    "id": "shivsena-lok-sabha-campaign-2024",
+    "title": "Shivsena Lok Sabha Campaign 2024",
+    "tagline": "National election campaign series featuring emotionally stirring narrative arcs and grassroots connection.",
+    "category": [
+      "political",
+      "editing"
+    ],
+    "roles": [
+      "Lead Video Editor",
+      "Narrative Assembly"
+    ],
+    "client": "Shivsena Lok Sabha Campaign",
+    "year": "2024",
+    "duration": "3 min 15 sec",
+    "laurels": "Broadcast Campaign Marquee",
+    "youtubeId": "Audt99LaDDk",
+    "coverImage": "https://img.youtube.com/vi/Audt99LaDDk/hqdefault.jpg",
+    "fallbackCover": "linear-gradient(135deg, #18181b 0%, #7c2d12 50%, #ea580c 100%)",
+    "synopsis": "Documenting the grassroots pulse of Maharashtra: farmers, workers, youth, and visionary leaders presented through moving testimonials and powerful editorial cadence.",
+    "technicalSpecs": {
+      "camera": "Sony FX6 & Cinema Zooms",
+      "aspectRatio": "16:9 Broadcast",
+      "grade": "Warm Naturalistic Daylight Profile",
+      "sound": "Broadcast Master 24-bit 48kHz"
+    }
+  },
+  {
+    "id": "maharashtra-cmo-milestone-films",
+    "title": "Maharashtra CMO (2019\u20132022) Milestone Films",
+    "tagline": "Official governance and state milestone documentary films capturing historical state achievements.",
+    "category": [
+      "political",
+      "editing"
+    ],
+    "roles": [
+      "Documentary Editor",
+      "Archival Restoration"
+    ],
+    "client": "Chief Minister's Office Maharashtra",
+    "year": "2024",
+    "duration": "5 min 20 sec",
+    "laurels": "Official CMO Government Archive",
+    "youtubeId": "Z6thbsMib8c",
+    "coverImage": "https://img.youtube.com/vi/Z6thbsMib8c/hqdefault.jpg",
+    "fallbackCover": "linear-gradient(135deg, #09090b 0%, #1e293b 50%, #475569 100%)",
+    "synopsis": "A comprehensive archival documentary chronicling crisis management, industrial infrastructure expansion, and social welfare programs executed across Maharashtra.",
+    "technicalSpecs": {
+      "camera": "Archival 4K Broadcast & News Feeds",
+      "aspectRatio": "16:9 Theatrical Documentary",
+      "grade": "Clean Archival Contrast Correction",
+      "sound": "Stereo Documentary Speech Master"
+    }
+  },
+  {
+    "id": "valentines-day-cinematic-teaser",
+    "title": "Valentine\u2019s Day Cinematic Teaser",
+    "tagline": "Short-form romantic teaser capturing mood, soft lighting, and emotional warmth for digital platforms.",
+    "category": [
+      "digital",
+      "editing"
+    ],
+    "roles": [
+      "Editor",
+      "Colorist"
+    ],
+    "client": "Digital Media Promotions",
+    "year": "2025",
+    "duration": "0 min 45 sec",
+    "laurels": "Social Media Viral Cut",
+    "youtubeId": "c6Ch3Vr_0dI",
+    "coverImage": "https://img.youtube.com/vi/c6Ch3Vr_0dI/hqdefault.jpg",
+    "fallbackCover": "linear-gradient(135deg, #4c0519 0%, #881337 50%, #e11d48 100%)",
+    "synopsis": "Short-form Valentine\u2019s Day teaser edits capturing romantic visuals, candlelight glows, and intimate expressions, ideal for high engagement social media promotions.",
+    "technicalSpecs": {
+      "camera": "Sony A7S III & Vintage 50mm f/1.2",
+      "aspectRatio": "9:16 Social & 16:9 Landscape",
+      "grade": "Warm Candlelight Glow with Velvety Shadows",
+      "sound": "Acoustic Lo-Fi Romantic Mix"
+    }
   }
-];
-
-// Testimonials data
+];\n\n// Testimonials data
 const studioTestimonials = [
   {
     quote: "Midnight Sun Studios brought an extraordinary cinematic voice to our brand campaign. Their command of anamorphic lighting and DaVinci Resolve grading elevated our project far above ordinary commercial work.",

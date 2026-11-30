@@ -35,18 +35,36 @@
       </div>
     `).join("");
 
+    const mediaEmbedHtml = project.youtubeId 
+      ? `
+        <div class="relative w-full aspect-video bg-black rounded-t-xl overflow-hidden border-b border-white/10">
+          <iframe 
+            id="projectDetailIframe" 
+            class="w-full h-full" 
+            src="https://www.youtube.com/embed/${project.youtubeId}?autoplay=1&rel=0&modestbranding=1" 
+            title="${project.title}" 
+            frameborder="0" 
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
+            allowfullscreen>
+          </iframe>
+        </div>
+      `
+      : `
+        <div class="relative w-full aspect-video bg-black/80 rounded-t-xl overflow-hidden border-b border-white/10">
+          <video 
+            id="projectDetailVideo" 
+            class="w-full h-full object-cover" 
+            poster="${project.coverImage}" 
+            controls 
+            playsinline>
+            <source src="${project.videoSample || ''}" type="video/mp4">
+            Your browser does not support HTML5 video.
+          </video>
+        </div>
+      `;
+
     projectModalContent.innerHTML = `
-      <div class="relative w-full aspect-video bg-black/80 rounded-t-xl overflow-hidden border-b border-white/10">
-        <video 
-          id="projectDetailVideo" 
-          class="w-full h-full object-cover" 
-          poster="${project.coverImage}" 
-          controls 
-          playsinline>
-          <source src="${project.videoSample || ''}" type="video/mp4">
-          Your browser does not support HTML5 video.
-        </video>
-      </div>
+      ${mediaEmbedHtml}
 
       <div class="p-6 md:p-8 space-y-6">
         <div>
@@ -129,7 +147,7 @@
 
         <div class="pt-4 flex justify-between items-center border-t border-white/10">
           <button onclick="closeProjectModal()" class="btn-secondary text-xs px-5 py-2">
-            ← Back to Works
+            ← Back to Our Work
           </button>
           <a href="#contact" onclick="closeProjectModal()" class="btn-primary text-xs px-5 py-2">
             Inquire About Similar Production
@@ -147,6 +165,10 @@
     const video = document.getElementById("projectDetailVideo");
     if (video) {
       video.pause();
+    }
+    const iframe = document.getElementById("projectDetailIframe");
+    if (iframe) {
+      iframe.src = "";
     }
     projectModalOverlay.classList.remove("active");
     document.body.style.overflow = "";

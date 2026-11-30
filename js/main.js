@@ -485,6 +485,12 @@ function renderPortfolio(filterCategory = "all") {
               </p>
             </div>
           </div>
+          <!-- Center Play Indicator on Hover -->
+          <div class="absolute inset-0 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-300 pointer-events-none">
+            <div class="w-12 h-12 rounded-full bg-amber-400/90 text-black flex items-center justify-center shadow-[0_0_24px_rgba(230,167,60,0.6)] transform group-hover:scale-110 transition-transform">
+              <svg class="w-5 h-5 fill-current ml-0.5" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
+            </div>
+          </div>
           <div class="absolute top-4 right-4 opacity-0 group-hover:opacity-100 transition-opacity bg-black/80 backdrop-blur-md rounded-full p-2.5 text-amber-400 border border-amber-400/30">
             <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
               <path d="M15 3h6v6M10 14L21 3M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6"/>

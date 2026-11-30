@@ -6,9 +6,11 @@
   <title>MIDNIGHT SUN STUDIOS | Direction, Cinematography & Color Science</title>
   <meta name="description" content="Official cinematic portfolio of Midnight Sun Studios. Independent filmmaking, direction, cinematography, editing, and master color grading." />
   
-  <!-- Favicon -->
-  <link rel="icon" type="image/png" href="assets/images/favicon.png" />
-  <link rel="apple-touch-icon" href="assets/images/favicon.png" />
+  <!-- Favicon & Brand Icons -->
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/images/favicon.png?v=2" />
+  <link rel="icon" type="image/x-icon" href="assets/images/favicon.ico?v=2" />
+  <link rel="shortcut icon" href="favicon.ico?v=2" />
+  <link rel="apple-touch-icon" sizes="180x180" href="assets/images/apple-touch-icon.png?v=2" />
 
   <!-- Google Fonts: Inter (Exact Alienadda Modern Sans) -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -74,12 +76,10 @@
       <!-- Desktop Navigation Menu -->
       <nav class="hidden md:flex items-center gap-2 lg:gap-4">
         <a href="#home" class="nav-link active">Home</a>
-        <a href="#intro" class="nav-link">Manifesto</a>
-        <a href="#about" class="nav-link">About</a>
+        <a href="#about" class="nav-link">About Us</a>
+        <a href="#about" onclick="if(window.openShowreelModal){window.openShowreelModal();} return true;" class="nav-link">Who We Are/Showreel</a>
         <a href="#services" class="nav-link">Services</a>
-        <a href="#process" class="nav-link">Process</a>
-        <a href="#works" class="nav-link">My Works</a>
-        <a href="#colorlab" class="nav-link">Color Lab</a>
+        <a href="#works" class="nav-link">Our Work</a>
         <a href="#contact" class="nav-link">Contact</a>
       </nav>
 
@@ -120,12 +120,10 @@
     </div>
     <nav class="flex flex-col gap-4 py-6">
       <a href="#home" class="mobile-nav-link text-white/60 hover:text-amber-400 text-sm uppercase tracking-[0.25em]">Home</a>
-      <a href="#intro" class="mobile-nav-link text-white/60 hover:text-amber-400 text-sm uppercase tracking-[0.25em]">Manifesto</a>
-      <a href="#about" class="mobile-nav-link text-white/60 hover:text-amber-400 text-sm uppercase tracking-[0.25em]">About Me</a>
+      <a href="#about" class="mobile-nav-link text-white/60 hover:text-amber-400 text-sm uppercase tracking-[0.25em]">About Us</a>
+      <a href="#about" onclick="if(window.openShowreelModal){window.openShowreelModal();} return true;" class="mobile-nav-link text-white/60 hover:text-amber-400 text-sm uppercase tracking-[0.25em]">Who We Are/Showreel</a>
       <a href="#services" class="mobile-nav-link text-white/60 hover:text-amber-400 text-sm uppercase tracking-[0.25em]">Services</a>
-      <a href="#process" class="mobile-nav-link text-white/60 hover:text-amber-400 text-sm uppercase tracking-[0.25em]">Process</a>
-      <a href="#works" class="mobile-nav-link text-white/60 hover:text-amber-400 text-sm uppercase tracking-[0.25em]">My Works</a>
-      <a href="#colorlab" class="mobile-nav-link text-white/60 hover:text-amber-400 text-sm uppercase tracking-[0.25em]">Color Lab</a>
+      <a href="#works" class="mobile-nav-link text-white/60 hover:text-amber-400 text-sm uppercase tracking-[0.25em]">Our Work</a>
       <a href="#contact" class="mobile-nav-link text-white/60 hover:text-amber-400 text-sm uppercase tracking-[0.25em]">Contact</a>
     </nav>
     <div class="mt-auto pt-6 border-t border-white/10 space-y-4">
@@ -457,7 +455,7 @@
   </section>
 
   <!-- ======================================================================== -->
-  <!-- 7. "MY WORKS" PORTFOLIO (RAAJ DHOUNDIYAL WIREFRAME + ALIENADDA GRAYSCALE) -->
+  <!-- 7. "OUR WORK" PORTFOLIO (RAAJ DHOUNDIYAL WIREFRAME + ALIENADDA GRAYSCALE) -->
   <!-- ======================================================================== -->
   <section id="works" class="py-24 relative z-10 px-6 sm:px-12 bg-black border-t border-white/5">
     <div class="max-w-7xl mx-auto space-y-12">
@@ -466,25 +464,25 @@
       <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 scroll-blur-target">
         <div class="space-y-2">
           <h2 class="text-xs uppercase tracking-[0.6em] text-amber-400/80 font-mono">
-            Selected Works
+            Selected Productions
           </h2>
           <h3 class="text-3xl sm:text-5xl font-heading font-bold text-white tracking-tight uppercase">
-            My Works
+            Our Work
           </h3>
           <p class="text-white/60 text-xs sm:text-sm font-light tracking-wider max-w-xl">
-            Hover to view full color & dynamic stills. Click any card to view detailed blueprints and festival laurels.
+            Films, sports spectacles, brand commercials, music productions, and political campaigns.
           </p>
         </div>
 
-        <!-- Filter Pills matching wireframe -->
+        <!-- Filter Pills matching BHP categories -->
         <div class="flex items-center gap-2 overflow-x-auto pb-2 scrollbar-none">
           <button class="filter-btn active" data-filter="all">All</button>
-          <button class="filter-btn" data-filter="editing">Editing</button>
-          <button class="filter-btn" data-filter="direction">Direction</button>
-          <button class="filter-btn" data-filter="cinematography">Camera</button>
-          <button class="filter-btn" data-filter="color-grading">Color</button>
-          <button class="filter-btn" data-filter="music-video">Music Videos</button>
+          <button class="filter-btn" data-filter="films">Films</button>
+          <button class="filter-btn" data-filter="sports">Sports</button>
+          <button class="filter-btn" data-filter="songs">Songs</button>
           <button class="filter-btn" data-filter="commercials">Commercials</button>
+          <button class="filter-btn" data-filter="digital">Digital</button>
+          <button class="filter-btn" data-filter="political">Political</button>
         </div>
       </div>
 
