@@ -462,16 +462,29 @@ function renderPortfolio(filterCategory = "all") {
 
   container.innerHTML = filtered.map(project => {
     const rolesMarkup = project.roles.map(r => `<span class="project-role-tag">${r}</span>`).join("");
-    
+    const platformLabel = project.platform || (project.youtubeId ? "YouTube" : project.facebookUrl ? "Facebook" : project.instagramUrl ? "Instagram" : "Video");
+
+    const mediaVisual = project.coverImage
+      ? `<img 
+          src="${project.coverImage}" 
+          alt="${project.title} - Midnight Sun Studios" 
+          loading="lazy"
+          onerror="this.onerror=null; this.parentElement.style.background='${project.fallbackCover}'; this.style.display='none';" 
+        />`
+      : `<div class="w-full h-full flex items-center justify-center relative" style="background: ${project.fallbackCover};">
+          <div class="absolute inset-0 bg-[radial-gradient(circle_at_center,rgba(230,167,60,0.16),transparent_65%)]"></div>
+          <div class="flex flex-col items-center gap-2 opacity-40 group-hover:opacity-75 transition-opacity duration-500 -translate-y-4">
+            <svg class="w-10 h-10 text-amber-300" fill="none" stroke="currentColor" stroke-width="1.4" viewBox="0 0 24 24">
+              <polygon points="5 3 19 12 5 21 5 3"></polygon>
+            </svg>
+            <span class="text-[9px] font-mono uppercase tracking-[0.35em] text-amber-200">${platformLabel} Production</span>
+          </div>
+        </div>`;
+
     return `
       <article class="project-card group" onclick="openProjectModal('${project.id}')" tabindex="0" role="button" aria-label="View ${project.title} details">
         <div class="img-container">
-          <img 
-            src="${project.coverImage}" 
-            alt="${project.title} - Midnight Sun Studios" 
-            loading="lazy"
-            onerror="this.onerror=null; this.parentElement.style.background='${project.fallbackCover}'; this.style.display='none';" 
-          />
+          ${mediaVisual}
           <div class="overlay">
             <div class="w-full">
               <div class="flex flex-wrap items-center mb-1">
@@ -484,6 +497,10 @@ function renderPortfolio(filterCategory = "all") {
                 ${project.tagline}
               </p>
             </div>
+          </div>
+          <!-- Platform Tag -->
+          <div class="absolute top-3.5 left-3.5 bg-black/75 backdrop-blur-md px-2.5 py-1 rounded-full border border-white/10 text-[9px] font-mono uppercase tracking-[0.22em] text-white/75 group-hover:border-amber-400/40 group-hover:text-amber-300 transition-colors">
+            ${platformLabel}
           </div>
           <!-- Center Play Indicator on Hover -->
           <div class="absolute inset-0 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-300 pointer-events-none">
@@ -515,7 +532,7 @@ function renderPortfolio(filterCategory = "all") {
    7. CATEGORY FILTER BUTTONS
    -------------------------------------------------------------------------- */
 function initFilterButtons() {
-  const buttons = document.querySelectorAll(".filter-btn");
+  const buttons = document.querySelectorAll("#works [data-filter]");
   buttons.forEach(btn => {
     btn.addEventListener("click", () => {
       buttons.forEach(b => b.classList.remove("active"));

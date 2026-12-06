@@ -29,14 +29,29 @@
       `;
     }
 
-    const galleryHtml = (project.gallery || []).map(img => `
-      <div class="rounded-xl overflow-hidden border border-white/10 aspect-video">
-        <img src="${img}" alt="Production still" class="w-full h-full object-cover hover:scale-105 transition-transform duration-500" loading="lazy" />
-      </div>
-    `).join("");
-
-    const mediaEmbedHtml = project.youtubeId 
+    const galleryItems = project.gallery || [];
+    const galleryHtml = galleryItems.length
       ? `
+        <!-- Behind The Scenes Frame Stills -->
+        <div class="space-y-3 pt-2">
+          <h4 class="text-sm font-semibold text-gray-200">Production & Color Stills</h4>
+          <div class="grid grid-cols-1 sm:grid-cols-3 gap-3">
+            ${galleryItems.map(img => `
+              <div class="rounded-xl overflow-hidden border border-white/10 aspect-video">
+                <img src="${img}" alt="Production still" class="w-full h-full object-cover hover:scale-105 transition-transform duration-500" loading="lazy" />
+              </div>
+            `).join("")}
+          </div>
+        </div>
+      `
+      : "";
+
+    const platformName = project.platform || (project.youtubeId ? "YouTube" : project.facebookUrl ? "Facebook" : project.instagramUrl ? "Instagram" : "External");
+    const externalUrl = project.externalUrl || (project.youtubeId ? `https://www.youtube.com/watch?v=${project.youtubeId}` : project.facebookUrl || project.instagramUrl || "");
+
+    let mediaEmbedHtml = "";
+    if (project.youtubeId) {
+      mediaEmbedHtml = `
         <div class="relative w-full aspect-video bg-black rounded-t-xl overflow-hidden border-b border-white/10">
           <iframe 
             id="projectDetailIframe" 
@@ -48,8 +63,43 @@
             allowfullscreen>
           </iframe>
         </div>
-      `
-      : `
+      `;
+    } else if (project.facebookUrl) {
+      const fbPluginSrc = `https://www.facebook.com/plugins/video.php?href=${encodeURIComponent(project.facebookUrl)}&show_text=false&autoplay=true`;
+      mediaEmbedHtml = `
+        <div class="relative w-full aspect-video bg-black rounded-t-xl overflow-hidden border-b border-white/10">
+          <iframe 
+            id="projectDetailIframe" 
+            class="w-full h-full" 
+            src="${fbPluginSrc}" 
+            title="${project.title}" 
+            frameborder="0" 
+            scrolling="no" 
+            allow="autoplay; clipboard-write; encrypted-media; picture-in-picture; web-share" 
+            allowfullscreen>
+          </iframe>
+        </div>
+      `;
+    } else if (project.instagramCode) {
+      const igEmbedSrc = `https://www.instagram.com/reel/${project.instagramCode}/embed/`;
+      mediaEmbedHtml = `
+        <div class="relative w-full bg-black rounded-t-xl overflow-hidden border-b border-white/10 flex justify-center py-4">
+          <div class="w-full max-w-[360px] h-[520px] rounded-xl overflow-hidden border border-white/10 bg-black">
+            <iframe 
+              id="projectDetailIframe" 
+              class="w-full h-full" 
+              src="${igEmbedSrc}" 
+              title="${project.title}" 
+              frameborder="0" 
+              scrolling="no" 
+              allowtransparency="true" 
+              allowfullscreen>
+            </iframe>
+          </div>
+        </div>
+      `;
+    } else {
+      mediaEmbedHtml = `
         <div class="relative w-full aspect-video bg-black/80 rounded-t-xl overflow-hidden border-b border-white/10">
           <video 
             id="projectDetailVideo" 
@@ -62,9 +112,27 @@
           </video>
         </div>
       `;
+    }
+
+    const externalActionBar = externalUrl
+      ? `
+        <div class="px-6 md:px-8 py-3 bg-white/[0.02] border-b border-white/10 flex flex-wrap items-center justify-between gap-3">
+          <span class="text-[11px] font-mono uppercase tracking-[0.2em] text-white/50">
+            Streaming via ${platformName}
+          </span>
+          <a href="${externalUrl}" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 text-xs font-mono uppercase tracking-[0.18em] text-amber-400 hover:text-amber-300 transition-colors">
+            <span>Open on ${platformName}</span>
+            <svg width="13" height="13" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6M15 3h6v6M10 14L21 3"/>
+            </svg>
+          </a>
+        </div>
+      `
+      : "";
 
     projectModalContent.innerHTML = `
       ${mediaEmbedHtml}
+      ${externalActionBar}
 
       <div class="p-6 md:p-8 space-y-6">
         <div>
@@ -137,13 +205,7 @@
           </div>
         </div>
 
-        <!-- Behind The Scenes Frame Stills -->
-        <div class="space-y-3 pt-2">
-          <h4 class="text-sm font-semibold text-gray-200">Production & Color Stills</h4>
-          <div class="grid grid-cols-1 sm:grid-cols-3 gap-3">
-            ${galleryHtml}
-          </div>
-        </div>
+        ${galleryHtml}
 
         <div class="pt-4 flex justify-between items-center border-t border-white/10">
           <button onclick="closeProjectModal()" class="btn-secondary text-xs px-5 py-2">
