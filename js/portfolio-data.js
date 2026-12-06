@@ -1,14 +1,15 @@
 /* ==========================================================================
    MIDNIGHT SUN STUDIOS — OFFICIAL WORKS PORTFOLIO REPOSITORY
    Complete curated catalog from BHP WORK LINKS.pdf (62 Official Productions)
-   "All work" displays featured curated highlights across every category;
-   each category tab displays all productions in that section.
+   All YouTube titles verified against official YouTube metadata.
+   "All work" displays 10 featured curated highlights; each section tab displays
+   6 initial videos with "Show More Work" to reveal the complete section.
    ========================================================================== */
 
 const portfolioProjects = [
   {
-    "id": "t20-wc-2026-battle-of-sixes",
-    "title": "Battle of Sixes",
+    "id": "battle-of-sixes-2026",
+    "title": "Battle of Sixes: 2026 T20 World Cup",
     "typeLabel": "CRICKET",
     "credit": "Sahil Tagotra",
     "featured": true,
@@ -25,11 +26,11 @@ const portfolioProjects = [
     "year": "2026",
     "duration": "YouTube",
     "platform": "YouTube",
-    "youtubeId": "Bi8wDjspkBw",
-    "externalUrl": "https://www.youtube.com/watch?v=Bi8wDjspkBw&feature=youtu.be",
-    "coverImage": "https://img.youtube.com/vi/Bi8wDjspkBw/hqdefault.jpg",
+    "youtubeId": "zCwTyFZ0hHs",
+    "externalUrl": "https://www.youtube.com/watch?v=zCwTyFZ0hHs",
+    "coverImage": "https://img.youtube.com/vi/zCwTyFZ0hHs/hqdefault.jpg",
     "fallbackCover": "radial-gradient(circle at 50% 45%, rgba(180,120,45,0.28), #120d08 75%)",
-    "synopsis": "The 2026 ICC Men's T20 World Cup is officially the most explosive ever, featuring a massive showcase of tournament sixes.",
+    "synopsis": "The 2026 ICC Men's T20 World Cup is officially the most explosive ever, featuring a massive showcase of 502+ tournament sixes.",
     "technicalSpecs": {
       "camera": "Tournament Broadcast Feeds",
       "aspectRatio": "16:9 Broadcast",
@@ -38,12 +39,12 @@ const portfolioProjects = [
     }
   },
   {
-    "id": "trailer-cutdown-1",
-    "title": "Trailer Cutdown 1",
-    "typeLabel": "TRAILER CUTDOWN",
+    "id": "zee5-biggest-blockbusters-2022",
+    "title": "The Biggest Blockbusters of 2022 | ZEE5",
+    "typeLabel": "FILM PROMO",
     "credit": "Nikhil Ingle",
     "featured": true,
-    "tagline": "Theatrical trailer cutdown crafted for dramatic pacing and audience hook.",
+    "tagline": "ZEE5 blockbuster showcase promo cut crafted for dramatic pacing.",
     "category": [
       "films"
     ],
@@ -51,29 +52,29 @@ const portfolioProjects = [
       "Trailer Editor",
       "Sound Sync"
     ],
-    "client": "Feature Film",
-    "year": "2025",
+    "client": "ZEE5",
+    "year": "2022",
     "duration": "YouTube",
     "platform": "YouTube",
     "youtubeId": "msTe090MuVM",
     "externalUrl": "https://youtu.be/msTe090MuVM",
     "coverImage": "https://img.youtube.com/vi/msTe090MuVM/hqdefault.jpg",
     "fallbackCover": "radial-gradient(circle at 50% 45%, rgba(180,120,45,0.28), #120d08 75%)",
-    "synopsis": "High-tension theatrical trailer cutdown balancing dramatic beats, dialogue hooks, and percussive momentum.",
+    "synopsis": "High-energy promotional trailer cutdown for ZEE5 showcasing major 2022 blockbuster releases.",
     "technicalSpecs": {
       "camera": "Theatrical Feature Source",
-      "aspectRatio": "2.39:1 Scope",
-      "grade": "Theatrical Release Master",
-      "sound": "Surround Trailer Mix"
+      "aspectRatio": "16:9 OTT Promo",
+      "grade": "OTT Release Master",
+      "sound": "Stereo Trailer Mix"
     }
   },
   {
     "id": "tuborg-pop-the-bottle",
-    "title": "Tuborg: Pop the Bottle",
+    "title": "Tuborg: Pop The Bottle",
     "typeLabel": "MUSIC VIDEO",
     "credit": "Nikhil Ingle",
     "featured": true,
-    "tagline": "Official Tuborg music video edit featuring kinetic choreography and beat cuts.",
+    "tagline": "Pop The Bottle \u2014 Vishal & Shekhar, Badshah, AKASA, Pulkit Samrat & Nora Fatehi.",
     "category": [
       "songs"
     ],
@@ -81,7 +82,7 @@ const portfolioProjects = [
       "Video Editor",
       "Rhythm Assembly"
     ],
-    "client": "Tuborg",
+    "client": "Tuborg / Sony Music India",
     "year": "2024",
     "duration": "YouTube",
     "platform": "YouTube",
@@ -89,7 +90,7 @@ const portfolioProjects = [
     "externalUrl": "https://www.youtube.com/watch?v=1EirCiX2ejU",
     "coverImage": "https://img.youtube.com/vi/1EirCiX2ejU/hqdefault.jpg",
     "fallbackCover": "radial-gradient(circle at 50% 45%, rgba(180,120,45,0.28), #120d08 75%)",
-    "synopsis": "High-energy party music video edit for Tuborg Pop The Bottle uniting dance performance with rhythmic pacing.",
+    "synopsis": "High-energy party music video edit for Tuborg Pop The Bottle uniting dance choreography with rhythmic beat cuts.",
     "technicalSpecs": {
       "camera": "Cinema Production Package",
       "aspectRatio": "2.39:1 Widescreen",
@@ -98,12 +99,12 @@ const portfolioProjects = [
     }
   },
   {
-    "id": "tv-commercial-1",
-    "title": "TV Commercial 1",
+    "id": "pepe-jeans-tvc",
+    "title": "Pepe Jeans \u2014 TV Commercial",
     "typeLabel": "TV COMMERCIAL",
     "credit": "Nikhil Ingle",
     "featured": true,
-    "tagline": "Television commercial spot cut for broadcast clarity and crisp pacing.",
+    "tagline": "Pepe Jeans brand television commercial edited for broadcast clarity.",
     "category": [
       "commercials"
     ],
@@ -111,15 +112,15 @@ const portfolioProjects = [
       "Commercial Editor",
       "Post-Production"
     ],
-    "client": "Broadcast TVC",
-    "year": "2025",
+    "client": "Pepe Jeans",
+    "year": "2024",
     "duration": "YouTube",
     "platform": "YouTube",
     "youtubeId": "GgLEgGogzBg",
     "externalUrl": "https://youtu.be/GgLEgGogzBg",
     "coverImage": "https://img.youtube.com/vi/GgLEgGogzBg/hqdefault.jpg",
     "fallbackCover": "radial-gradient(circle at 50% 45%, rgba(180,120,45,0.28), #120d08 75%)",
-    "synopsis": "Broadcast television commercial cut built around tight visual rhythm, clean transitions, and clear brand storytelling.",
+    "synopsis": "Commercial film for Pepe Jeans built around tight visual rhythm, sleek transitions, and modern brand styling.",
     "technicalSpecs": {
       "camera": "Commercial Cinema Source",
       "aspectRatio": "16:9 Broadcast",
@@ -189,12 +190,12 @@ const portfolioProjects = [
     }
   },
   {
-    "id": "google-apna-time-aayega",
-    "title": "Google \u2014 Apna Time Aayega",
+    "id": "google-be-unstoppable",
+    "title": "Google \u2014 Be Unstoppable (Apna Time Aayega)",
     "typeLabel": "TV COMMERCIAL",
     "credit": "Nikhil Ingle",
     "featured": true,
-    "tagline": "Google India campaign film celebrating ambition and digital momentum.",
+    "tagline": "Be Unstoppable #WithALittleHelp from Google India.",
     "category": [
       "commercials"
     ],
@@ -210,7 +211,7 @@ const portfolioProjects = [
     "externalUrl": "https://www.youtube.com/watch?v=YdQPvLKQm2I&pp=ygUXZ29vZ2xlIGFwbmEgdGltZSBhYXllZ2E%3D",
     "coverImage": "https://img.youtube.com/vi/YdQPvLKQm2I/hqdefault.jpg",
     "fallbackCover": "radial-gradient(circle at 50% 45%, rgba(180,120,45,0.28), #120d08 75%)",
-    "synopsis": "Commercial film edit for Google Apna Time Aayega pairing upbeat rhythmic montage with inspirational storytelling.",
+    "synopsis": "Commercial film edit for Google India pairing upbeat rhythmic montage with inspirational everyday stories.",
     "technicalSpecs": {
       "camera": "Commercial Cinema Package",
       "aspectRatio": "16:9 Broadcast",
@@ -219,12 +220,12 @@ const portfolioProjects = [
     }
   },
   {
-    "id": "hero-isl-football-promo",
-    "title": "Indian Super League \u2014 Football Promo",
+    "id": "laliga-retro-matchday-fancode",
+    "title": "LALIGA Retro Matchday \u2014 FanCode",
     "typeLabel": "FOOTBALL",
     "credit": "Nikhil Ingle",
     "featured": true,
-    "tagline": "High-tempo Indian Super League football promotional edit.",
+    "tagline": "Retro Matchday Takes Over LALIGA \u2014 Live on FanCode.",
     "category": [
       "sports"
     ],
@@ -232,29 +233,59 @@ const portfolioProjects = [
       "Sports Editor",
       "Broadcast Promo"
     ],
-    "client": "Indian Super League",
-    "year": "2024",
+    "client": "FanCode / LALIGA",
+    "year": "2025",
     "duration": "YouTube",
     "platform": "YouTube",
     "youtubeId": "Hj49-eGOlxw",
     "externalUrl": "https://www.youtube.com/watch?v=Hj49-eGOlxw",
     "coverImage": "https://img.youtube.com/vi/Hj49-eGOlxw/hqdefault.jpg",
     "fallbackCover": "radial-gradient(circle at 50% 45%, rgba(180,120,45,0.28), #120d08 75%)",
-    "synopsis": "Adrenaline-driven ISL football promo showcasing decisive strikes, tackles, and stadium atmosphere.",
+    "synopsis": "High-tempo football promotional spot for LALIGA Retro Matchday on FanCode.",
     "technicalSpecs": {
-      "camera": "ISL Broadcast Feeds",
+      "camera": "Broadcast Feeds",
       "aspectRatio": "16:9 Broadcast",
-      "grade": "Sports Contrast Profile",
+      "grade": "Retro Sports Profile",
       "sound": "Broadcast Mix"
     }
   },
   {
-    "id": "valentines-day-teaser-1",
-    "title": "Valentine\u2019s Day Teaser 1",
+    "id": "dashavatar-success-trailer",
+    "title": "Dashavatar \u2014 Success Trailer",
+    "typeLabel": "TRAILER CUTDOWN",
+    "credit": "Nikhil Ingle",
+    "featured": true,
+    "tagline": "Dashavatar official success trailer cutdown.",
+    "category": [
+      "films"
+    ],
+    "roles": [
+      "Trailer Editor",
+      "Sound Sync"
+    ],
+    "client": "Zee Studios Marathi",
+    "year": "2025",
+    "duration": "YouTube",
+    "platform": "YouTube",
+    "youtubeId": "hJnPuvDNss0",
+    "externalUrl": "https://www.youtube.com/watch?v=hJnPuvDNss0&pp=ygUSZGFzaGF2YXRhciB0cmFpbGVy",
+    "coverImage": "https://img.youtube.com/vi/hJnPuvDNss0/hqdefault.jpg",
+    "fallbackCover": "radial-gradient(circle at 50% 45%, rgba(180,120,45,0.28), #120d08 75%)",
+    "synopsis": "Official theatrical success trailer cutdown for Dashavatar (Zee Studios Marathi).",
+    "technicalSpecs": {
+      "camera": "Cinema Feature Package",
+      "aspectRatio": "2.39:1 Scope",
+      "grade": "Theatrical Master",
+      "sound": "Surround Mix"
+    }
+  },
+  {
+    "id": "valentines-day-teaser-red-dress",
+    "title": "Valentine\u2019s Day Teaser \u2014 Red Dress",
     "typeLabel": "DIGITAL TEASER",
     "credit": "Sahil Tagotra",
     "featured": true,
-    "tagline": "Short-form Valentine\u2019s Day teaser edit capturing romantic visuals and mood.",
+    "tagline": "Short-form Valentine\u2019s Day teaser capturing romantic visuals and mood.",
     "category": [
       "digital"
     ],
@@ -270,7 +301,7 @@ const portfolioProjects = [
     "externalUrl": "https://youtu.be/c6Ch3Vr_0dI",
     "coverImage": "https://img.youtube.com/vi/c6Ch3Vr_0dI/hqdefault.jpg",
     "fallbackCover": "radial-gradient(circle at 50% 45%, rgba(180,120,45,0.28), #120d08 75%)",
-    "synopsis": "Short-form Valentine\u2019s Day teaser edits capturing romantic visuals and mood, ideal for social media promotions and audience engagement.",
+    "synopsis": "Short-form Valentine\u2019s Day teaser edit capturing romantic visuals and mood for social media engagement.",
     "technicalSpecs": {
       "camera": "Digital Cinema Source",
       "aspectRatio": "16:9 / Social",
@@ -279,11 +310,11 @@ const portfolioProjects = [
     }
   },
   {
-    "id": "trailer-cutdown-2",
-    "title": "Trailer Cutdown 2",
-    "typeLabel": "TRAILER CUTDOWN",
+    "id": "salman-khan-prime-video-promo",
+    "title": "Salman Khan Promo \u2014 Amazon Prime Video",
+    "typeLabel": "FILM PROMO",
     "credit": "Nikhil Ingle",
-    "tagline": "Narrative trailer cutdown crafted for theatrical release.",
+    "tagline": "Amazon Prime Video promotional cutdown featuring Salman Khan.",
     "category": [
       "films"
     ],
@@ -291,28 +322,28 @@ const portfolioProjects = [
       "Trailer Editor",
       "Pacing"
     ],
-    "client": "Feature Film",
-    "year": "2025",
+    "client": "Amazon Prime Video",
+    "year": "2024",
     "duration": "YouTube",
     "platform": "YouTube",
     "youtubeId": "8UtaJwij7Yo",
     "externalUrl": "https://www.youtube.com/watch?v=8UtaJwij7Yo",
     "coverImage": "https://img.youtube.com/vi/8UtaJwij7Yo/hqdefault.jpg",
     "fallbackCover": "radial-gradient(circle at 50% 45%, rgba(180,120,45,0.28), #120d08 75%)",
-    "synopsis": "Theatrical trailer cutdown structuring character beats, rising sound design, and dramatic pacing.",
+    "synopsis": "Promotional trailer cutdown for Amazon Prime Video highlighting star presence and action momentum.",
     "technicalSpecs": {
       "camera": "Feature Film Source",
-      "aspectRatio": "2.39:1 Scope",
-      "grade": "Theatrical Release Master",
+      "aspectRatio": "16:9 OTT Promo",
+      "grade": "OTT Release Master",
       "sound": "Surround Mix"
     }
   },
   {
-    "id": "trailer-cutdown-3",
-    "title": "Trailer Cutdown 3",
-    "typeLabel": "TRAILER CUTDOWN",
+    "id": "theeran-adhigaaram-ondru-prime",
+    "title": "Theeran Adhigaaram Ondru \u2014 Prime Video",
+    "typeLabel": "FILM PROMO",
     "credit": "Nikhil Ingle",
-    "tagline": "High-contrast theatrical promo cutdown engineered for digital buzz.",
+    "tagline": "Amazon Prime Video promo cutdown for Theeran Adhigaaram Ondru.",
     "category": [
       "films"
     ],
@@ -320,28 +351,28 @@ const portfolioProjects = [
       "Trailer Editor",
       "Post-Production"
     ],
-    "client": "Feature Film",
-    "year": "2025",
+    "client": "Amazon Prime Video",
+    "year": "2024",
     "duration": "YouTube",
     "platform": "YouTube",
     "youtubeId": "ZFsNZOuZHQQ",
     "externalUrl": "https://youtu.be/ZFsNZOuZHQQ?list=PL4pQzpfIP6ckER1XOoA0sCdwi8QTwLrVE",
     "coverImage": "https://img.youtube.com/vi/ZFsNZOuZHQQ/hqdefault.jpg",
     "fallbackCover": "radial-gradient(circle at 50% 45%, rgba(180,120,45,0.28), #120d08 75%)",
-    "synopsis": "Fast-paced promo cutdown combining tight dialogue edits with rhythmic visual momentum.",
+    "synopsis": "Fast-paced thriller promo cutdown for Theeran Adhigaaram Ondru on Amazon Prime Video.",
     "technicalSpecs": {
       "camera": "Feature Film Source",
-      "aspectRatio": "2.39:1 Scope",
-      "grade": "Theatrical Release Master",
+      "aspectRatio": "16:9 OTT Promo",
+      "grade": "OTT Release Master",
       "sound": "Stereo Master"
     }
   },
   {
-    "id": "dashavatar-trailer-1",
-    "title": "Dashavatar Trailer 1",
+    "id": "dashavatar-malayalam-trailer",
+    "title": "Dashavatar (Malayalam) \u2014 Official Trailer",
     "typeLabel": "TRAILER CUTDOWN",
     "credit": "Nikhil Ingle",
-    "tagline": "Official Dashavatar trailer cutdown.",
+    "tagline": "Official Malayalam theatrical trailer cutdown for Dashavatar.",
     "category": [
       "films"
     ],
@@ -349,36 +380,7 @@ const portfolioProjects = [
       "Trailer Editor",
       "Sound Sync"
     ],
-    "client": "Dashavatar",
-    "year": "2025",
-    "duration": "YouTube",
-    "platform": "YouTube",
-    "youtubeId": "hJnPuvDNss0",
-    "externalUrl": "https://www.youtube.com/watch?v=hJnPuvDNss0&pp=ygUSZGFzaGF2YXRhciB0cmFpbGVy",
-    "coverImage": "https://img.youtube.com/vi/hJnPuvDNss0/hqdefault.jpg",
-    "fallbackCover": "radial-gradient(circle at 50% 45%, rgba(180,120,45,0.28), #120d08 75%)",
-    "synopsis": "Official theatrical trailer cutdown for Dashavatar, highlighting mythic atmosphere and ensemble drama.",
-    "technicalSpecs": {
-      "camera": "Cinema Feature Package",
-      "aspectRatio": "2.39:1 Scope",
-      "grade": "Theatrical Master",
-      "sound": "Surround Mix"
-    }
-  },
-  {
-    "id": "dashavatar-trailer-2",
-    "title": "Dashavatar Trailer 2",
-    "typeLabel": "TRAILER CUTDOWN",
-    "credit": "Nikhil Ingle",
-    "tagline": "Follow-up theatrical trailer cutdown for Dashavatar.",
-    "category": [
-      "films"
-    ],
-    "roles": [
-      "Trailer Editor",
-      "Sound Sync"
-    ],
-    "client": "Dashavatar",
+    "client": "Zee Studios",
     "year": "2025",
     "duration": "YouTube",
     "platform": "YouTube",
@@ -386,7 +388,7 @@ const portfolioProjects = [
     "externalUrl": "https://www.youtube.com/watch?v=hh3kGgxI6Is&pp=ygUSZGFzaGF2YXRhciB0cmFpbGVy",
     "coverImage": "https://img.youtube.com/vi/hh3kGgxI6Is/hqdefault.jpg",
     "fallbackCover": "radial-gradient(circle at 50% 45%, rgba(180,120,45,0.28), #120d08 75%)",
-    "synopsis": "Second theatrical trailer cutdown for Dashavatar focusing on heightened suspense and dramatic confrontation.",
+    "synopsis": "Official Malayalam theatrical trailer for Dashavatar (Zee Studios) focusing on suspense and scale.",
     "technicalSpecs": {
       "camera": "Cinema Feature Package",
       "aspectRatio": "2.39:1 Scope",
@@ -396,10 +398,9 @@ const portfolioProjects = [
   },
   {
     "id": "percept-picture-company",
-    "title": "Percept Picture Company",
+    "title": "Percept Picture Company \u2014 Film Showreel",
     "typeLabel": "FILM PROMOTION",
     "credit": "Sahil Tagotra",
-    "featured": true,
     "tagline": "Collaborative projects and film promotions handled for Percept Picture Company.",
     "category": [
       "films",
@@ -426,41 +427,11 @@ const portfolioProjects = [
     }
   },
   {
-    "id": "virat-vt-song",
-    "title": "Virat VT Song",
+    "id": "usa-vs-pakistan-recap-t20wc",
+    "title": "History Repeats or Revenge? USA vs Pakistan",
     "typeLabel": "CRICKET",
     "credit": "Sahil Tagotra",
-    "tagline": "Visual treatment combining music and sports persona for energetic fan engagement.",
-    "category": [
-      "sports",
-      "digital"
-    ],
-    "roles": [
-      "Sports Video Editor",
-      "Music Integration"
-    ],
-    "client": "Cricket Broadcast / Digital",
-    "year": "2025",
-    "duration": "YouTube",
-    "platform": "YouTube",
-    "youtubeId": "zCwTyFZ0hHs",
-    "externalUrl": "https://www.youtube.com/watch?v=zCwTyFZ0hHs",
-    "coverImage": "https://img.youtube.com/vi/zCwTyFZ0hHs/hqdefault.jpg",
-    "fallbackCover": "radial-gradient(circle at 50% 45%, rgba(180,120,45,0.28), #120d08 75%)",
-    "synopsis": "A visual treatment combining music and sports persona for an energetic fan engagement video.",
-    "technicalSpecs": {
-      "camera": "Broadcast & Archive Feeds",
-      "aspectRatio": "16:9 Broadcast",
-      "grade": "Sports Broadcast Profile",
-      "sound": "Music & Commentary Mix"
-    }
-  },
-  {
-    "id": "usa-vs-pakistan-t20wc-2026",
-    "title": "History Repeats or Revenge? USA vs Pakistan!",
-    "typeLabel": "CRICKET",
-    "credit": "Sahil Tagotra",
-    "tagline": "T20 World Cup 2026 matchup promo building dramatic pre-game tension.",
+    "tagline": "USA vs Pakistan T20 World Cup 2026 rivalry & 2024 recap promo.",
     "category": [
       "sports",
       "digital"
@@ -473,11 +444,11 @@ const portfolioProjects = [
     "year": "2026",
     "duration": "YouTube",
     "platform": "YouTube",
-    "youtubeId": "FNf_b_6fKXA",
-    "externalUrl": "https://www.youtube.com/watch?v=FNf_b_6fKXA",
-    "coverImage": "https://img.youtube.com/vi/FNf_b_6fKXA/hqdefault.jpg",
+    "youtubeId": "Bi8wDjspkBw",
+    "externalUrl": "https://www.youtube.com/watch?v=Bi8wDjspkBw&feature=youtu.be",
+    "coverImage": "https://img.youtube.com/vi/Bi8wDjspkBw/hqdefault.jpg",
     "fallbackCover": "radial-gradient(circle at 50% 45%, rgba(180,120,45,0.28), #120d08 75%)",
-    "synopsis": "T20 World Cup 2026 matchup feature framing the USA vs Pakistan clash.",
+    "synopsis": "Recap and buildup for the USA vs Pakistan T20 World Cup clash.",
     "technicalSpecs": {
       "camera": "4K Broadcast Feeds",
       "aspectRatio": "16:9 Broadcast",
@@ -490,7 +461,7 @@ const portfolioProjects = [
     "title": "Afghanistan: The Ultimate Fighters of T20WC 2026",
     "typeLabel": "CRICKET",
     "credit": "Sahil Tagotra",
-    "tagline": "T20 World Cup 2026 feature celebrating Afghanistan's fearless campaign.",
+    "tagline": "T20 World Cup 2026 journey celebrating Afghanistan's fearless campaign.",
     "category": [
       "sports",
       "digital"
@@ -503,11 +474,11 @@ const portfolioProjects = [
     "year": "2026",
     "duration": "YouTube",
     "platform": "YouTube",
-    "youtubeId": "ylK0vqdr6nw",
-    "externalUrl": "https://www.youtube.com/watch?v=ylK0vqdr6nw",
-    "coverImage": "https://img.youtube.com/vi/ylK0vqdr6nw/hqdefault.jpg",
+    "youtubeId": "FNf_b_6fKXA",
+    "externalUrl": "https://www.youtube.com/watch?v=FNf_b_6fKXA",
+    "coverImage": "https://img.youtube.com/vi/FNf_b_6fKXA/hqdefault.jpg",
     "fallbackCover": "radial-gradient(circle at 50% 45%, rgba(180,120,45,0.28), #120d08 75%)",
-    "synopsis": "Spotlight feature capturing Afghanistan's grit and intensity at the 2026 T20 World Cup.",
+    "synopsis": "Spotlight journey feature capturing Afghanistan's grit and intensity at the 2026 T20 World Cup.",
     "technicalSpecs": {
       "camera": "4K Broadcast Feeds",
       "aspectRatio": "16:9 Broadcast",
@@ -520,7 +491,7 @@ const portfolioProjects = [
     "title": "Abhishek Sharma: The T20 Phenom",
     "typeLabel": "CRICKET",
     "credit": "Sahil Tagotra",
-    "tagline": "2026 T20 World Cup spotlight showcasing Abhishek Sharma's explosive hitting.",
+    "tagline": "2026 T20 World Cup montage showcasing Abhishek Sharma's explosive hitting.",
     "category": [
       "sports",
       "digital"
@@ -533,11 +504,11 @@ const portfolioProjects = [
     "year": "2026",
     "duration": "YouTube",
     "platform": "YouTube",
-    "youtubeId": "h8NAAVoEMzk",
-    "externalUrl": "https://www.youtube.com/watch?v=h8NAAVoEMzk",
-    "coverImage": "https://img.youtube.com/vi/h8NAAVoEMzk/hqdefault.jpg",
+    "youtubeId": "ylK0vqdr6nw",
+    "externalUrl": "https://www.youtube.com/watch?v=ylK0vqdr6nw",
+    "coverImage": "https://img.youtube.com/vi/ylK0vqdr6nw/hqdefault.jpg",
     "fallbackCover": "radial-gradient(circle at 50% 45%, rgba(180,120,45,0.28), #120d08 75%)",
-    "synopsis": "Player spotlight cut highlighting Abhishek Sharma's fearless strokeplay during the 2026 T20 World Cup.",
+    "synopsis": "Player montage highlighting Abhishek Sharma's fearless strokeplay during the 2026 T20 World Cup.",
     "technicalSpecs": {
       "camera": "4K Broadcast Feeds",
       "aspectRatio": "16:9 Broadcast",
@@ -563,9 +534,9 @@ const portfolioProjects = [
     "year": "2026",
     "duration": "YouTube",
     "platform": "YouTube",
-    "youtubeId": "jm8s8ibPpM0",
-    "externalUrl": "https://www.youtube.com/watch?v=jm8s8ibPpM0",
-    "coverImage": "https://img.youtube.com/vi/jm8s8ibPpM0/hqdefault.jpg",
+    "youtubeId": "h8NAAVoEMzk",
+    "externalUrl": "https://www.youtube.com/watch?v=h8NAAVoEMzk",
+    "coverImage": "https://img.youtube.com/vi/h8NAAVoEMzk/hqdefault.jpg",
     "fallbackCover": "radial-gradient(circle at 50% 45%, rgba(180,120,45,0.28), #120d08 75%)",
     "synopsis": "High-voltage India vs Pakistan Battle of Sixes montage from the 2026 T20 World Cup.",
     "technicalSpecs": {
@@ -580,7 +551,7 @@ const portfolioProjects = [
     "title": "United in Triumph: The Nation Backs Team India",
     "typeLabel": "CRICKET",
     "credit": "Sahil Tagotra",
-    "tagline": "Battle of Sixes \u2014 Thiruvananthapuram showdown hype edit.",
+    "tagline": "Team India T20 World Cup 2026 anthem & fan wishes montage.",
     "category": [
       "sports",
       "digital"
@@ -593,11 +564,41 @@ const portfolioProjects = [
     "year": "2026",
     "duration": "YouTube",
     "platform": "YouTube",
+    "youtubeId": "jm8s8ibPpM0",
+    "externalUrl": "https://www.youtube.com/watch?v=jm8s8ibPpM0",
+    "coverImage": "https://img.youtube.com/vi/jm8s8ibPpM0/hqdefault.jpg",
+    "fallbackCover": "radial-gradient(circle at 50% 45%, rgba(180,120,45,0.28), #120d08 75%)",
+    "synopsis": "United in triumph as the nation rallies behind Team India for the T20 World Cup.",
+    "technicalSpecs": {
+      "camera": "4K Broadcast Feeds",
+      "aspectRatio": "16:9 Broadcast",
+      "grade": "Sports Broadcast",
+      "sound": "Broadcast Audio"
+    }
+  },
+  {
+    "id": "battle-of-sixes-thiruvananthapuram",
+    "title": "Battle of Sixes: Thiruvananthapuram Showdown",
+    "typeLabel": "CRICKET",
+    "credit": "Sahil Tagotra",
+    "tagline": "The Battle of Sixes heads into the final showdown in Thiruvananthapuram.",
+    "category": [
+      "sports",
+      "digital"
+    ],
+    "roles": [
+      "Sports Video Editor",
+      "Hype Montage"
+    ],
+    "client": "Team India / Broadcast",
+    "year": "2026",
+    "duration": "YouTube",
+    "platform": "YouTube",
     "youtubeId": "sYZthnw5YnI",
     "externalUrl": "https://youtu.be/sYZthnw5YnI",
     "coverImage": "https://img.youtube.com/vi/sYZthnw5YnI/hqdefault.jpg",
     "fallbackCover": "radial-gradient(circle at 50% 45%, rgba(180,120,45,0.28), #120d08 75%)",
-    "synopsis": "The Battle of Sixes heats up heading into the final showdown in Thiruvananthapuram.",
+    "synopsis": "Pre-match hype edit as the Battle of Sixes reaches the final showdown in Thiruvananthapuram.",
     "technicalSpecs": {
       "camera": "4K Broadcast Feeds",
       "aspectRatio": "16:9 Broadcast",
@@ -700,7 +701,7 @@ const portfolioProjects = [
     "title": "Explosive MI: The Run-Fest Continues",
     "typeLabel": "CRICKET",
     "credit": "Sahil Tagotra",
-    "tagline": "IPL 2025 Mumbai Indians high-octane hype edit.",
+    "tagline": "IPL 2025 Mumbai Indians batting highlight edit.",
     "category": [
       "sports",
       "digital"
@@ -717,7 +718,7 @@ const portfolioProjects = [
     "externalUrl": "https://www.youtube.com/watch?v=MVFfUGMqtuo",
     "coverImage": "https://img.youtube.com/vi/MVFfUGMqtuo/hqdefault.jpg",
     "fallbackCover": "radial-gradient(circle at 50% 45%, rgba(180,120,45,0.28), #120d08 75%)",
-    "synopsis": "Mumbai Indians IPL 2025 highlight montage celebrating explosive boundaries and stadium energy.",
+    "synopsis": "Mumbai Indians IPL 2025 batting montage celebrating explosive boundaries and stadium energy.",
     "technicalSpecs": {
       "camera": "4K Broadcast Feeds",
       "aspectRatio": "16:9 Broadcast",
@@ -786,11 +787,11 @@ const portfolioProjects = [
     }
   },
   {
-    "id": "isl-chennaiyan-vs-fc-goa",
-    "title": "Chennaiyan FC vs FC Goa",
+    "id": "isl-chennaiyin-vs-fc-goa",
+    "title": "Chennaiyin FC vs FC Goa",
     "typeLabel": "FOOTBALL PROMO",
     "credit": "Nikhil Ingle",
-    "tagline": "Indian Super League match promo \u2014 Chennaiyan FC vs FC Goa.",
+    "tagline": "Indian Super League match promo \u2014 Chennaiyin FC vs FC Goa.",
     "category": [
       "sports"
     ],
@@ -806,7 +807,7 @@ const portfolioProjects = [
     "externalUrl": "https://www.facebook.com/IndianSuperLeague/videos/2012335972398145/",
     "coverImage": "",
     "fallbackCover": "radial-gradient(circle at 50% 45%, rgba(175,118,45,0.34), #110c07 78%)",
-    "synopsis": "Official Indian Super League promotional video for Chennaiyan FC vs FC Goa.",
+    "synopsis": "Official Indian Super League promotional video for Chennaiyin FC vs FC Goa.",
     "technicalSpecs": {
       "camera": "ISL Broadcast",
       "aspectRatio": "16:9 Broadcast",
@@ -1018,11 +1019,11 @@ const portfolioProjects = [
     }
   },
   {
-    "id": "pkl-2025-bhojpuri-bhaukaal",
-    "title": "Bhojpuri Bhaukaal on the Mat \u2014 PKL 2025",
+    "id": "pkl-2025-manoj-bhojpuri-show",
+    "title": "Bhojpuri Bhaukaal: Man Ke Manoj \u2014 PKL 2025",
     "typeLabel": "KABADDI",
     "credit": "Sahil Tagotra",
-    "tagline": "PKL 2025 Pro Kabaddi action & Man Ke Manoj exclusive edit.",
+    "tagline": "Manoj Bajpayee Bhojpuri Show \u2014 Pro Kabaddi 2025 exclusive.",
     "category": [
       "sports",
       "digital"
@@ -1039,7 +1040,7 @@ const portfolioProjects = [
     "externalUrl": "https://www.youtube.com/watch?v=zW74hSzY6e4",
     "coverImage": "https://img.youtube.com/vi/zW74hSzY6e4/hqdefault.jpg",
     "fallbackCover": "radial-gradient(circle at 50% 45%, rgba(180,120,45,0.28), #120d08 75%)",
-    "synopsis": "PKL 2025 feature combining Bhojpuri mat commentary energy with Pro Kabaddi Q&A and highlights.",
+    "synopsis": "PKL 2025 feature combining Bhojpuri mat commentary energy with Manoj Bajpayee's Man Ke Manoj Q&A.",
     "technicalSpecs": {
       "camera": "PKL Broadcast Feeds",
       "aspectRatio": "16:9 Broadcast",
@@ -1049,7 +1050,7 @@ const portfolioProjects = [
   },
   {
     "id": "pkl-2025-devank-domination",
-    "title": "Bengal\u2019s New Tiger: The Devank Domination",
+    "title": "Bengal\u2019s New Tiger: Devank Domination",
     "typeLabel": "KABADDI",
     "credit": "Sahil Tagotra",
     "tagline": "PKL 2025 player spotlight featuring Devank's raiding run.",
@@ -1139,7 +1140,7 @@ const portfolioProjects = [
   },
   {
     "id": "pkl-fortunegiants-promo-1",
-    "title": "Pro Kabaddi Promo 1",
+    "title": "Gujarat Fortunegiants \u2014 PKL Promo 1",
     "typeLabel": "KABADDI PROMO",
     "credit": "Nikhil Ingle",
     "tagline": "Pro Kabaddi promotional edit for Gujarat Fortunegiants.",
@@ -1168,7 +1169,7 @@ const portfolioProjects = [
   },
   {
     "id": "pkl-fortunegiants-promo-2",
-    "title": "Pro Kabaddi Promo 2",
+    "title": "Gujarat Fortunegiants \u2014 PKL Promo 2",
     "typeLabel": "KABADDI PROMO",
     "credit": "Nikhil Ingle",
     "tagline": "Pro Kabaddi promotional edit for Gujarat Fortunegiants.",
@@ -1197,7 +1198,7 @@ const portfolioProjects = [
   },
   {
     "id": "pkl-fortunegiants-promo-3",
-    "title": "Pro Kabaddi Promo 3",
+    "title": "Gujarat Fortunegiants \u2014 PKL Promo 3",
     "typeLabel": "KABADDI PROMO",
     "credit": "Nikhil Ingle",
     "tagline": "Pro Kabaddi promotional edit for Gujarat Fortunegiants.",
@@ -1226,7 +1227,7 @@ const portfolioProjects = [
   },
   {
     "id": "pkl-fortunegiants-promo-4",
-    "title": "Pro Kabaddi Promo 4",
+    "title": "Gujarat Fortunegiants \u2014 PKL Promo 4",
     "typeLabel": "KABADDI PROMO",
     "credit": "Nikhil Ingle",
     "tagline": "Pro Kabaddi promotional edit for Gujarat Fortunegiants.",
@@ -1255,7 +1256,7 @@ const portfolioProjects = [
   },
   {
     "id": "pkl-fortunegiants-promo-5",
-    "title": "Pro Kabaddi Promo 5",
+    "title": "Gujarat Fortunegiants \u2014 PKL Promo 5",
     "typeLabel": "KABADDI PROMO",
     "credit": "Nikhil Ingle",
     "tagline": "Pro Kabaddi promotional edit for Gujarat Fortunegiants.",
@@ -1283,11 +1284,11 @@ const portfolioProjects = [
     }
   },
   {
-    "id": "tv-commercial-2",
-    "title": "TV Commercial 2",
+    "id": "brezza-singles-film-tvc",
+    "title": "Maruti Suzuki Brezza \u2014 Singles Film",
     "typeLabel": "TV COMMERCIAL",
     "credit": "Nikhil Ingle",
-    "tagline": "Television commercial spot edited for broadcast rotation.",
+    "tagline": "Brezza Singles commercial film edited for broadcast rotation.",
     "category": [
       "commercials"
     ],
@@ -1295,15 +1296,15 @@ const portfolioProjects = [
       "Commercial Editor",
       "Post-Production"
     ],
-    "client": "Broadcast TVC",
-    "year": "2025",
+    "client": "Maruti Suzuki Brezza",
+    "year": "2024",
     "duration": "YouTube",
     "platform": "YouTube",
     "youtubeId": "tZuBG3SEETI",
     "externalUrl": "https://www.youtube.com/watch?v=tZuBG3SEETI",
     "coverImage": "https://img.youtube.com/vi/tZuBG3SEETI/hqdefault.jpg",
     "fallbackCover": "radial-gradient(circle at 50% 45%, rgba(180,120,45,0.28), #120d08 75%)",
-    "synopsis": "Commercial film cut focusing on fluid visual pacing and clean brand communication.",
+    "synopsis": "Commercial film cut for Maruti Suzuki Brezza focusing on fluid visual pacing and storytelling.",
     "technicalSpecs": {
       "camera": "Commercial Cinema Source",
       "aspectRatio": "16:9 Broadcast",
@@ -1312,11 +1313,11 @@ const portfolioProjects = [
     }
   },
   {
-    "id": "tv-commercial-3",
-    "title": "TV Commercial 3",
+    "id": "he-deodorants-tvc",
+    "title": "HE Deodorants \u2014 Activity Protect TVC",
     "typeLabel": "TV COMMERCIAL",
     "credit": "Nikhil Ingle",
-    "tagline": "National television commercial spot.",
+    "tagline": "National television commercial spot for HE Deodorants.",
     "category": [
       "commercials"
     ],
@@ -1324,7 +1325,7 @@ const portfolioProjects = [
       "Commercial Editor",
       "Online Finishing"
     ],
-    "client": "Broadcast TVC",
+    "client": "HE Be Interesting",
     "year": "2024",
     "duration": "YouTube",
     "platform": "YouTube",
@@ -1332,7 +1333,7 @@ const portfolioProjects = [
     "externalUrl": "https://youtu.be/agwBWXFwquM",
     "coverImage": "https://img.youtube.com/vi/agwBWXFwquM/hqdefault.jpg",
     "fallbackCover": "radial-gradient(circle at 50% 45%, rgba(180,120,45,0.28), #120d08 75%)",
-    "synopsis": "Broadcast television spot engineered for crisp storytelling and strong brand recall.",
+    "synopsis": "Broadcast television commercial for HE Deodorants with Activity Protect technology.",
     "technicalSpecs": {
       "camera": "Commercial Cinema Source",
       "aspectRatio": "16:9 Broadcast",
@@ -1341,11 +1342,11 @@ const portfolioProjects = [
     }
   },
   {
-    "id": "tv-commercial-4",
-    "title": "TV Commercial 4",
+    "id": "bobmil-lala-salama-tvc",
+    "title": "Bobmil Lala Salama \u2014 40s TVC",
     "typeLabel": "TV COMMERCIAL",
     "credit": "Nikhil Ingle",
-    "tagline": "Fast-paced commercial film cut.",
+    "tagline": "40-second commercial film for Bobmil.",
     "category": [
       "commercials"
     ],
@@ -1353,7 +1354,7 @@ const portfolioProjects = [
       "Commercial Editor",
       "Pacing"
     ],
-    "client": "Broadcast TVC",
+    "client": "Bobmil",
     "year": "2024",
     "duration": "YouTube",
     "platform": "YouTube",
@@ -1361,7 +1362,7 @@ const portfolioProjects = [
     "externalUrl": "https://www.youtube.com/watch?v=8IdUlQpdTNQ",
     "coverImage": "https://img.youtube.com/vi/8IdUlQpdTNQ/hqdefault.jpg",
     "fallbackCover": "radial-gradient(circle at 50% 45%, rgba(180,120,45,0.28), #120d08 75%)",
-    "synopsis": "Dynamic commercial spot crafted with sharp rhythmic transitions and polished sound sync.",
+    "synopsis": "40-second television commercial for Bobmil crafted with punchy humor and crisp rhythm.",
     "technicalSpecs": {
       "camera": "Commercial Cinema Source",
       "aspectRatio": "16:9 Broadcast",
@@ -1370,11 +1371,11 @@ const portfolioProjects = [
     }
   },
   {
-    "id": "tv-commercial-5",
-    "title": "TV Commercial 5",
+    "id": "bobmill-mattress-tvc",
+    "title": "Bobmill Mattress \u2014 TV Commercial",
     "typeLabel": "TV COMMERCIAL",
     "credit": "Nikhil Ingle",
-    "tagline": "Brand television commercial spot.",
+    "tagline": "Television commercial & VFX finishing for Bobmill Mattress.",
     "category": [
       "commercials"
     ],
@@ -1382,7 +1383,7 @@ const portfolioProjects = [
       "Commercial Editor",
       "Post-Production"
     ],
-    "client": "Broadcast TVC",
+    "client": "Bobmill Mattress",
     "year": "2024",
     "duration": "YouTube",
     "platform": "YouTube",
@@ -1390,7 +1391,7 @@ const portfolioProjects = [
     "externalUrl": "https://www.youtube.com/watch?v=0AblKkyFDTo",
     "coverImage": "https://img.youtube.com/vi/0AblKkyFDTo/hqdefault.jpg",
     "fallbackCover": "radial-gradient(circle at 50% 45%, rgba(180,120,45,0.28), #120d08 75%)",
-    "synopsis": "Television commercial cut balancing relatable storytelling with crisp product staging.",
+    "synopsis": "Television commercial cut for Bobmill Mattress featuring integrated VFX and clean product staging.",
     "technicalSpecs": {
       "camera": "Commercial Cinema Source",
       "aspectRatio": "16:9 Broadcast",
@@ -1399,11 +1400,11 @@ const portfolioProjects = [
     }
   },
   {
-    "id": "tv-commercial-6",
-    "title": "TV Commercial 6",
+    "id": "pureit-housefull-3-tvc",
+    "title": "Pureit Housefull 3 \u2014 TV Commercial",
     "typeLabel": "TV COMMERCIAL",
     "credit": "Nikhil Ingle",
-    "tagline": "Broadcast commercial film edit.",
+    "tagline": "Pureit x Housefull 3 co-branded television commercial.",
     "category": [
       "commercials"
     ],
@@ -1411,7 +1412,7 @@ const portfolioProjects = [
       "Commercial Editor",
       "Post-Production"
     ],
-    "client": "Broadcast TVC",
+    "client": "Pureit",
     "year": "2024",
     "duration": "YouTube",
     "platform": "YouTube",
@@ -1419,7 +1420,7 @@ const portfolioProjects = [
     "externalUrl": "https://www.youtube.com/watch?v=4a27DVH_lpM",
     "coverImage": "https://img.youtube.com/vi/4a27DVH_lpM/hqdefault.jpg",
     "fallbackCover": "radial-gradient(circle at 50% 45%, rgba(180,120,45,0.28), #120d08 75%)",
-    "synopsis": "Concise television commercial crafted for broadcast and digital campaign rollout.",
+    "synopsis": "Co-branded television commercial spot for Pureit featuring the cast of Housefull 3.",
     "technicalSpecs": {
       "camera": "Commercial Cinema Source",
       "aspectRatio": "16:9 Broadcast",
@@ -1428,11 +1429,11 @@ const portfolioProjects = [
     }
   },
   {
-    "id": "tv-commercial-7",
-    "title": "TV Commercial 7",
+    "id": "sunsilk-dear-zindagi-tvc",
+    "title": "Sunsilk Celebrates Dear Zindagi",
     "typeLabel": "TV COMMERCIAL",
     "credit": "Nikhil Ingle",
-    "tagline": "Story-driven television commercial cut.",
+    "tagline": "Sunsilk India x Dear Zindagi television commercial cut.",
     "category": [
       "commercials"
     ],
@@ -1440,7 +1441,7 @@ const portfolioProjects = [
       "Commercial Editor",
       "Sound Sync"
     ],
-    "client": "Broadcast TVC",
+    "client": "Sunsilk India",
     "year": "2024",
     "duration": "YouTube",
     "platform": "YouTube",
@@ -1448,7 +1449,7 @@ const portfolioProjects = [
     "externalUrl": "https://www.youtube.com/watch?v=yVedFu3ZFdI",
     "coverImage": "https://img.youtube.com/vi/yVedFu3ZFdI/hqdefault.jpg",
     "fallbackCover": "radial-gradient(circle at 50% 45%, rgba(180,120,45,0.28), #120d08 75%)",
-    "synopsis": "Television commercial cut structured around clean transitions and clear voiceover pacing.",
+    "synopsis": "Sunsilk India television commercial celebrating Dear Zindagi with bright editorial flow.",
     "technicalSpecs": {
       "camera": "Commercial Cinema Source",
       "aspectRatio": "16:9 Broadcast",
@@ -1457,11 +1458,11 @@ const portfolioProjects = [
     }
   },
   {
-    "id": "tv-commercial-8",
-    "title": "TV Commercial 8",
+    "id": "closeup-ranbir-first-move-tvc",
+    "title": "Closeup \u2014 Ranbir Kapoor #FirstMove",
     "typeLabel": "TV COMMERCIAL",
     "credit": "Nikhil Ingle",
-    "tagline": "Commercial advertising film cut.",
+    "tagline": "Closeup India x Ae Dil Hai Mushkil commercial featuring Ranbir Kapoor.",
     "category": [
       "commercials"
     ],
@@ -1469,7 +1470,7 @@ const portfolioProjects = [
       "Commercial Editor",
       "Finishing"
     ],
-    "client": "Broadcast TVC",
+    "client": "Closeup India",
     "year": "2024",
     "duration": "YouTube",
     "platform": "YouTube",
@@ -1477,7 +1478,7 @@ const portfolioProjects = [
     "externalUrl": "https://www.youtube.com/watch?v=n3fRi2kcqS0",
     "coverImage": "https://img.youtube.com/vi/n3fRi2kcqS0/hqdefault.jpg",
     "fallbackCover": "radial-gradient(circle at 50% 45%, rgba(180,120,45,0.28), #120d08 75%)",
-    "synopsis": "High-impact commercial cut designed for rapid hook delivery and brand recall.",
+    "synopsis": "Closeup India #FirstMove television spot with Ranbir Kapoor for Ae Dil Hai Mushkil.",
     "technicalSpecs": {
       "camera": "Commercial Cinema Source",
       "aspectRatio": "16:9 Broadcast",
@@ -1486,11 +1487,11 @@ const portfolioProjects = [
     }
   },
   {
-    "id": "tv-commercial-9",
-    "title": "TV Commercial 9",
+    "id": "kingfisher-mannequin-challenge-tvc",
+    "title": "Kingfisher \u2014 #MannequinChallenge TVC",
     "typeLabel": "TV COMMERCIAL",
     "credit": "Nikhil Ingle",
-    "tagline": "Broadcast television spot.",
+    "tagline": "Kingfisher #MannequinChallenge broadcast television spot.",
     "category": [
       "commercials"
     ],
@@ -1498,7 +1499,7 @@ const portfolioProjects = [
       "Commercial Editor",
       "Post-Production"
     ],
-    "client": "Broadcast TVC",
+    "client": "Kingfisher",
     "year": "2024",
     "duration": "YouTube",
     "platform": "YouTube",
@@ -1506,7 +1507,7 @@ const portfolioProjects = [
     "externalUrl": "https://www.youtube.com/watch?v=thuBcJssD8o",
     "coverImage": "https://img.youtube.com/vi/thuBcJssD8o/hqdefault.jpg",
     "fallbackCover": "radial-gradient(circle at 50% 45%, rgba(180,120,45,0.28), #120d08 75%)",
-    "synopsis": "Television commercial spot crafted with seamless editorial pacing and broadcast finishing.",
+    "synopsis": "Kingfisher #MannequinChallenge commercial cut featuring seamless editorial timing.",
     "technicalSpecs": {
       "camera": "Commercial Cinema Source",
       "aspectRatio": "16:9 Broadcast",
@@ -1516,10 +1517,10 @@ const portfolioProjects = [
   },
   {
     "id": "crazy-yaa-music-video",
-    "title": "Crazy Yaa",
+    "title": "Crazy Ya \u2014 Jazzy B ft. Lil Golu",
     "typeLabel": "MUSIC VIDEO",
     "credit": "Nikhil Ingle",
-    "tagline": "Official music video featuring kinetic dance cuts and rhythmic pacing.",
+    "tagline": "Official Music Video \u2014 Jazzy B ft. Lil Golu, Lopamudra & Sukshinder Shinda.",
     "category": [
       "songs"
     ],
@@ -1527,7 +1528,7 @@ const portfolioProjects = [
       "Video Editor",
       "Rhythm Assembly"
     ],
-    "client": "Music Video",
+    "client": "Zee Music Company",
     "year": "2024",
     "duration": "YouTube",
     "platform": "YouTube",
@@ -1535,7 +1536,7 @@ const portfolioProjects = [
     "externalUrl": "https://www.youtube.com/watch?v=Vl5NtFS3xNo",
     "coverImage": "https://img.youtube.com/vi/Vl5NtFS3xNo/hqdefault.jpg",
     "fallbackCover": "radial-gradient(circle at 50% 45%, rgba(180,120,45,0.28), #120d08 75%)",
-    "synopsis": "Beat-synced musical edit blending vibrant choreography and stylized transitions.",
+    "synopsis": "Beat-synced official music video edit for Crazy Ya blending vibrant choreography and stylized transitions.",
     "technicalSpecs": {
       "camera": "Cinema Production",
       "aspectRatio": "2.39:1 Scope",
@@ -1545,10 +1546,10 @@ const portfolioProjects = [
   },
   {
     "id": "aaj-mood-ishqholic-hai",
-    "title": "Aaj Mood Ishqholic Hai",
+    "title": "Aaj Mood Ishqholic Hai \u2014 Sonakshi Sinha",
     "typeLabel": "MUSIC VIDEO",
     "credit": "Nikhil Ingle",
-    "tagline": "Hit music video featuring synchronized dance edits and vibrant styling.",
+    "tagline": "Full Video Song \u2014 Sonakshi Sinha & Meet Bros (T-Series).",
     "category": [
       "songs"
     ],
@@ -1556,7 +1557,7 @@ const portfolioProjects = [
       "Video Editor",
       "Visual Treatment"
     ],
-    "client": "T-Series / Music Video",
+    "client": "T-Series",
     "year": "2024",
     "duration": "YouTube",
     "platform": "YouTube",
@@ -1564,7 +1565,7 @@ const portfolioProjects = [
     "externalUrl": "https://www.youtube.com/watch?v=RQzZQsI97II",
     "coverImage": "https://img.youtube.com/vi/RQzZQsI97II/hqdefault.jpg",
     "fallbackCover": "radial-gradient(circle at 50% 45%, rgba(180,120,45,0.28), #120d08 75%)",
-    "synopsis": "Energetic musical cut weaving coastal visuals and performance choreography.",
+    "synopsis": "Energetic musical cut for Aaj Mood Ishqholic Hai featuring Sonakshi Sinha and Meet Bros.",
     "technicalSpecs": {
       "camera": "Cinema Production",
       "aspectRatio": "2.35:1 Scope",
@@ -1574,10 +1575,10 @@ const portfolioProjects = [
   },
   {
     "id": "tuborg-khul-jaaye-masti",
-    "title": "Tuborg: Khul Jaaye Masti",
+    "title": "Saturday Saturday \u2014 Khul Jaaye Masti",
     "typeLabel": "MUSIC VIDEO",
     "credit": "Nikhil Ingle",
-    "tagline": "Tuborg music video campaign driven by upbeat celebration and rhythm.",
+    "tagline": "Tuborg Khul Jaaye Masti \u2014 Badshah, Pulkit Samrat, Arjun Kanungo & Aastha Gill.",
     "category": [
       "songs"
     ],
@@ -1585,7 +1586,7 @@ const portfolioProjects = [
       "Video Editor",
       "Post-Production"
     ],
-    "client": "Tuborg",
+    "client": "Tuborg / Sony Music India",
     "year": "2024",
     "duration": "YouTube",
     "platform": "YouTube",
@@ -1603,10 +1604,10 @@ const portfolioProjects = [
   },
   {
     "id": "dil-warda-aj-singh",
-    "title": "Dil Warda \u2014 Aj Singh",
+    "title": "Dil Warda \u2014 AJ Singh ft. Nyra",
     "typeLabel": "MUSIC VIDEO",
     "credit": "Nikhil Ingle",
-    "tagline": "Narrative music video for Aj Singh.",
+    "tagline": "Official Video Song \u2014 AJ Singh Feat. Nyra (T-Series).",
     "category": [
       "songs"
     ],
@@ -1614,15 +1615,15 @@ const portfolioProjects = [
       "Video Editor",
       "Storytelling"
     ],
-    "client": "Aj Singh Music",
-    "year": "2024",
+    "client": "T-Series / AJ Singh",
+    "year": "2018",
     "duration": "YouTube",
     "platform": "YouTube",
     "youtubeId": "iZeVPvWSqcg",
     "externalUrl": "https://www.youtube.com/watch?v=iZeVPvWSqcg",
     "coverImage": "https://img.youtube.com/vi/iZeVPvWSqcg/hqdefault.jpg",
     "fallbackCover": "radial-gradient(circle at 50% 45%, rgba(180,120,45,0.28), #120d08 75%)",
-    "synopsis": "Soulful visual narrative music video for Dil Warda by Aj Singh.",
+    "synopsis": "Visual narrative music video for Dil Warda by AJ Singh featuring Nyra.",
     "technicalSpecs": {
       "camera": "Cinema Production",
       "aspectRatio": "2.39:1 Scope",
@@ -1631,8 +1632,8 @@ const portfolioProjects = [
     }
   },
   {
-    "id": "valentines-day-teaser-2",
-    "title": "Valentine\u2019s Day Teaser 2",
+    "id": "valentines-day-teaser-white-dress",
+    "title": "Valentine\u2019s Day Teaser \u2014 White Dress",
     "typeLabel": "DIGITAL TEASER",
     "credit": "Sahil Tagotra",
     "tagline": "Short-form Valentine\u2019s Day teaser edit capturing romantic visuals and mood.",
@@ -1751,7 +1752,7 @@ const portfolioProjects = [
   },
   {
     "id": "shivsena-lok-sabha-campaign-2024",
-    "title": "Shiv Sena Lok Sabha Campaign 2024",
+    "title": "Shiv Sena Lok Sabha 2024 \u2014 Kay Challay",
     "typeLabel": "CAMPAIGN FILM",
     "credit": "Nikhil Ingle",
     "tagline": "Shiv Sena Lok Sabha Election Campaign 2024 film series.",
@@ -1779,8 +1780,8 @@ const portfolioProjects = [
     }
   },
   {
-    "id": "cmo-2019-2022-campaign-1",
-    "title": "CMO 2019\u20132022 Campaign Film 1",
+    "id": "cmo-2019-2022-industrial-growth",
+    "title": "Maharashtra CMO (2019\u20132022) \u2014 Industrial Growth",
     "typeLabel": "CAMPAIGN FILM",
     "credit": "Nikhil Ingle",
     "tagline": "Chief Minister's Office (2019\u20132022) governance milestone film series.",
@@ -1791,7 +1792,7 @@ const portfolioProjects = [
       "Campaign Editor",
       "Documentary Assembly"
     ],
-    "client": "CMO 2019\u20132022",
+    "client": "Maharashtra DGIPR / CMO",
     "year": "2022",
     "duration": "YouTube",
     "platform": "YouTube",
@@ -1799,7 +1800,7 @@ const portfolioProjects = [
     "externalUrl": "https://www.youtube.com/watch?v=Z6thbsMib8c&list=PL4pQzpfIP6clMKAiJMqlCBTYl4W721vFE",
     "coverImage": "https://img.youtube.com/vi/Z6thbsMib8c/hqdefault.jpg",
     "fallbackCover": "radial-gradient(circle at 50% 45%, rgba(180,120,45,0.28), #120d08 75%)",
-    "synopsis": "Official CMO 2019\u20132022 film playlist chronicling state initiatives and public milestones.",
+    "synopsis": "Official CMO 2019\u20132022 film playlist chronicling state investment, industrial expansion, and development milestones.",
     "technicalSpecs": {
       "camera": "Broadcast & Archival Feeds",
       "aspectRatio": "16:9 Broadcast",
@@ -1808,11 +1809,11 @@ const portfolioProjects = [
     }
   },
   {
-    "id": "cmo-2019-2022-campaign-2",
-    "title": "CMO 2019\u20132022 Campaign Film 2",
+    "id": "mumbai-coastal-road-bmc-cmo",
+    "title": "Mumbai Coastal Road Project \u2014 BMC / CMO Film",
     "typeLabel": "CAMPAIGN FILM",
     "credit": "Nikhil Ingle",
-    "tagline": "CMO 2019\u20132022 governance and public outreach film.",
+    "tagline": "Dharmaveer Swarajyarakshak Chhatrapati Sambhaji Maharaj Mumbai Coastal Road film.",
     "category": [
       "political"
     ],
@@ -1820,7 +1821,7 @@ const portfolioProjects = [
       "Campaign Editor",
       "Storytelling"
     ],
-    "client": "CMO 2019\u20132022",
+    "client": "BMC / Maharashtra CMO",
     "year": "2022",
     "duration": "YouTube",
     "platform": "YouTube",
@@ -1828,7 +1829,7 @@ const portfolioProjects = [
     "externalUrl": "https://www.youtube.com/watch?v=1xDSTURlNg0",
     "coverImage": "https://img.youtube.com/vi/1xDSTURlNg0/hqdefault.jpg",
     "fallbackCover": "radial-gradient(circle at 50% 45%, rgba(180,120,45,0.28), #120d08 75%)",
-    "synopsis": "Governance campaign film highlighting state infrastructure and citizen initiatives.",
+    "synopsis": "Infrastructure milestone film showcasing the Mumbai Coastal Road (South) project.",
     "technicalSpecs": {
       "camera": "Broadcast & Drone Coverage",
       "aspectRatio": "16:9 Broadcast",
