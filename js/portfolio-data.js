@@ -1,249 +1,466 @@
 /* ==========================================================================
    MIDNIGHT SUN STUDIOS — OFFICIAL WORKS PORTFOLIO REPOSITORY
-   Complete curated catalog from BHP WORK LINKS.pdf (57 Official Productions)
-   Categories: Films, Sports, Songs, Commercials, Digital, Political
+   Complete curated catalog from BHP WORK LINKS.pdf (62 Official Productions)
+   "All work" displays featured curated highlights across every category;
+   each category tab displays all productions in that section.
    ========================================================================== */
 
 const portfolioProjects = [
   {
-    "id": "dashavatar-theatrical-trailer",
-    "title": "Dashavatar \u2014 Official Trailer Cutdown",
-    "tagline": "High-octane dramatic trailer cutdown crafted for theatrical and digital release.",
+    "id": "t20-wc-2026-battle-of-sixes",
+    "title": "Battle of Sixes",
+    "typeLabel": "CRICKET",
+    "credit": "Sahil Tagotra",
+    "featured": true,
+    "tagline": "2026 ICC Men's T20 World Cup \u2014 502+ massive sixes highlight edit.",
     "category": [
-      "films",
-      "editing"
+      "sports",
+      "digital"
     ],
     "roles": [
-      "Lead Video Editor",
-      "Trailer Specialist",
-      "Sound Design"
+      "Sports Video Editor",
+      "Motion Sync"
     ],
-    "client": "Theatrical Motion Picture",
-    "year": "2025",
-    "duration": "2 min 45 sec",
-    "laurels": "Official Theatrical Trailer Cutdown",
+    "client": "ICC T20 World Cup 2026",
+    "year": "2026",
+    "duration": "YouTube",
     "platform": "YouTube",
-    "youtubeId": "msTe090MuVM",
-    "externalUrl": "https://youtu.be/msTe090MuVM",
-    "coverImage": "https://img.youtube.com/vi/msTe090MuVM/hqdefault.jpg",
-    "fallbackCover": "linear-gradient(135deg, #111827 0%, #1e1b4b 50%, #451a03 100%)",
-    "synopsis": "A dynamic trailer edit engineered to amplify mystery, dramatic tension, and cinematic scale through kinetic sound synchronization and razor-sharp match-cuts.",
+    "youtubeId": "Bi8wDjspkBw",
+    "externalUrl": "https://www.youtube.com/watch?v=Bi8wDjspkBw&feature=youtu.be",
+    "coverImage": "https://img.youtube.com/vi/Bi8wDjspkBw/hqdefault.jpg",
+    "fallbackCover": "radial-gradient(circle at 50% 45%, rgba(180,120,45,0.28), #120d08 75%)",
+    "synopsis": "The 2026 ICC Men's T20 World Cup is officially the most explosive ever, featuring a massive showcase of tournament sixes.",
     "technicalSpecs": {
-      "camera": "Theatrical Cinema Package",
-      "aspectRatio": "2.39:1 CinemaScope",
-      "grade": "DCI-P3 Theatrical Master",
-      "sound": "Dolby Atmos 5.1 / 7.1"
+      "camera": "Tournament Broadcast Feeds",
+      "aspectRatio": "16:9 Broadcast",
+      "grade": "Sports Broadcast Profile",
+      "sound": "Stereo Broadcast Mix"
     }
   },
   {
-    "id": "feature-trailer-cutdown",
-    "title": "Feature Film Dramatic Cutdown",
-    "tagline": "Narrative-driven promo edit balancing slow-burn intrigue with explosive sonic climaxes.",
+    "id": "trailer-cutdown-1",
+    "title": "Trailer Cutdown 1",
+    "typeLabel": "TRAILER CUTDOWN",
+    "credit": "Nikhil Ingle",
+    "featured": true,
+    "tagline": "Theatrical trailer cutdown crafted for dramatic pacing and audience hook.",
     "category": [
-      "films",
-      "editing"
-    ],
-    "roles": [
-      "Lead Video Editor",
-      "Pacing & Rhythm"
-    ],
-    "client": "Feature Film Studio",
-    "year": "2025",
-    "duration": "2 min 18 sec",
-    "laurels": "Selected Feature Trailer Edit",
-    "platform": "YouTube",
-    "youtubeId": "8UtaJwij7Yo",
-    "externalUrl": "https://www.youtube.com/watch?v=8UtaJwij7Yo",
-    "coverImage": "https://img.youtube.com/vi/8UtaJwij7Yo/hqdefault.jpg",
-    "fallbackCover": "linear-gradient(135deg, #09090b 0%, #1c1917 50%, #78350f 100%)",
-    "synopsis": "Meticulously structured trailer cut that orchestrates narrative rhythm, rising percussion beats, and dramatic dialogue pauses for maximum audience anticipation.",
-    "technicalSpecs": {
-      "camera": "ARRI Alexa LF 4.5K",
-      "aspectRatio": "2.39:1 Anamorphic",
-      "grade": "DaVinci Resolve Studio 19",
-      "sound": "Surround Theatrical Master"
-    }
-  },
-  {
-    "id": "cinematic-teaser-cutdown",
-    "title": "Theatrical Teaser Cutdown",
-    "tagline": "Atmospheric teaser cutdown with high-contrast visuals and gripping acoustic motifs.",
-    "category": [
-      "films",
-      "editing"
-    ],
-    "roles": [
-      "Editor",
-      "Post-Production"
-    ],
-    "client": "Independent Cinema",
-    "year": "2025",
-    "duration": "1 min 30 sec",
-    "laurels": "Digital Promo Showcase",
-    "platform": "YouTube",
-    "youtubeId": "ZFsNZOuZHQQ",
-    "externalUrl": "https://youtu.be/ZFsNZOuZHQQ?list=PL4pQzpfIP6ckER1XOoA0sCdwi8QTwLrVE",
-    "coverImage": "https://img.youtube.com/vi/ZFsNZOuZHQQ/hqdefault.jpg",
-    "fallbackCover": "linear-gradient(135deg, #0f172a 0%, #1e293b 50%, #0369a1 100%)",
-    "synopsis": "Engineered to generate viral buzz across digital channels, this cutdown focuses on visual poetry, high-tension jump cuts, and cinematic atmosphere.",
-    "technicalSpecs": {
-      "camera": "RED V-Raptor 8K",
-      "aspectRatio": "2.00:1 Univisium",
-      "grade": "Custom Film Emulation",
-      "sound": "Stereo Mastered 24-bit 96kHz"
-    }
-  },
-  {
-    "id": "dashavatar-teaser-showcase",
-    "title": "Dashavatar \u2014 Teaser Trailer",
-    "tagline": "Mythological depth meets contemporary visual pacing in this official teaser cutdown.",
-    "category": [
-      "films",
-      "editing"
-    ],
-    "roles": [
-      "Video Editor",
-      "Sound Design"
-    ],
-    "client": "Motion Picture Release",
-    "year": "2024",
-    "duration": "1 min 45 sec",
-    "laurels": "Official Promo Release",
-    "platform": "YouTube",
-    "youtubeId": "hJnPuvDNss0",
-    "externalUrl": "https://www.youtube.com/watch?v=hJnPuvDNss0",
-    "coverImage": "https://img.youtube.com/vi/hJnPuvDNss0/hqdefault.jpg",
-    "fallbackCover": "linear-gradient(135deg, #18181b 0%, #7c2d12 60%, #b45309 100%)",
-    "synopsis": "A commanding edit that weaves ancient mythology with modern visual effects and deep sonic booms to introduce audiences to the world of Dashavatar.",
-    "technicalSpecs": {
-      "camera": "Sony FX9 Full-Frame",
-      "aspectRatio": "2.39:1 DCI Scope",
-      "grade": "DaVinci Resolve Studio",
-      "sound": "Dolby Atmos 5.1"
-    }
-  },
-  {
-    "id": "dashavatar-trailer-cutdown-2",
-    "title": "Dashavatar \u2014 Theatrical Cutdown II",
-    "tagline": "Extended theatrical promo cut intensifying dramatic stakes and ensemble performances.",
-    "category": [
-      "films",
-      "editing"
+      "films"
     ],
     "roles": [
       "Trailer Editor",
       "Sound Sync"
     ],
-    "client": "Motion Picture Release",
+    "client": "Feature Film",
     "year": "2025",
-    "duration": "2 min 10 sec",
-    "laurels": "Official Trailer Cutdown Series",
+    "duration": "YouTube",
     "platform": "YouTube",
-    "youtubeId": "hh3kGgxI6Is",
-    "externalUrl": "https://www.youtube.com/watch?v=hh3kGgxI6Is",
-    "coverImage": "https://img.youtube.com/vi/hh3kGgxI6Is/hqdefault.jpg",
-    "fallbackCover": "linear-gradient(135deg, #1c1917 0%, #7c2d12 50%, #d97706 100%)",
-    "synopsis": "Precision follow-up theatrical cutdown for Dashavatar, tightening action beats and atmospheric suspense for cinema and OTT campaigns.",
+    "youtubeId": "msTe090MuVM",
+    "externalUrl": "https://youtu.be/msTe090MuVM",
+    "coverImage": "https://img.youtube.com/vi/msTe090MuVM/hqdefault.jpg",
+    "fallbackCover": "radial-gradient(circle at 50% 45%, rgba(180,120,45,0.28), #120d08 75%)",
+    "synopsis": "High-tension theatrical trailer cutdown balancing dramatic beats, dialogue hooks, and percussive momentum.",
     "technicalSpecs": {
-      "camera": "Theatrical Cinema Package",
-      "aspectRatio": "2.39:1 CinemaScope",
-      "grade": "DCI-P3 Theatrical Master",
-      "sound": "Dolby Atmos 5.1"
+      "camera": "Theatrical Feature Source",
+      "aspectRatio": "2.39:1 Scope",
+      "grade": "Theatrical Release Master",
+      "sound": "Surround Trailer Mix"
     }
   },
   {
-    "id": "percept-picture-company-showcase",
-    "title": "Percept Picture Company \u2014 Film Showcase",
-    "tagline": "Collaborative projects and cinematic film promotions handled for Percept Picture Company.",
+    "id": "tuborg-pop-the-bottle",
+    "title": "Tuborg: Pop the Bottle",
+    "typeLabel": "MUSIC VIDEO",
+    "credit": "Nikhil Ingle",
+    "featured": true,
+    "tagline": "Official Tuborg music video edit featuring kinetic choreography and beat cuts.",
+    "category": [
+      "songs"
+    ],
+    "roles": [
+      "Video Editor",
+      "Rhythm Assembly"
+    ],
+    "client": "Tuborg",
+    "year": "2024",
+    "duration": "YouTube",
+    "platform": "YouTube",
+    "youtubeId": "1EirCiX2ejU",
+    "externalUrl": "https://www.youtube.com/watch?v=1EirCiX2ejU",
+    "coverImage": "https://img.youtube.com/vi/1EirCiX2ejU/hqdefault.jpg",
+    "fallbackCover": "radial-gradient(circle at 50% 45%, rgba(180,120,45,0.28), #120d08 75%)",
+    "synopsis": "High-energy party music video edit for Tuborg Pop The Bottle uniting dance performance with rhythmic pacing.",
+    "technicalSpecs": {
+      "camera": "Cinema Production Package",
+      "aspectRatio": "2.39:1 Widescreen",
+      "grade": "Vibrant Neon Grade",
+      "sound": "Stereo Music Master"
+    }
+  },
+  {
+    "id": "tv-commercial-1",
+    "title": "TV Commercial 1",
+    "typeLabel": "TV COMMERCIAL",
+    "credit": "Nikhil Ingle",
+    "featured": true,
+    "tagline": "Television commercial spot cut for broadcast clarity and crisp pacing.",
+    "category": [
+      "commercials"
+    ],
+    "roles": [
+      "Commercial Editor",
+      "Post-Production"
+    ],
+    "client": "Broadcast TVC",
+    "year": "2025",
+    "duration": "YouTube",
+    "platform": "YouTube",
+    "youtubeId": "GgLEgGogzBg",
+    "externalUrl": "https://youtu.be/GgLEgGogzBg",
+    "coverImage": "https://img.youtube.com/vi/GgLEgGogzBg/hqdefault.jpg",
+    "fallbackCover": "radial-gradient(circle at 50% 45%, rgba(180,120,45,0.28), #120d08 75%)",
+    "synopsis": "Broadcast television commercial cut built around tight visual rhythm, clean transitions, and clear brand storytelling.",
+    "technicalSpecs": {
+      "camera": "Commercial Cinema Source",
+      "aspectRatio": "16:9 Broadcast",
+      "grade": "Broadcast Rec.709",
+      "sound": "TV Broadcast Mix"
+    }
+  },
+  {
+    "id": "midnight-sun-studios-reel-1",
+    "title": "Midnight Sun Studios Reel 1",
+    "typeLabel": "MIDNIGHT SUN STUDIOS REEL",
+    "credit": "Midnight Sun Studios",
+    "featured": true,
+    "tagline": "Vertical-first digital reel crafted for high-retention Instagram engagement.",
+    "category": [
+      "digital"
+    ],
+    "roles": [
+      "Digital Editor",
+      "Reels Finishing"
+    ],
+    "client": "Midnight Sun Studios",
+    "year": "2025",
+    "duration": "Instagram",
+    "platform": "Instagram",
+    "instagramCode": "DV4-gnJCGQ4",
+    "instagramUrl": "https://www.instagram.com/reel/DV4-gnJCGQ4/",
+    "externalUrl": "https://www.instagram.com/reel/DV4-gnJCGQ4/?utm_source=ig_web_copy_link&igsh=MzRlODBiNWFlZA==",
+    "coverImage": "",
+    "fallbackCover": "radial-gradient(circle at 50% 45%, rgba(175,118,45,0.34), #110c07 78%)",
+    "synopsis": "Short-form vertical reel produced for Instagram, driven by tight audio hooks and mobile-first framing.",
+    "technicalSpecs": {
+      "camera": "Digital Cinema Vertical",
+      "aspectRatio": "9:16 Instagram Reel",
+      "grade": "Social HDR Profile",
+      "sound": "Social Loudness Master"
+    }
+  },
+  {
+    "id": "shivsena-election-campaign-2025",
+    "title": "Shiv Sena Election Campaign 2025",
+    "typeLabel": "CAMPAIGN FILM",
+    "credit": "Nikhil Ingle",
+    "featured": true,
+    "tagline": "Shiv Sena Election Campaign 2025 television and digital campaign film.",
+    "category": [
+      "political"
+    ],
+    "roles": [
+      "Campaign Editor",
+      "Narrative Assembly"
+    ],
+    "client": "Shiv Sena Election Campaign 2025",
+    "year": "2025",
+    "duration": "YouTube",
+    "platform": "YouTube",
+    "youtubeId": "OPlyUWJrcW8",
+    "externalUrl": "https://www.youtube.com/watch?v=OPlyUWJrcW8&list=PL4pQzpfIP6cmumBOJsgaSWTzPpnko3ZTV",
+    "coverImage": "https://img.youtube.com/vi/OPlyUWJrcW8/hqdefault.jpg",
+    "fallbackCover": "radial-gradient(circle at 50% 45%, rgba(180,120,45,0.28), #120d08 75%)",
+    "synopsis": "Official 2025 election campaign TVC and film playlist blending public outreach storytelling with high-impact pacing.",
+    "technicalSpecs": {
+      "camera": "Broadcast & Field Coverage",
+      "aspectRatio": "16:9 Broadcast",
+      "grade": "Campaign Master",
+      "sound": "Broadcast Stereo Mix"
+    }
+  },
+  {
+    "id": "google-apna-time-aayega",
+    "title": "Google \u2014 Apna Time Aayega",
+    "typeLabel": "TV COMMERCIAL",
+    "credit": "Nikhil Ingle",
+    "featured": true,
+    "tagline": "Google India campaign film celebrating ambition and digital momentum.",
+    "category": [
+      "commercials"
+    ],
+    "roles": [
+      "Commercial Editor",
+      "Storytelling"
+    ],
+    "client": "Google India",
+    "year": "2024",
+    "duration": "YouTube",
+    "platform": "YouTube",
+    "youtubeId": "YdQPvLKQm2I",
+    "externalUrl": "https://www.youtube.com/watch?v=YdQPvLKQm2I&pp=ygUXZ29vZ2xlIGFwbmEgdGltZSBhYXllZ2E%3D",
+    "coverImage": "https://img.youtube.com/vi/YdQPvLKQm2I/hqdefault.jpg",
+    "fallbackCover": "radial-gradient(circle at 50% 45%, rgba(180,120,45,0.28), #120d08 75%)",
+    "synopsis": "Commercial film edit for Google Apna Time Aayega pairing upbeat rhythmic montage with inspirational storytelling.",
+    "technicalSpecs": {
+      "camera": "Commercial Cinema Package",
+      "aspectRatio": "16:9 Broadcast",
+      "grade": "Commercial Rec.709",
+      "sound": "Broadcast Mix"
+    }
+  },
+  {
+    "id": "hero-isl-football-promo",
+    "title": "Indian Super League \u2014 Football Promo",
+    "typeLabel": "FOOTBALL",
+    "credit": "Nikhil Ingle",
+    "featured": true,
+    "tagline": "High-tempo Indian Super League football promotional edit.",
+    "category": [
+      "sports"
+    ],
+    "roles": [
+      "Sports Editor",
+      "Broadcast Promo"
+    ],
+    "client": "Indian Super League",
+    "year": "2024",
+    "duration": "YouTube",
+    "platform": "YouTube",
+    "youtubeId": "Hj49-eGOlxw",
+    "externalUrl": "https://www.youtube.com/watch?v=Hj49-eGOlxw",
+    "coverImage": "https://img.youtube.com/vi/Hj49-eGOlxw/hqdefault.jpg",
+    "fallbackCover": "radial-gradient(circle at 50% 45%, rgba(180,120,45,0.28), #120d08 75%)",
+    "synopsis": "Adrenaline-driven ISL football promo showcasing decisive strikes, tackles, and stadium atmosphere.",
+    "technicalSpecs": {
+      "camera": "ISL Broadcast Feeds",
+      "aspectRatio": "16:9 Broadcast",
+      "grade": "Sports Contrast Profile",
+      "sound": "Broadcast Mix"
+    }
+  },
+  {
+    "id": "valentines-day-teaser-1",
+    "title": "Valentine\u2019s Day Teaser 1",
+    "typeLabel": "DIGITAL TEASER",
+    "credit": "Sahil Tagotra",
+    "featured": true,
+    "tagline": "Short-form Valentine\u2019s Day teaser edit capturing romantic visuals and mood.",
+    "category": [
+      "digital"
+    ],
+    "roles": [
+      "Digital Editor",
+      "Mood & Pacing"
+    ],
+    "client": "Digital Campaign",
+    "year": "2025",
+    "duration": "YouTube",
+    "platform": "YouTube",
+    "youtubeId": "c6Ch3Vr_0dI",
+    "externalUrl": "https://youtu.be/c6Ch3Vr_0dI",
+    "coverImage": "https://img.youtube.com/vi/c6Ch3Vr_0dI/hqdefault.jpg",
+    "fallbackCover": "radial-gradient(circle at 50% 45%, rgba(180,120,45,0.28), #120d08 75%)",
+    "synopsis": "Short-form Valentine\u2019s Day teaser edits capturing romantic visuals and mood, ideal for social media promotions and audience engagement.",
+    "technicalSpecs": {
+      "camera": "Digital Cinema Source",
+      "aspectRatio": "16:9 / Social",
+      "grade": "Warm Romantic Tone",
+      "sound": "Stereo Social Mix"
+    }
+  },
+  {
+    "id": "trailer-cutdown-2",
+    "title": "Trailer Cutdown 2",
+    "typeLabel": "TRAILER CUTDOWN",
+    "credit": "Nikhil Ingle",
+    "tagline": "Narrative trailer cutdown crafted for theatrical release.",
+    "category": [
+      "films"
+    ],
+    "roles": [
+      "Trailer Editor",
+      "Pacing"
+    ],
+    "client": "Feature Film",
+    "year": "2025",
+    "duration": "YouTube",
+    "platform": "YouTube",
+    "youtubeId": "8UtaJwij7Yo",
+    "externalUrl": "https://www.youtube.com/watch?v=8UtaJwij7Yo",
+    "coverImage": "https://img.youtube.com/vi/8UtaJwij7Yo/hqdefault.jpg",
+    "fallbackCover": "radial-gradient(circle at 50% 45%, rgba(180,120,45,0.28), #120d08 75%)",
+    "synopsis": "Theatrical trailer cutdown structuring character beats, rising sound design, and dramatic pacing.",
+    "technicalSpecs": {
+      "camera": "Feature Film Source",
+      "aspectRatio": "2.39:1 Scope",
+      "grade": "Theatrical Release Master",
+      "sound": "Surround Mix"
+    }
+  },
+  {
+    "id": "trailer-cutdown-3",
+    "title": "Trailer Cutdown 3",
+    "typeLabel": "TRAILER CUTDOWN",
+    "credit": "Nikhil Ingle",
+    "tagline": "High-contrast theatrical promo cutdown engineered for digital buzz.",
+    "category": [
+      "films"
+    ],
+    "roles": [
+      "Trailer Editor",
+      "Post-Production"
+    ],
+    "client": "Feature Film",
+    "year": "2025",
+    "duration": "YouTube",
+    "platform": "YouTube",
+    "youtubeId": "ZFsNZOuZHQQ",
+    "externalUrl": "https://youtu.be/ZFsNZOuZHQQ?list=PL4pQzpfIP6ckER1XOoA0sCdwi8QTwLrVE",
+    "coverImage": "https://img.youtube.com/vi/ZFsNZOuZHQQ/hqdefault.jpg",
+    "fallbackCover": "radial-gradient(circle at 50% 45%, rgba(180,120,45,0.28), #120d08 75%)",
+    "synopsis": "Fast-paced promo cutdown combining tight dialogue edits with rhythmic visual momentum.",
+    "technicalSpecs": {
+      "camera": "Feature Film Source",
+      "aspectRatio": "2.39:1 Scope",
+      "grade": "Theatrical Release Master",
+      "sound": "Stereo Master"
+    }
+  },
+  {
+    "id": "dashavatar-trailer-1",
+    "title": "Dashavatar Trailer 1",
+    "typeLabel": "TRAILER CUTDOWN",
+    "credit": "Nikhil Ingle",
+    "tagline": "Official Dashavatar trailer cutdown.",
+    "category": [
+      "films"
+    ],
+    "roles": [
+      "Trailer Editor",
+      "Sound Sync"
+    ],
+    "client": "Dashavatar",
+    "year": "2025",
+    "duration": "YouTube",
+    "platform": "YouTube",
+    "youtubeId": "hJnPuvDNss0",
+    "externalUrl": "https://www.youtube.com/watch?v=hJnPuvDNss0&pp=ygUSZGFzaGF2YXRhciB0cmFpbGVy",
+    "coverImage": "https://img.youtube.com/vi/hJnPuvDNss0/hqdefault.jpg",
+    "fallbackCover": "radial-gradient(circle at 50% 45%, rgba(180,120,45,0.28), #120d08 75%)",
+    "synopsis": "Official theatrical trailer cutdown for Dashavatar, highlighting mythic atmosphere and ensemble drama.",
+    "technicalSpecs": {
+      "camera": "Cinema Feature Package",
+      "aspectRatio": "2.39:1 Scope",
+      "grade": "Theatrical Master",
+      "sound": "Surround Mix"
+    }
+  },
+  {
+    "id": "dashavatar-trailer-2",
+    "title": "Dashavatar Trailer 2",
+    "typeLabel": "TRAILER CUTDOWN",
+    "credit": "Nikhil Ingle",
+    "tagline": "Follow-up theatrical trailer cutdown for Dashavatar.",
+    "category": [
+      "films"
+    ],
+    "roles": [
+      "Trailer Editor",
+      "Sound Sync"
+    ],
+    "client": "Dashavatar",
+    "year": "2025",
+    "duration": "YouTube",
+    "platform": "YouTube",
+    "youtubeId": "hh3kGgxI6Is",
+    "externalUrl": "https://www.youtube.com/watch?v=hh3kGgxI6Is&pp=ygUSZGFzaGF2YXRhciB0cmFpbGVy",
+    "coverImage": "https://img.youtube.com/vi/hh3kGgxI6Is/hqdefault.jpg",
+    "fallbackCover": "radial-gradient(circle at 50% 45%, rgba(180,120,45,0.28), #120d08 75%)",
+    "synopsis": "Second theatrical trailer cutdown for Dashavatar focusing on heightened suspense and dramatic confrontation.",
+    "technicalSpecs": {
+      "camera": "Cinema Feature Package",
+      "aspectRatio": "2.39:1 Scope",
+      "grade": "Theatrical Master",
+      "sound": "Surround Mix"
+    }
+  },
+  {
+    "id": "percept-picture-company",
+    "title": "Percept Picture Company",
+    "typeLabel": "FILM PROMOTION",
+    "credit": "Sahil Tagotra",
+    "featured": true,
+    "tagline": "Collaborative projects and film promotions handled for Percept Picture Company.",
     "category": [
       "films",
       "commercials"
     ],
     "roles": [
-      "Post-Production",
-      "Editorial Direction"
+      "Film Promotion",
+      "Editorial"
     ],
     "client": "Percept Picture Company",
     "year": "2024",
-    "duration": "2 min 10 sec",
-    "laurels": "Studio Partnership Feature",
+    "duration": "YouTube",
     "platform": "YouTube",
     "youtubeId": "-jWNbIq6T6E",
     "externalUrl": "https://youtu.be/-jWNbIq6T6E",
     "coverImage": "https://img.youtube.com/vi/-jWNbIq6T6E/hqdefault.jpg",
-    "fallbackCover": "linear-gradient(135deg, #020617 0%, #172554 50%, #1e1b4b 100%)",
-    "synopsis": "Comprehensive promotional showcase highlighting production value, stellar cast performances, and high-energy narrative momentum for Percept Picture Company.",
+    "fallbackCover": "radial-gradient(circle at 50% 45%, rgba(180,120,45,0.28), #120d08 75%)",
+    "synopsis": "Collaborative projects and film promotions handled for Percept Picture Company.",
     "technicalSpecs": {
-      "camera": "ARRI Alexa Mini & Super Baltar Primes",
-      "aspectRatio": "2.39:1 Anamorphic",
-      "grade": "Custom Film Print Emulation (Kodak 2383)",
-      "sound": "Broadcast Master 5.1"
+      "camera": "Cinema Feature Source",
+      "aspectRatio": "2.39:1 Scope",
+      "grade": "Theatrical Master",
+      "sound": "Broadcast Mix"
     }
   },
   {
-    "id": "virat-vt-song-sports-persona",
-    "title": "Virat Kohli \u2014 Sports & Music VT",
+    "id": "virat-vt-song",
+    "title": "Virat VT Song",
+    "typeLabel": "CRICKET",
+    "credit": "Sahil Tagotra",
     "tagline": "Visual treatment combining music and sports persona for energetic fan engagement.",
     "category": [
       "sports",
       "digital"
     ],
     "roles": [
-      "Director",
-      "Lead Editor",
-      "Visual Treatment"
+      "Sports Video Editor",
+      "Music Integration"
     ],
-    "client": "Cricket Persona & Brand Campaign",
+    "client": "Cricket Broadcast / Digital",
     "year": "2025",
-    "duration": "2 min 20 sec",
-    "laurels": "Viral Digital Fan Engagement",
+    "duration": "YouTube",
     "platform": "YouTube",
     "youtubeId": "zCwTyFZ0hHs",
     "externalUrl": "https://www.youtube.com/watch?v=zCwTyFZ0hHs",
     "coverImage": "https://img.youtube.com/vi/zCwTyFZ0hHs/hqdefault.jpg",
-    "fallbackCover": "linear-gradient(135deg, #18181b 0%, #7f1d1d 50%, #b91c1c 100%)",
-    "synopsis": "A stylish, rhythmically edited visual tribute that merges hip-hop beats with Virat Kohli's iconic aggression, unmatched fitness, and legendary match finishes.",
+    "fallbackCover": "radial-gradient(circle at 50% 45%, rgba(180,120,45,0.28), #120d08 75%)",
+    "synopsis": "A visual treatment combining music and sports persona for an energetic fan engagement video.",
     "technicalSpecs": {
-      "camera": "Cinema Mixed Footage & 4K Broadcast",
-      "aspectRatio": "16:9 / 9:16 Social Master",
-      "grade": "Punchy Contrast with Bold Crimson Accents",
-      "sound": "Bass-Boosted Audiophile Mix"
+      "camera": "Broadcast & Archive Feeds",
+      "aspectRatio": "16:9 Broadcast",
+      "grade": "Sports Broadcast Profile",
+      "sound": "Music & Commentary Mix"
     }
   },
   {
-    "id": "t20-wc-2026-battle-of-sixes",
-    "title": "Battle of Sixes: 2026 T20 World Cup",
-    "tagline": "The most explosive ICC Men's T20 World Cup ever with 502+ massive sixes and counting.",
-    "category": [
-      "sports",
-      "digital"
-    ],
-    "roles": [
-      "Lead Sports Editor",
-      "Motion Graphics",
-      "Sound Sync"
-    ],
-    "client": "ICC Men's T20 World Cup 2026",
-    "year": "2026",
-    "duration": "1 min 55 sec",
-    "laurels": "Official Viral Tournament Cut",
-    "platform": "YouTube",
-    "youtubeId": "Bi8wDjspkBw",
-    "externalUrl": "https://www.youtube.com/watch?v=Bi8wDjspkBw",
-    "coverImage": "https://img.youtube.com/vi/Bi8wDjspkBw/hqdefault.jpg",
-    "fallbackCover": "linear-gradient(135deg, #022c22 0%, #064e3b 50%, #065f46 100%)",
-    "synopsis": "High-octane compilation celebrating record-breaking maximums across the tournament. Super slow-motion bat-swings cut to hard-hitting rhythmic beats create an electrifying spectacle.",
-    "technicalSpecs": {
-      "camera": "Ultra-High Speed 1000fps Broadcast Cameras",
-      "aspectRatio": "16:9 Broadcast & 9:16 Social",
-      "grade": "High Dynamic Range (HDR) Rec.2020",
-      "sound": "Stadium Ambisonic Master"
-    }
-  },
-  {
-    "id": "usa-vs-pak-t20-wc-2026",
+    "id": "usa-vs-pakistan-t20wc-2026",
     "title": "History Repeats or Revenge? USA vs Pakistan!",
-    "tagline": "High-stakes T20 World Cup 2026 clash promo building tension before the opening ball.",
+    "typeLabel": "CRICKET",
+    "credit": "Sahil Tagotra",
+    "tagline": "T20 World Cup 2026 matchup promo building dramatic pre-game tension.",
     "category": [
       "sports",
       "digital"
@@ -252,85 +469,88 @@ const portfolioProjects = [
       "Sports Video Editor",
       "Promo Pacing"
     ],
-    "client": "ICC Men's T20 World Cup 2026",
+    "client": "ICC T20 World Cup 2026",
     "year": "2026",
-    "duration": "1 min 40 sec",
-    "laurels": "Tournament Clash Spotlight",
+    "duration": "YouTube",
     "platform": "YouTube",
     "youtubeId": "FNf_b_6fKXA",
     "externalUrl": "https://www.youtube.com/watch?v=FNf_b_6fKXA",
     "coverImage": "https://img.youtube.com/vi/FNf_b_6fKXA/hqdefault.jpg",
-    "fallbackCover": "linear-gradient(135deg, #0f172a 0%, #064e3b 50%, #1d4ed8 100%)",
-    "synopsis": "Dramatic narrative promo juxtaposing past upset memories with 2026 tournament intensity in an adrenaline-charged build-up.",
+    "fallbackCover": "radial-gradient(circle at 50% 45%, rgba(180,120,45,0.28), #120d08 75%)",
+    "synopsis": "T20 World Cup 2026 matchup feature framing the USA vs Pakistan clash.",
     "technicalSpecs": {
-      "camera": "4K Broadcast Archive & Match Feeds",
-      "aspectRatio": "16:9 UHD",
-      "grade": "Broadcast HDR",
-      "sound": "Surround Match Ambience"
+      "camera": "4K Broadcast Feeds",
+      "aspectRatio": "16:9 Broadcast",
+      "grade": "Sports HDR",
+      "sound": "Broadcast Audio"
     }
   },
   {
     "id": "afghanistan-ultimate-fighters-t20wc",
-    "title": "Afghanistan: The Ultimate Fighters (T20WC 2026)",
-    "tagline": "Celebrating grit, spin mastery, and fearless tournament spirit on the world stage.",
+    "title": "Afghanistan: The Ultimate Fighters of T20WC 2026",
+    "typeLabel": "CRICKET",
+    "credit": "Sahil Tagotra",
+    "tagline": "T20 World Cup 2026 feature celebrating Afghanistan's fearless campaign.",
     "category": [
       "sports",
       "digital"
     ],
     "roles": [
-      "Video Editor",
+      "Sports Video Editor",
       "Storytelling"
     ],
-    "client": "ICC Men's T20 World Cup 2026",
+    "client": "ICC T20 World Cup 2026",
     "year": "2026",
-    "duration": "1 min 50 sec",
-    "laurels": "Team Feature Spotlight",
+    "duration": "YouTube",
     "platform": "YouTube",
     "youtubeId": "ylK0vqdr6nw",
     "externalUrl": "https://www.youtube.com/watch?v=ylK0vqdr6nw",
     "coverImage": "https://img.youtube.com/vi/ylK0vqdr6nw/hqdefault.jpg",
-    "fallbackCover": "linear-gradient(135deg, #0c4a6e 0%, #1e3a8a 50%, #b91c1c 100%)",
-    "synopsis": "An emotional and fiery tribute to Afghanistan's rise in white-ball cricket, cutting roaring celebrations with decisive wickets.",
+    "fallbackCover": "radial-gradient(circle at 50% 45%, rgba(180,120,45,0.28), #120d08 75%)",
+    "synopsis": "Spotlight feature capturing Afghanistan's grit and intensity at the 2026 T20 World Cup.",
     "technicalSpecs": {
       "camera": "4K Broadcast Feeds",
-      "aspectRatio": "16:9 UHD",
-      "grade": "Rich Stadium Contrast",
-      "sound": "Dynamic Broadcast Mix"
+      "aspectRatio": "16:9 Broadcast",
+      "grade": "Sports HDR",
+      "sound": "Broadcast Audio"
     }
   },
   {
     "id": "abhishek-sharma-t20-phenom",
     "title": "Abhishek Sharma: The T20 Phenom",
-    "tagline": "Fearless hitting and explosive young power showcased in this 2026 World Cup highlight reel.",
+    "typeLabel": "CRICKET",
+    "credit": "Sahil Tagotra",
+    "tagline": "2026 T20 World Cup spotlight showcasing Abhishek Sharma's explosive hitting.",
     "category": [
       "sports",
       "digital"
     ],
     "roles": [
-      "Video Editor",
+      "Sports Video Editor",
       "Motion Sync"
     ],
     "client": "ICC T20 World Cup 2026",
     "year": "2026",
-    "duration": "1 min 35 sec",
-    "laurels": "Next-Gen Spotlight",
+    "duration": "YouTube",
     "platform": "YouTube",
     "youtubeId": "h8NAAVoEMzk",
     "externalUrl": "https://www.youtube.com/watch?v=h8NAAVoEMzk",
     "coverImage": "https://img.youtube.com/vi/h8NAAVoEMzk/hqdefault.jpg",
-    "fallbackCover": "linear-gradient(135deg, #18181b 0%, #312e81 50%, #ea580c 100%)",
-    "synopsis": "Highlighting Abhishek Sharma's fearless approach from ball one. Power strokes cut to dynamic bass drops that echo the raw power of young Indian cricket.",
+    "fallbackCover": "radial-gradient(circle at 50% 45%, rgba(180,120,45,0.28), #120d08 75%)",
+    "synopsis": "Player spotlight cut highlighting Abhishek Sharma's fearless strokeplay during the 2026 T20 World Cup.",
     "technicalSpecs": {
-      "camera": "Broadcast 4K",
+      "camera": "4K Broadcast Feeds",
       "aspectRatio": "16:9 Broadcast",
-      "grade": "Rec.709 Broadcast Clean",
-      "sound": "Dynamic Stereo Mix"
+      "grade": "Sports Broadcast",
+      "sound": "Broadcast Audio"
     }
   },
   {
     "id": "ind-vs-pak-battle-of-sixes",
-    "title": "IND vs PAK: The Battle of Sixes (2026 T20 WC)",
-    "tagline": "The ultimate cricket rivalry edit captured with pulse-pounding intensity and stadium thunder.",
+    "title": "IND vs PAK: The Battle of Sixes",
+    "typeLabel": "CRICKET",
+    "credit": "Sahil Tagotra",
+    "tagline": "2026 T20 World Cup rivalry showcase between India and Pakistan.",
     "category": [
       "sports",
       "digital"
@@ -341,1135 +561,1025 @@ const portfolioProjects = [
     ],
     "client": "ICC T20 World Cup 2026",
     "year": "2026",
-    "duration": "2 min 15 sec",
-    "laurels": "Tournament Marquee Highlight",
+    "duration": "YouTube",
     "platform": "YouTube",
     "youtubeId": "jm8s8ibPpM0",
     "externalUrl": "https://www.youtube.com/watch?v=jm8s8ibPpM0",
     "coverImage": "https://img.youtube.com/vi/jm8s8ibPpM0/hqdefault.jpg",
-    "fallbackCover": "linear-gradient(135deg, #172554 0%, #1e1b4b 50%, #7c2d12 100%)",
-    "synopsis": "The peak rivalry of international cricket framed through epic slow-motion crowd reactions, boundary clearing monster hits, and fierce bowler showdowns.",
+    "fallbackCover": "radial-gradient(circle at 50% 45%, rgba(180,120,45,0.28), #120d08 75%)",
+    "synopsis": "High-voltage India vs Pakistan Battle of Sixes montage from the 2026 T20 World Cup.",
     "technicalSpecs": {
-      "camera": "4K Broadcast Feeds & Spidercam 4K",
-      "aspectRatio": "16:9 UHD",
-      "grade": "Dynamic Sports Broadcast Profile",
-      "sound": "Surround 5.1 Stadium Audio"
+      "camera": "4K Broadcast Feeds",
+      "aspectRatio": "16:9 Broadcast",
+      "grade": "Sports HDR",
+      "sound": "Broadcast Audio"
     }
   },
   {
     "id": "united-in-triumph-team-india",
-    "title": "United in Triumph: The Nation Backs Team India!",
-    "tagline": "Battle of Sixes heats up for the Thiruvananthapuram showdown with electric national pride.",
+    "title": "United in Triumph: The Nation Backs Team India",
+    "typeLabel": "CRICKET",
+    "credit": "Sahil Tagotra",
+    "tagline": "Battle of Sixes \u2014 Thiruvananthapuram showdown hype edit.",
     "category": [
       "sports",
       "digital"
     ],
     "roles": [
-      "Lead Editor",
-      "Sound & Emotion"
+      "Sports Video Editor",
+      "Emotion & Pacing"
     ],
     "client": "Team India / T20 World Cup 2026",
     "year": "2026",
-    "duration": "1 min 45 sec",
-    "laurels": "Official Fan Anthem Feature",
+    "duration": "YouTube",
     "platform": "YouTube",
     "youtubeId": "sYZthnw5YnI",
     "externalUrl": "https://youtu.be/sYZthnw5YnI",
     "coverImage": "https://img.youtube.com/vi/sYZthnw5YnI/hqdefault.jpg",
-    "fallbackCover": "linear-gradient(135deg, #1e3a8a 0%, #0284c7 50%, #f59e0b 100%)",
-    "synopsis": "Capturing a billion heartbeats rallying behind Team India ahead of the Thiruvananthapuram finale showdown.",
+    "fallbackCover": "radial-gradient(circle at 50% 45%, rgba(180,120,45,0.28), #120d08 75%)",
+    "synopsis": "The Battle of Sixes heats up heading into the final showdown in Thiruvananthapuram.",
     "technicalSpecs": {
-      "camera": "4K Broadcast & Fan Reactions",
-      "aspectRatio": "16:9 UHD",
-      "grade": "Blue & Saffron Broadcast Grade",
-      "sound": "Stadium Roar Stereo Master"
+      "camera": "4K Broadcast Feeds",
+      "aspectRatio": "16:9 Broadcast",
+      "grade": "Sports Broadcast",
+      "sound": "Broadcast Audio"
     }
   },
   {
     "id": "ayush-mhatre-u19-future-star",
-    "title": "Ayush Mhatre: The Future Star (ICC U19 CWC 2026)",
-    "tagline": "Spotlighting emerging Indian batting prodigy Ayush Mhatre on the U19 World Cup stage.",
+    "title": "Ayush Mhatre: The Future Star",
+    "typeLabel": "CRICKET",
+    "credit": "Sahil Tagotra",
+    "tagline": "ICC U19 Men's Cricket World Cup 2026 player spotlight.",
     "category": [
       "sports",
       "digital"
     ],
     "roles": [
-      "Video Editor",
+      "Sports Video Editor",
       "Highlight Storytelling"
     ],
-    "client": "ICC U19 Men's Cricket World Cup 2026",
+    "client": "ICC U19 Men's CWC 2026",
     "year": "2026",
-    "duration": "1 min 30 sec",
-    "laurels": "Future Star Feature",
+    "duration": "YouTube",
     "platform": "YouTube",
     "youtubeId": "8jF2BPQ1a4g",
     "externalUrl": "https://youtu.be/8jF2BPQ1a4g",
     "coverImage": "https://img.youtube.com/vi/8jF2BPQ1a4g/hqdefault.jpg",
-    "fallbackCover": "linear-gradient(135deg, #0f172a 0%, #1d4ed8 50%, #0ea5e9 100%)",
-    "synopsis": "Dynamic player profile tracing crisp strokeplay, composure under pressure, and fearless intent at the ICC U19 Cricket World Cup.",
+    "fallbackCover": "radial-gradient(circle at 50% 45%, rgba(180,120,45,0.28), #120d08 75%)",
+    "synopsis": "Spotlighting Ayush Mhatre's standout performances at the ICC U19 Men's Cricket World Cup 2026.",
     "technicalSpecs": {
-      "camera": "Broadcast 4K",
-      "aspectRatio": "16:9 HD/UHD",
-      "grade": "Clean Sports Contrast",
-      "sound": "Stereo Master"
+      "camera": "Broadcast Feeds",
+      "aspectRatio": "16:9 Broadcast",
+      "grade": "Sports Broadcast",
+      "sound": "Broadcast Audio"
     }
   },
   {
     "id": "sky-is-the-limit-surya-return",
-    "title": "Sky is the Limit: Surya\u2019s Spectacular Return!",
-    "tagline": "Celebrating Suryakumar Yadav's commanding comeback ahead of the 2026 T20 World Cup.",
+    "title": "SKY is the Limit: Surya\u2019s Spectacular Return",
+    "typeLabel": "CRICKET",
+    "credit": "Sahil Tagotra",
+    "tagline": "2026 T20 World Cup feature on Suryakumar Yadav's comeback.",
     "category": [
       "sports",
       "digital"
     ],
     "roles": [
-      "Sports Editor",
+      "Sports Video Editor",
       "Rhythm Assembly"
     ],
     "client": "ICC T20 World Cup 2026",
     "year": "2026",
-    "duration": "1 min 42 sec",
-    "laurels": "Comeback Highlight Feature",
+    "duration": "YouTube",
     "platform": "YouTube",
     "youtubeId": "m9pzDfdqnsU",
     "externalUrl": "https://youtu.be/m9pzDfdqnsU",
     "coverImage": "https://img.youtube.com/vi/m9pzDfdqnsU/hqdefault.jpg",
-    "fallbackCover": "linear-gradient(135deg, #09090b 0%, #1e40af 50%, #eab308 100%)",
-    "synopsis": "Tracking SKY's signature wristwork, fearless sweeps, and magnetic leadership energy as he steps back under the stadium floodlights.",
+    "fallbackCover": "radial-gradient(circle at 50% 45%, rgba(180,120,45,0.28), #120d08 75%)",
+    "synopsis": "Celebrating Suryakumar Yadav's commanding return to form for the 2026 T20 World Cup.",
     "technicalSpecs": {
-      "camera": "4K Broadcast & High-Speed Replay",
-      "aspectRatio": "16:9 UHD",
-      "grade": "High-Impact Stadium HDR",
-      "sound": "Broadcast Audio Mix"
+      "camera": "4K Broadcast Feeds",
+      "aspectRatio": "16:9 Broadcast",
+      "grade": "Sports HDR",
+      "sound": "Broadcast Audio"
     }
   },
   {
     "id": "mr-360-suryas-masterclass",
-    "title": "Mr. 360\u00b0: Surya's Masterclass (2026 T20 WC)",
-    "tagline": "Kinetic visual breakdown celebrating Suryakumar Yadav's unmatched 360\u00b0 strokeplay.",
+    "title": "Mr. 360\u00b0: Surya\u2019s Masterclass",
+    "typeLabel": "CRICKET",
+    "credit": "Sahil Tagotra",
+    "tagline": "2026 T20 World Cup visual highlight of Suryakumar Yadav's strokeplay.",
     "category": [
       "sports",
       "digital"
     ],
     "roles": [
-      "Editor",
+      "Sports Video Editor",
       "Visual Breakdown"
     ],
     "client": "ICC T20 World Cup 2026",
     "year": "2026",
-    "duration": "1 min 48 sec",
-    "laurels": "Player Spotlight Highlight",
+    "duration": "YouTube",
     "platform": "YouTube",
     "youtubeId": "q5LjxA3yNnU",
     "externalUrl": "https://youtu.be/q5LjxA3yNnU",
     "coverImage": "https://img.youtube.com/vi/q5LjxA3yNnU/hqdefault.jpg",
-    "fallbackCover": "linear-gradient(135deg, #0f172a 0%, #1e3a8a 60%, #b45309 100%)",
-    "synopsis": "Every angle, ramp shot, and flick over fine leg broken down with synchronized match-sound effects, tempo manipulation, and sharp graphical motion.",
+    "fallbackCover": "radial-gradient(circle at 50% 45%, rgba(180,120,45,0.28), #120d08 75%)",
+    "synopsis": "Every angle of Suryakumar Yadav's 360-degree batting craft cut to match-day intensity.",
     "technicalSpecs": {
-      "camera": "High-Speed Broadcast 500fps",
-      "aspectRatio": "16:9 UHD",
-      "grade": "Vibrant Stadium Saturation Grade",
-      "sound": "Stereo High-Definition Master"
+      "camera": "4K Broadcast Feeds",
+      "aspectRatio": "16:9 Broadcast",
+      "grade": "Sports Broadcast",
+      "sound": "Broadcast Audio"
     }
   },
   {
     "id": "explosive-mi-ipl-2025",
-    "title": "Explosive MI: The Run-Fest Continues (IPL 2025)",
-    "tagline": "High-energy Mumbai Indians IPL hype edit with thunderous cuts and electric stadium energy.",
+    "title": "Explosive MI: The Run-Fest Continues",
+    "typeLabel": "CRICKET",
+    "credit": "Sahil Tagotra",
+    "tagline": "IPL 2025 Mumbai Indians high-octane hype edit.",
     "category": [
       "sports",
       "digital"
     ],
     "roles": [
-      "Lead Editor",
-      "Hype Reel Direction"
+      "Sports Video Editor",
+      "Hype Montage"
     ],
-    "client": "Mumbai Indians / IPL 2025",
+    "client": "IPL 2025 / Mumbai Indians",
     "year": "2025",
-    "duration": "2 min 00 sec",
-    "laurels": "IPL 2025 Official Hype Campaign",
+    "duration": "YouTube",
     "platform": "YouTube",
     "youtubeId": "MVFfUGMqtuo",
     "externalUrl": "https://www.youtube.com/watch?v=MVFfUGMqtuo",
     "coverImage": "https://img.youtube.com/vi/MVFfUGMqtuo/hqdefault.jpg",
-    "fallbackCover": "linear-gradient(135deg, #0c4a6e 0%, #0369a1 50%, #f59e0b 100%)",
-    "synopsis": "Wankhede roar at full volume! A pulse-racing montage celebrating blue and gold dominance, explosive boundaries, and electric celebrations.",
+    "fallbackCover": "radial-gradient(circle at 50% 45%, rgba(180,120,45,0.28), #120d08 75%)",
+    "synopsis": "Mumbai Indians IPL 2025 highlight montage celebrating explosive boundaries and stadium energy.",
     "technicalSpecs": {
-      "camera": "Sony Broadcast 4K Feeds",
-      "aspectRatio": "16:9 UHD",
-      "grade": "Vibrant Mumbai Indians Blue & Gold Accent",
-      "sound": "Stadium Ambience Surround 5.1"
+      "camera": "4K Broadcast Feeds",
+      "aspectRatio": "16:9 Broadcast",
+      "grade": "Sports Broadcast",
+      "sound": "Broadcast Audio"
     }
   },
   {
     "id": "captain-fearless-shreyas-pbks",
-    "title": "Captain Fearless: Shreyas Iyer\u2019s PBKS Reign!",
-    "tagline": "Commanding leadership and match-winning momentum under Shreyas Iyer's PBKS captaincy.",
+    "title": "Captain Fearless: Shreyas Iyer\u2019s PBKS Reign",
+    "typeLabel": "CRICKET",
+    "credit": "Sahil Tagotra",
+    "tagline": "IPL feature spotlighting Shreyas Iyer's PBKS leadership.",
     "category": [
       "sports",
       "digital"
     ],
     "roles": [
-      "Sports Editor",
+      "Sports Video Editor",
       "Narrative Montage"
     ],
-    "client": "Punjab Kings / IPL 2025",
+    "client": "IPL 2025 / Punjab Kings",
     "year": "2025",
-    "duration": "1 min 50 sec",
-    "laurels": "IPL 2025 Captaincy Feature",
+    "duration": "YouTube",
     "platform": "YouTube",
     "youtubeId": "csVQCb8DbWY",
     "externalUrl": "https://www.youtube.com/watch?v=csVQCb8DbWY",
     "coverImage": "https://img.youtube.com/vi/csVQCb8DbWY/hqdefault.jpg",
-    "fallbackCover": "linear-gradient(135deg, #450a0a 0%, #991b1b 50%, #d97706 100%)",
-    "synopsis": "High-impact leadership cut showcasing Shreyas Iyer's tactical poise, fearless lofted drives, and electrifying PBKS dugout energy.",
+    "fallbackCover": "radial-gradient(circle at 50% 45%, rgba(180,120,45,0.28), #120d08 75%)",
+    "synopsis": "Leadership and match-winning knocks from Shreyas Iyer's PBKS campaign.",
     "technicalSpecs": {
-      "camera": "4K Broadcast Match Feeds",
-      "aspectRatio": "16:9 UHD",
-      "grade": "Crimson & Gold Contrast Grade",
-      "sound": "Dynamic Stadium Mix"
+      "camera": "4K Broadcast Feeds",
+      "aspectRatio": "16:9 Broadcast",
+      "grade": "Sports Broadcast",
+      "sound": "Broadcast Audio"
     }
   },
   {
     "id": "joe-root-modern-cricket-legend",
     "title": "Joe Root \u2014 Journey of a Modern-Day Cricket Legend",
-    "tagline": "A cinematic retrospective honoring Joe Root's classical mastery and enduring excellence.",
-    "category": [
-      "sports",
-      "digital"
-    ],
-    "roles": [
-      "Documentary Editor",
-      "Visual Pacing"
-    ],
-    "client": "International Cricket Feature",
-    "year": "2025",
-    "duration": "2 min 30 sec",
-    "laurels": "Legend Tribute Feature",
-    "platform": "YouTube",
-    "youtubeId": "t1P0z3MUeSg",
-    "externalUrl": "https://youtu.be/t1P0z3MUeSg",
-    "coverImage": "https://img.youtube.com/vi/t1P0z3MUeSg/hqdefault.jpg",
-    "fallbackCover": "linear-gradient(135deg, #020617 0%, #1e293b 50%, #0369a1 100%)",
-    "synopsis": "Tracing Joe Root's milestone centuries, classical cover drives, and resilience across formats in a stirring documentary-style sports edit.",
-    "technicalSpecs": {
-      "camera": "Archival & 4K Broadcast Feeds",
-      "aspectRatio": "16:9 UHD",
-      "grade": "Filmic Tribute Curve",
-      "sound": "Orchestral & Commentary Mix"
-    }
-  },
-  {
-    "id": "hero-isl-football-showcase",
-    "title": "Hero ISL \u2014 Football Showdown",
-    "tagline": "High-tempo match promo capturing the adrenaline of Indian Super League football.",
-    "category": [
-      "sports",
-      "editing"
-    ],
-    "roles": [
-      "Sports Editor",
-      "Broadcast Promo"
-    ],
-    "client": "Hero Indian Super League (ISL)",
-    "year": "2025",
-    "duration": "1 min 30 sec",
-    "laurels": "Broadcast Promo Selection",
-    "platform": "YouTube",
-    "youtubeId": "Hj49-eGOlxw",
-    "externalUrl": "https://www.youtube.com/watch?v=Hj49-eGOlxw",
-    "coverImage": "https://img.youtube.com/vi/Hj49-eGOlxw/hqdefault.jpg",
-    "fallbackCover": "linear-gradient(135deg, #064e3b 0%, #047857 50%, #f97316 100%)",
-    "synopsis": "Showcasing the intensity of football on Indian soil: thrilling tackles, counter-attacking pace, and thunderous goals edited to an accelerating rhythm.",
-    "technicalSpecs": {
-      "camera": "Multi-Camera Broadcast Rig",
-      "aspectRatio": "16:9 HD",
-      "grade": "High-Contrast Turf Balance",
-      "sound": "Stereo Broadcast Mix"
-    }
-  },
-  {
-    "id": "isl-chennaiyin-vs-fc-goa",
-    "title": "Chennaiyin FC vs FC Goa \u2014 ISL Promo",
-    "tagline": "Electric Indian Super League rivalry promo cut for broadcast and social kickoff.",
+    "typeLabel": "CRICKET",
+    "credit": "Sahil Tagotra",
+    "tagline": "Retrospective feature honoring Joe Root's career milestones.",
     "category": [
       "sports",
       "digital"
     ],
     "roles": [
       "Sports Video Editor",
+      "Documentary Pacing"
+    ],
+    "client": "Cricket Broadcast Feature",
+    "year": "2025",
+    "duration": "YouTube",
+    "platform": "YouTube",
+    "youtubeId": "t1P0z3MUeSg",
+    "externalUrl": "https://youtu.be/t1P0z3MUeSg",
+    "coverImage": "https://img.youtube.com/vi/t1P0z3MUeSg/hqdefault.jpg",
+    "fallbackCover": "radial-gradient(circle at 50% 45%, rgba(180,120,45,0.28), #120d08 75%)",
+    "synopsis": "Tracing Joe Root's journey across international formats in a stirring tribute edit.",
+    "technicalSpecs": {
+      "camera": "Broadcast Archive",
+      "aspectRatio": "16:9 Broadcast",
+      "grade": "Tribute Grade",
+      "sound": "Broadcast Mix"
+    }
+  },
+  {
+    "id": "isl-chennaiyan-vs-fc-goa",
+    "title": "Chennaiyan FC vs FC Goa",
+    "typeLabel": "FOOTBALL PROMO",
+    "credit": "Nikhil Ingle",
+    "tagline": "Indian Super League match promo \u2014 Chennaiyan FC vs FC Goa.",
+    "category": [
+      "sports"
+    ],
+    "roles": [
+      "Sports Editor",
       "Match Promo"
     ],
-    "client": "Indian Super League (ISL)",
+    "client": "Indian Super League",
     "year": "2024",
-    "duration": "1 min 00 sec",
-    "laurels": "Official ISL Broadcast Promo",
+    "duration": "Facebook",
     "platform": "Facebook",
     "facebookUrl": "https://www.facebook.com/IndianSuperLeague/videos/2012335972398145/",
     "externalUrl": "https://www.facebook.com/IndianSuperLeague/videos/2012335972398145/",
     "coverImage": "",
-    "fallbackCover": "linear-gradient(135deg, #0c4a6e 0%, #1e3a8a 50%, #ea580c 100%)",
-    "synopsis": "Fast-paced matchday promo pitting Chennaiyin FC against FC Goa with sharp tactical cuts, roaring stands, and percussive sound design.",
+    "fallbackCover": "radial-gradient(circle at 50% 45%, rgba(175,118,45,0.34), #110c07 78%)",
+    "synopsis": "Official Indian Super League promotional video for Chennaiyan FC vs FC Goa.",
     "technicalSpecs": {
-      "camera": "Multi-Cam Stadium Broadcast",
+      "camera": "ISL Broadcast",
       "aspectRatio": "16:9 Broadcast",
-      "grade": "Vivid Floodlight Turf Profile",
-      "sound": "Broadcast Stereo Mix"
+      "grade": "Sports Profile",
+      "sound": "Broadcast Audio"
     }
   },
   {
     "id": "isl-kbfc-vs-atk",
-    "title": "KBFC vs ATK \u2014 ISL Matchday Promo",
-    "tagline": "Clash of passionate fanbases captured in a high-energy ISL promotional cut.",
+    "title": "KBFC vs ATK",
+    "typeLabel": "FOOTBALL PROMO",
+    "credit": "Nikhil Ingle",
+    "tagline": "Indian Super League match promo \u2014 Kerala Blasters vs ATK.",
     "category": [
-      "sports",
-      "digital"
+      "sports"
     ],
     "roles": [
       "Sports Editor",
-      "Sound Sync"
+      "Match Promo"
     ],
-    "client": "Indian Super League (ISL)",
+    "client": "Indian Super League",
     "year": "2024",
-    "duration": "1 min 05 sec",
-    "laurels": "Official ISL Broadcast Promo",
+    "duration": "Facebook",
     "platform": "Facebook",
     "facebookUrl": "https://www.facebook.com/IndianSuperLeague/videos/918222628377131/",
     "externalUrl": "https://www.facebook.com/IndianSuperLeague/videos/918222628377131/",
     "coverImage": "",
-    "fallbackCover": "linear-gradient(135deg, #451a03 0%, #ca8a04 50%, #991b1b 100%)",
-    "synopsis": "Highlighting the Yellow Army of Kerala Blasters against ATK with thunderous crowd atmosphere and rapid match highlights.",
+    "fallbackCover": "radial-gradient(circle at 50% 45%, rgba(175,118,45,0.34), #110c07 78%)",
+    "synopsis": "Official Indian Super League promotional video for KBFC vs ATK.",
     "technicalSpecs": {
-      "camera": "Broadcast Stadium Feeds",
+      "camera": "ISL Broadcast",
       "aspectRatio": "16:9 Broadcast",
-      "grade": "High-Contrast Sports LUT",
-      "sound": "Stadium Crowd Master"
+      "grade": "Sports Profile",
+      "sound": "Broadcast Audio"
     }
   },
   {
     "id": "isl-bengaluru-vs-fc-goa",
-    "title": "Bengaluru FC vs FC Goa \u2014 ISL Promo",
-    "tagline": "Tactical battle and fierce attacking football framed for prime-time ISL broadcast.",
+    "title": "Bengaluru FC vs FC Goa",
+    "typeLabel": "FOOTBALL PROMO",
+    "credit": "Nikhil Ingle",
+    "tagline": "Indian Super League match promo \u2014 Bengaluru FC vs FC Goa.",
     "category": [
-      "sports",
-      "digital"
+      "sports"
     ],
     "roles": [
       "Sports Editor",
-      "Promo Direction"
+      "Match Promo"
     ],
-    "client": "Indian Super League (ISL)",
+    "client": "Indian Super League",
     "year": "2024",
-    "duration": "1 min 10 sec",
-    "laurels": "Official ISL Broadcast Promo",
+    "duration": "Facebook",
     "platform": "Facebook",
     "facebookUrl": "https://www.facebook.com/IndianSuperLeague/videos/626049044519990/",
     "externalUrl": "https://www.facebook.com/IndianSuperLeague/videos/626049044519990/",
     "coverImage": "",
-    "fallbackCover": "linear-gradient(135deg, #172554 0%, #1d4ed8 50%, #f97316 100%)",
-    "synopsis": "Sharp editorial showdown featuring key playmakers from Bengaluru FC and FC Goa building toward a decisive clash.",
+    "fallbackCover": "radial-gradient(circle at 50% 45%, rgba(175,118,45,0.34), #110c07 78%)",
+    "synopsis": "Official Indian Super League promotional video for Bengaluru FC vs FC Goa.",
     "technicalSpecs": {
-      "camera": "ISL Broadcast Package",
+      "camera": "ISL Broadcast",
       "aspectRatio": "16:9 Broadcast",
-      "grade": "Vibrant Night-Match Curve",
-      "sound": "Stereo Broadcast Mix"
+      "grade": "Sports Profile",
+      "sound": "Broadcast Audio"
     }
   },
   {
     "id": "isl-battle-of-spanish-masterminds",
     "title": "Battle of the Spanish Masterminds | #BENGOA",
-    "tagline": "Tactical coaching duel between Spanish strategists in the Bengaluru vs Goa showdown.",
+    "typeLabel": "FOOTBALL PROMO",
+    "credit": "Nikhil Ingle",
+    "tagline": "Indian Super League tactical coaching rivalry feature.",
     "category": [
-      "sports",
-      "digital"
+      "sports"
     ],
     "roles": [
-      "Promo Editor",
-      "Narrative Assembly"
+      "Sports Editor",
+      "Promo Direction"
     ],
-    "client": "Indian Super League (ISL)",
+    "client": "Indian Super League",
     "year": "2024",
-    "duration": "1 min 15 sec",
-    "laurels": "ISL Tactical Feature",
+    "duration": "Facebook",
     "platform": "Facebook",
     "facebookUrl": "https://www.facebook.com/IndianSuperLeague/videos/379199226214351/",
     "externalUrl": "https://www.facebook.com/IndianSuperLeague/videos/379199226214351/",
     "coverImage": "",
-    "fallbackCover": "linear-gradient(135deg, #09090b 0%, #1e3a8a 50%, #b45309 100%)",
-    "synopsis": "Touchline intensity meets on-pitch artistry in this narrative promo spotlighting tactical mastermind rivalries.",
+    "fallbackCover": "radial-gradient(circle at 50% 45%, rgba(175,118,45,0.34), #110c07 78%)",
+    "synopsis": "Official ISL feature highlighting the tactical coaching battle ahead of #BENGOA.",
     "technicalSpecs": {
-      "camera": "Touchline & Pitchside Feeds",
+      "camera": "ISL Broadcast",
       "aspectRatio": "16:9 Broadcast",
-      "grade": "Cinematic Sports Contrast",
-      "sound": "Dramatic Orchestral & Crowd Mix"
+      "grade": "Sports Profile",
+      "sound": "Broadcast Audio"
     }
   },
   {
     "id": "isl-mumbai-city-vs-bengaluru",
-    "title": "Mumbai City FC vs Bengaluru FC \u2014 ISL Promo",
-    "tagline": "Heavyweight ISL clash promo driven by kinetic match cuts and metropolitan energy.",
+    "title": "Mumbai City FC vs Bengaluru FC",
+    "typeLabel": "FOOTBALL PROMO",
+    "credit": "Nikhil Ingle",
+    "tagline": "Indian Super League match promo \u2014 Mumbai City FC vs Bengaluru FC.",
+    "category": [
+      "sports"
+    ],
+    "roles": [
+      "Sports Editor",
+      "Match Promo"
+    ],
+    "client": "Indian Super League",
+    "year": "2024",
+    "duration": "Facebook",
+    "platform": "Facebook",
+    "facebookUrl": "https://www.facebook.com/IndianSuperLeague/videos/926473827542465/",
+    "externalUrl": "https://www.facebook.com/IndianSuperLeague/videos/926473827542465/",
+    "coverImage": "",
+    "fallbackCover": "radial-gradient(circle at 50% 45%, rgba(175,118,45,0.34), #110c07 78%)",
+    "synopsis": "Official Indian Super League matchday promo for Mumbai City FC vs Bengaluru FC.",
+    "technicalSpecs": {
+      "camera": "ISL Broadcast",
+      "aspectRatio": "16:9 Broadcast",
+      "grade": "Sports Profile",
+      "sound": "Broadcast Audio"
+    }
+  },
+  {
+    "id": "isl-sunil-chhetri-padma-shri-promo",
+    "title": "Padma Shri Sunil Chhetri Promo",
+    "typeLabel": "FOOTBALL PROMO",
+    "credit": "Nikhil Ingle",
+    "tagline": "Indian Super League tribute celebrating Padma Shri Sunil Chhetri.",
+    "category": [
+      "sports"
+    ],
+    "roles": [
+      "Sports Editor",
+      "Tribute Cut"
+    ],
+    "client": "Indian Super League",
+    "year": "2024",
+    "duration": "Facebook",
+    "platform": "Facebook",
+    "facebookUrl": "https://www.facebook.com/IndianSuperLeague/videos/558877211253654/",
+    "externalUrl": "https://www.facebook.com/IndianSuperLeague/videos/558877211253654/",
+    "coverImage": "",
+    "fallbackCover": "radial-gradient(circle at 50% 45%, rgba(175,118,45,0.34), #110c07 78%)",
+    "synopsis": "Tribute promo honoring Indian football icon Sunil Chhetri on his Padma Shri recognition.",
+    "technicalSpecs": {
+      "camera": "ISL Archive & Broadcast",
+      "aspectRatio": "16:9 Broadcast",
+      "grade": "Sports Profile",
+      "sound": "Broadcast Audio"
+    }
+  },
+  {
+    "id": "isl-bengaluru-fc-team-hype",
+    "title": "Bengaluru FC Team Hype",
+    "typeLabel": "FOOTBALL PROMO",
+    "credit": "Nikhil Ingle",
+    "tagline": "Official Bengaluru FC team hype promo for the Indian Super League.",
+    "category": [
+      "sports"
+    ],
+    "roles": [
+      "Sports Editor",
+      "Hype Cut"
+    ],
+    "client": "Indian Super League",
+    "year": "2024",
+    "duration": "Facebook",
+    "platform": "Facebook",
+    "facebookUrl": "https://www.facebook.com/IndianSuperLeague/videos/2129106487157792/",
+    "externalUrl": "https://www.facebook.com/IndianSuperLeague/videos/2129106487157792/",
+    "coverImage": "",
+    "fallbackCover": "radial-gradient(circle at 50% 45%, rgba(175,118,45,0.34), #110c07 78%)",
+    "synopsis": "High-energy club hype video for Bengaluru FC in the Indian Super League.",
+    "technicalSpecs": {
+      "camera": "ISL Broadcast",
+      "aspectRatio": "16:9 Broadcast",
+      "grade": "Sports Profile",
+      "sound": "Broadcast Audio"
+    }
+  },
+  {
+    "id": "isl-bengaluru-vs-fc-goa-final",
+    "title": "Bengaluru FC vs FC Goa Final",
+    "typeLabel": "FOOTBALL PROMO",
+    "credit": "Nikhil Ingle",
+    "tagline": "Indian Super League Final promo \u2014 Bengaluru FC vs FC Goa.",
+    "category": [
+      "sports"
+    ],
+    "roles": [
+      "Sports Editor",
+      "Final Promo"
+    ],
+    "client": "Indian Super League",
+    "year": "2024",
+    "duration": "Facebook",
+    "platform": "Facebook",
+    "facebookUrl": "https://www.facebook.com/IndianSuperLeague/videos/406229240178577/",
+    "externalUrl": "https://www.facebook.com/IndianSuperLeague/videos/406229240178577/",
+    "coverImage": "",
+    "fallbackCover": "radial-gradient(circle at 50% 45%, rgba(175,118,45,0.34), #110c07 78%)",
+    "synopsis": "Championship final promotional film for Bengaluru FC vs FC Goa in the ISL.",
+    "technicalSpecs": {
+      "camera": "ISL Final Broadcast",
+      "aspectRatio": "16:9 Broadcast",
+      "grade": "Sports Profile",
+      "sound": "Broadcast Audio"
+    }
+  },
+  {
+    "id": "pkl-2025-bhojpuri-bhaukaal",
+    "title": "Bhojpuri Bhaukaal on the Mat \u2014 PKL 2025",
+    "typeLabel": "KABADDI",
+    "credit": "Sahil Tagotra",
+    "tagline": "PKL 2025 Pro Kabaddi action & Man Ke Manoj exclusive edit.",
     "category": [
       "sports",
       "digital"
     ],
     "roles": [
       "Sports Video Editor",
-      "Sound Design"
-    ],
-    "client": "Indian Super League (ISL)",
-    "year": "2024",
-    "duration": "1 min 05 sec",
-    "laurels": "Official ISL Broadcast Promo",
-    "platform": "Facebook",
-    "facebookUrl": "https://www.facebook.com/IndianSuperLeague/videos/926473827542465/",
-    "externalUrl": "https://www.facebook.com/IndianSuperLeague/videos/926473827542465/",
-    "coverImage": "",
-    "fallbackCover": "linear-gradient(135deg, #0c4a6e 0%, #0284c7 50%, #1e1b4b 100%)",
-    "synopsis": "Building matchday heat between two powerhouse clubs through relentless pacing, goal celebrations, and sharp percussive hits.",
-    "technicalSpecs": {
-      "camera": "Multi-Cam Broadcast",
-      "aspectRatio": "16:9 Broadcast",
-      "grade": "Crisp Broadcast Rec.709",
-      "sound": "Stereo Master"
-    }
-  },
-  {
-    "id": "isl-sunil-chhetri-padma-shri-promo",
-    "title": "Padma Shri Sunil Chhetri \u2014 Tribute Promo",
-    "tagline": "Celebrating Indian football icon Sunil Chhetri on receiving the prestigious Padma Shri.",
-    "category": [
-      "sports",
-      "digital"
-    ],
-    "roles": [
-      "Lead Editor",
-      "Tribute Storytelling"
-    ],
-    "client": "Indian Super League (ISL)",
-    "year": "2024",
-    "duration": "1 min 30 sec",
-    "laurels": "National Icon Tribute Feature",
-    "platform": "Facebook",
-    "facebookUrl": "https://www.facebook.com/IndianSuperLeague/videos/558877211253654/",
-    "externalUrl": "https://www.facebook.com/IndianSuperLeague/videos/558877211253654/",
-    "coverImage": "",
-    "fallbackCover": "linear-gradient(135deg, #1e1b4b 0%, #1d4ed8 50%, #f59e0b 100%)",
-    "synopsis": "An inspiring tribute chronicling Captain Fantastic Sunil Chhetri's iconic strikes, leadership moments, and pride of Indian football.",
-    "technicalSpecs": {
-      "camera": "Archival & Stadium 4K",
-      "aspectRatio": "16:9 Broadcast",
-      "grade": "Warm Golden Honor Tone",
-      "sound": "Anthemic Score & Commentary"
-    }
-  },
-  {
-    "id": "isl-bengaluru-fc-team-hype",
-    "title": "Bengaluru FC \u2014 Official Team Hype Film",
-    "tagline": "High-adrenaline team hype promo rallying the Blues ahead of knockout football.",
-    "category": [
-      "sports",
-      "digital"
-    ],
-    "roles": [
-      "Sports Editor",
-      "Hype Direction"
-    ],
-    "client": "Indian Super League / Bengaluru FC",
-    "year": "2024",
-    "duration": "1 min 15 sec",
-    "laurels": "Club Hype Showcase",
-    "platform": "Facebook",
-    "facebookUrl": "https://www.facebook.com/IndianSuperLeague/videos/2129106487157792/",
-    "externalUrl": "https://www.facebook.com/IndianSuperLeague/videos/2129106487157792/",
-    "coverImage": "",
-    "fallbackCover": "linear-gradient(135deg, #020617 0%, #1e40af 50%, #3b82f6 100%)",
-    "synopsis": "West Block Blues chants, dramatic tunnel walks, and explosive strikes edited into a fierce club hype film.",
-    "technicalSpecs": {
-      "camera": "Stadium Broadcast Feeds",
-      "aspectRatio": "16:9 Broadcast",
-      "grade": "Deep Cobalt & Crisp Highlights",
-      "sound": "Bass-Driven Stadium Audio"
-    }
-  },
-  {
-    "id": "isl-bengaluru-vs-fc-goa-final",
-    "title": "Bengaluru FC vs FC Goa \u2014 ISL Final Promo",
-    "tagline": "Championship final promo building monumental tension for Indian football's biggest night.",
-    "category": [
-      "sports",
-      "digital"
-    ],
-    "roles": [
-      "Lead Promo Editor",
-      "Sound Design"
-    ],
-    "client": "Indian Super League (ISL)",
-    "year": "2024",
-    "duration": "1 min 25 sec",
-    "laurels": "ISL Championship Final Promo",
-    "platform": "Facebook",
-    "facebookUrl": "https://www.facebook.com/IndianSuperLeague/videos/406229240178577/",
-    "externalUrl": "https://www.facebook.com/IndianSuperLeague/videos/406229240178577/",
-    "coverImage": "",
-    "fallbackCover": "linear-gradient(135deg, #18181b 0%, #1e3a8a 50%, #eab308 100%)",
-    "synopsis": "The road to glory culminates in this high-stakes ISL Final promo featuring season-defining goals and championship drama.",
-    "technicalSpecs": {
-      "camera": "Broadcast Final Rig",
-      "aspectRatio": "16:9 Broadcast",
-      "grade": "Championship Gold & Contrast",
-      "sound": "Surround Promo Mix"
-    }
-  },
-  {
-    "id": "pkl-2025-bhojpuri-bhaukaal",
-    "title": "Bhojpuri Bhaukaal on the Mat \u2014 PKL 2025",
-    "tagline": "Raw, high-impact Pro Kabaddi action edit with vibrant regional commentary and mat collisions.",
-    "category": [
-      "sports",
-      "digital"
-    ],
-    "roles": [
-      "Editor",
-      "Sound Design"
+      "Sound Sync"
     ],
     "client": "Pro Kabaddi League 2025",
     "year": "2025",
-    "duration": "1 min 40 sec",
-    "laurels": "Pro Kabaddi Special Promo",
+    "duration": "YouTube",
     "platform": "YouTube",
     "youtubeId": "zW74hSzY6e4",
     "externalUrl": "https://www.youtube.com/watch?v=zW74hSzY6e4",
     "coverImage": "https://img.youtube.com/vi/zW74hSzY6e4/hqdefault.jpg",
-    "fallbackCover": "linear-gradient(135deg, #7c2d12 0%, #9a3412 50%, #f59e0b 100%)",
-    "synopsis": "Kabaddi in its fiercest avatar: bone-crunching ankle holds, super raids, and passionate crowd chants cut to match the swagger of Bhojpuri commentary.",
+    "fallbackCover": "radial-gradient(circle at 50% 45%, rgba(180,120,45,0.28), #120d08 75%)",
+    "synopsis": "PKL 2025 feature combining Bhojpuri mat commentary energy with Pro Kabaddi Q&A and highlights.",
     "technicalSpecs": {
-      "camera": "Slow Motion Mat Cam 500fps",
-      "aspectRatio": "16:9 HD",
-      "grade": "Gritty Clay-Mat Color Balance",
-      "sound": "Surround Mat Foley Sync"
+      "camera": "PKL Broadcast Feeds",
+      "aspectRatio": "16:9 Broadcast",
+      "grade": "Sports Broadcast",
+      "sound": "Broadcast Audio"
     }
   },
   {
     "id": "pkl-2025-devank-domination",
-    "title": "Bengal\u2019s New Tiger: The Devank Domination! (PKL 2025)",
-    "tagline": "Explosive raiding highlights showcasing Devank's unstoppable Pro Kabaddi 2025 run.",
+    "title": "Bengal\u2019s New Tiger: The Devank Domination",
+    "typeLabel": "KABADDI",
+    "credit": "Sahil Tagotra",
+    "tagline": "PKL 2025 player spotlight featuring Devank's raiding run.",
     "category": [
       "sports",
       "digital"
     ],
     "roles": [
-      "Sports Editor",
+      "Sports Video Editor",
       "Rhythm Assembly"
     ],
     "client": "Pro Kabaddi League 2025",
     "year": "2025",
-    "duration": "1 min 35 sec",
-    "laurels": "PKL 2025 Raider Spotlight",
+    "duration": "YouTube",
     "platform": "YouTube",
     "youtubeId": "J0hwywjsmkc",
     "externalUrl": "https://www.youtube.com/watch?v=J0hwywjsmkc",
     "coverImage": "https://img.youtube.com/vi/J0hwywjsmkc/hqdefault.jpg",
-    "fallbackCover": "linear-gradient(135deg, #18181b 0%, #991b1b 50%, #f59e0b 100%)",
-    "synopsis": "High-tempo highlight film capturing super raids, agile escapes, and roaring crowd reactions during Devank's dominant campaign.",
+    "fallbackCover": "radial-gradient(circle at 50% 45%, rgba(180,120,45,0.28), #120d08 75%)",
+    "synopsis": "Pro Kabaddi League 2025 feature spotlighting Devank's explosive raiding dominance.",
     "technicalSpecs": {
-      "camera": "PKL High-Speed Broadcast Feeds",
-      "aspectRatio": "16:9 HD",
-      "grade": "High-Contrast Sports Profile",
-      "sound": "Dynamic Broadcast Audio"
+      "camera": "PKL Broadcast Feeds",
+      "aspectRatio": "16:9 Broadcast",
+      "grade": "Sports Broadcast",
+      "sound": "Broadcast Audio"
     }
   },
   {
     "id": "pkl-2025-ashu-malik-silent-assassin",
-    "title": "Ashu Malik: The Silent Assassin Reigns! (PKL 2025)",
-    "tagline": "Surgical precision and relentless raiding mastery spotlighted for Pro Kabaddi 2025.",
+    "title": "Ashu Malik: The Silent Assassin Reigns",
+    "typeLabel": "KABADDI",
+    "credit": "Sahil Tagotra",
+    "tagline": "PKL 2025 player highlight celebrating Ashu Malik.",
     "category": [
       "sports",
       "digital"
     ],
     "roles": [
-      "Sports Editor",
+      "Sports Video Editor",
       "Motion Sync"
     ],
     "client": "Pro Kabaddi League 2025",
     "year": "2025",
-    "duration": "1 min 30 sec",
-    "laurels": "PKL 2025 Player Feature",
+    "duration": "YouTube",
     "platform": "YouTube",
     "youtubeId": "u6i_hUKX6p0",
     "externalUrl": "https://www.youtube.com/watch?v=u6i_hUKX6p0",
     "coverImage": "https://img.youtube.com/vi/u6i_hUKX6p0/hqdefault.jpg",
-    "fallbackCover": "linear-gradient(135deg, #09090b 0%, #1e293b 50%, #dc2626 100%)",
-    "synopsis": "Cutting Ashu Malik's clutch bonus points and razor-sharp toe touches into a sleek, tension-filled highlight showcase.",
+    "fallbackCover": "radial-gradient(circle at 50% 45%, rgba(180,120,45,0.28), #120d08 75%)",
+    "synopsis": "PKL 2025 highlight reel focusing on Ashu Malik's composure and clutch raiding points.",
     "technicalSpecs": {
-      "camera": "PKL Broadcast Cameras",
-      "aspectRatio": "16:9 HD",
-      "grade": "Dark Arena Contrast Grade",
-      "sound": "Stereo Master"
+      "camera": "PKL Broadcast Feeds",
+      "aspectRatio": "16:9 Broadcast",
+      "grade": "Sports Broadcast",
+      "sound": "Broadcast Audio"
     }
   },
   {
     "id": "pkl-2025-shadloui-defensive-destroyer",
-    "title": "Shadloui: The Defensive Destroyer \u2014 PKL 2025",
-    "tagline": "Relentless tackles and Iranian powerhouse defense featured in this PKL highlight reel.",
+    "title": "Shadloui: The Defensive Destroyer",
+    "typeLabel": "KABADDI",
+    "credit": "Sahil Tagotra",
+    "tagline": "PKL 2025 defensive highlight showcase for Shadloui.",
     "category": [
       "sports",
       "digital"
     ],
     "roles": [
-      "Video Editor",
-      "Motion Pacing"
+      "Sports Video Editor",
+      "Pacing"
     ],
     "client": "Pro Kabaddi League 2025",
     "year": "2025",
-    "duration": "1 min 25 sec",
-    "laurels": "Player Defense Spotlight",
+    "duration": "YouTube",
     "platform": "YouTube",
     "youtubeId": "GXpLuhD94vw",
     "externalUrl": "https://www.youtube.com/watch?v=GXpLuhD94vw",
     "coverImage": "https://img.youtube.com/vi/GXpLuhD94vw/hqdefault.jpg",
-    "fallbackCover": "linear-gradient(135deg, #1e1b4b 0%, #312e81 50%, #4338ca 100%)",
-    "synopsis": "Focusing on Mohammadreza Shadloui Chiyaneh's ferocious tackles and unyielding mat dominance, synced to heavy industrial beats.",
+    "fallbackCover": "radial-gradient(circle at 50% 45%, rgba(180,120,45,0.28), #120d08 75%)",
+    "synopsis": "Celebrating Shadloui's dominant defensive tackles in Pro Kabaddi League 2025.",
     "technicalSpecs": {
-      "camera": "High-Speed PKL Broadcast Cameras",
-      "aspectRatio": "16:9 HD",
-      "grade": "Desaturated Dramatic Shadow Curve",
-      "sound": "Stereo 24-bit 48kHz"
+      "camera": "PKL Broadcast Feeds",
+      "aspectRatio": "16:9 Broadcast",
+      "grade": "Sports Broadcast",
+      "sound": "Broadcast Audio"
     }
   },
   {
     "id": "pkl-fortunegiants-promo-1",
-    "title": "Pro Kabaddi Promo I \u2014 Gujarat Fortunegiants",
-    "tagline": "High-impact franchise campaign edit showcasing mat ferocity and team unity.",
+    "title": "Pro Kabaddi Promo 1",
+    "typeLabel": "KABADDI PROMO",
+    "credit": "Nikhil Ingle",
+    "tagline": "Pro Kabaddi promotional edit for Gujarat Fortunegiants.",
     "category": [
-      "sports",
-      "digital"
+      "sports"
     ],
     "roles": [
       "Promo Editor",
       "Sound Sync"
     ],
-    "client": "Gujarat Fortunegiants / PKL",
+    "client": "Gujarat Fortunegiants",
     "year": "2024",
-    "duration": "0 min 55 sec",
-    "laurels": "Official Franchise Promo",
+    "duration": "Facebook",
     "platform": "Facebook",
     "facebookUrl": "https://www.facebook.com/Fortunegiants/videos/170325073843815/",
     "externalUrl": "https://www.facebook.com/Fortunegiants/videos/170325073843815/",
     "coverImage": "",
-    "fallbackCover": "linear-gradient(135deg, #451a03 0%, #b45309 50%, #991b1b 100%)",
-    "synopsis": "Energetic franchise promotional film capturing intense training drills, crunching tackles, and Gujarat Fortunegiants' unstoppable spirit.",
+    "fallbackCover": "radial-gradient(circle at 50% 45%, rgba(175,118,45,0.34), #110c07 78%)",
+    "synopsis": "Official Gujarat Fortunegiants Pro Kabaddi promotional video.",
     "technicalSpecs": {
-      "camera": "Broadcast & Arena Feeds",
-      "aspectRatio": "16:9 Social/Broadcast",
-      "grade": "Warm Saffron & Amber Contrast",
-      "sound": "Impact Foley & Beat Mix"
+      "camera": "PKL Broadcast",
+      "aspectRatio": "16:9 Social",
+      "grade": "Sports Profile",
+      "sound": "Broadcast Audio"
     }
   },
   {
     "id": "pkl-fortunegiants-promo-2",
-    "title": "Pro Kabaddi Promo II \u2014 Gujarat Fortunegiants",
-    "tagline": "Dynamic matchday hype edit fueling fan energy on the Pro Kabaddi circuit.",
+    "title": "Pro Kabaddi Promo 2",
+    "typeLabel": "KABADDI PROMO",
+    "credit": "Nikhil Ingle",
+    "tagline": "Pro Kabaddi promotional edit for Gujarat Fortunegiants.",
     "category": [
-      "sports",
-      "digital"
+      "sports"
     ],
     "roles": [
-      "Sports Editor",
+      "Promo Editor",
       "Social Promo"
     ],
-    "client": "Gujarat Fortunegiants / PKL",
+    "client": "Gujarat Fortunegiants",
     "year": "2024",
-    "duration": "0 min 50 sec",
-    "laurels": "Official Franchise Promo",
+    "duration": "Facebook",
     "platform": "Facebook",
     "facebookUrl": "https://www.facebook.com/Fortunegiants/videos/2095991603745677/",
     "externalUrl": "https://www.facebook.com/Fortunegiants/videos/2095991603745677/",
     "coverImage": "",
-    "fallbackCover": "linear-gradient(135deg, #431407 0%, #c2410c 50%, #f59e0b 100%)",
-    "synopsis": "Rapid-fire mat sequences and victory roars engineered for high-retention digital sports promotion.",
+    "fallbackCover": "radial-gradient(circle at 50% 45%, rgba(175,118,45,0.34), #110c07 78%)",
+    "synopsis": "Official Gujarat Fortunegiants Pro Kabaddi promotional video.",
     "technicalSpecs": {
-      "camera": "Arena Broadcast Cameras",
+      "camera": "PKL Broadcast",
       "aspectRatio": "16:9 Social",
-      "grade": "Punchy Sports Curve",
-      "sound": "Stereo Impact Audio"
+      "grade": "Sports Profile",
+      "sound": "Broadcast Audio"
     }
   },
   {
     "id": "pkl-fortunegiants-promo-3",
-    "title": "Pro Kabaddi Promo III \u2014 Gujarat Fortunegiants",
-    "tagline": "Spotlight on tactical defense and fearless raids for the Fortunegiants campaign.",
+    "title": "Pro Kabaddi Promo 3",
+    "typeLabel": "KABADDI PROMO",
+    "credit": "Nikhil Ingle",
+    "tagline": "Pro Kabaddi promotional edit for Gujarat Fortunegiants.",
     "category": [
-      "sports",
-      "digital"
+      "sports"
     ],
     "roles": [
-      "Video Editor",
+      "Promo Editor",
       "Pacing"
     ],
-    "client": "Gujarat Fortunegiants / PKL",
+    "client": "Gujarat Fortunegiants",
     "year": "2024",
-    "duration": "1 min 00 sec",
-    "laurels": "Official Franchise Promo",
+    "duration": "Facebook",
     "platform": "Facebook",
     "facebookUrl": "https://www.facebook.com/Fortunegiants/videos/249812959066087/",
     "externalUrl": "https://www.facebook.com/Fortunegiants/videos/249812959066087/",
     "coverImage": "",
-    "fallbackCover": "linear-gradient(135deg, #18181b 0%, #9a3412 50%, #ea580c 100%)",
-    "synopsis": "Showcasing defensive walls and super tackles in a rhythmically tight Pro Kabaddi digital promo.",
+    "fallbackCover": "radial-gradient(circle at 50% 45%, rgba(175,118,45,0.34), #110c07 78%)",
+    "synopsis": "Official Gujarat Fortunegiants Pro Kabaddi promotional video.",
     "technicalSpecs": {
       "camera": "PKL Broadcast",
       "aspectRatio": "16:9 Social",
-      "grade": "Crisp Arena Color",
-      "sound": "Broadcast Stereo"
+      "grade": "Sports Profile",
+      "sound": "Broadcast Audio"
     }
   },
   {
     "id": "pkl-fortunegiants-promo-4",
-    "title": "Pro Kabaddi Promo IV \u2014 Gujarat Fortunegiants",
-    "tagline": "High-voltage franchise reel celebrating key breakthroughs on the kabaddi mat.",
+    "title": "Pro Kabaddi Promo 4",
+    "typeLabel": "KABADDI PROMO",
+    "credit": "Nikhil Ingle",
+    "tagline": "Pro Kabaddi promotional edit for Gujarat Fortunegiants.",
     "category": [
-      "sports",
-      "digital"
+      "sports"
     ],
     "roles": [
-      "Sports Editor",
-      "Promo Assembly"
+      "Promo Editor",
+      "Assembly"
     ],
-    "client": "Gujarat Fortunegiants / PKL",
+    "client": "Gujarat Fortunegiants",
     "year": "2024",
-    "duration": "0 min 58 sec",
-    "laurels": "Official Franchise Promo",
+    "duration": "Facebook",
     "platform": "Facebook",
     "facebookUrl": "https://www.facebook.com/Fortunegiants/videos/516245738854514/",
     "externalUrl": "https://www.facebook.com/Fortunegiants/videos/516245738854514/",
     "coverImage": "",
-    "fallbackCover": "linear-gradient(135deg, #1c1917 0%, #7c2d12 50%, #d97706 100%)",
-    "synopsis": "Bringing stadium energy straight to digital feeds with razor-sharp cuts and dramatic slow-motion replays.",
+    "fallbackCover": "radial-gradient(circle at 50% 45%, rgba(175,118,45,0.34), #110c07 78%)",
+    "synopsis": "Official Gujarat Fortunegiants Pro Kabaddi promotional video.",
     "technicalSpecs": {
-      "camera": "PKL High-Speed Feed",
+      "camera": "PKL Broadcast",
       "aspectRatio": "16:9 Social",
-      "grade": "Vibrant Mat Contrast",
-      "sound": "Dynamic Mix"
+      "grade": "Sports Profile",
+      "sound": "Broadcast Audio"
     }
   },
   {
     "id": "pkl-fortunegiants-promo-5",
-    "title": "Pro Kabaddi Promo V \u2014 Gujarat Fortunegiants",
-    "tagline": "Season campaign highlight showcasing the grit and glory of Gujarat Fortunegiants.",
+    "title": "Pro Kabaddi Promo 5",
+    "typeLabel": "KABADDI PROMO",
+    "credit": "Nikhil Ingle",
+    "tagline": "Pro Kabaddi promotional edit for Gujarat Fortunegiants.",
     "category": [
-      "sports",
-      "digital"
+      "sports"
     ],
     "roles": [
-      "Sports Editor",
+      "Promo Editor",
       "Sound Design"
     ],
-    "client": "Gujarat Fortunegiants / PKL",
+    "client": "Gujarat Fortunegiants",
     "year": "2024",
-    "duration": "1 min 05 sec",
-    "laurels": "Official Franchise Promo",
+    "duration": "Facebook",
     "platform": "Facebook",
     "facebookUrl": "https://www.facebook.com/Fortunegiants/videos/340208580133804/",
     "externalUrl": "https://www.facebook.com/Fortunegiants/videos/340208580133804/",
     "coverImage": "",
-    "fallbackCover": "linear-gradient(135deg, #09090b 0%, #b45309 50%, #7f1d1d 100%)",
-    "synopsis": "Closing the series with iconic raids, fan cheers, and intense mat showdowns edited to peak emotional momentum.",
+    "fallbackCover": "radial-gradient(circle at 50% 45%, rgba(175,118,45,0.34), #110c07 78%)",
+    "synopsis": "Official Gujarat Fortunegiants Pro Kabaddi promotional video.",
     "technicalSpecs": {
-      "camera": "PKL Broadcast Rig",
+      "camera": "PKL Broadcast",
       "aspectRatio": "16:9 Social",
-      "grade": "High-Impact Contrast",
-      "sound": "Stereo Master"
+      "grade": "Sports Profile",
+      "sound": "Broadcast Audio"
     }
   },
   {
-    "id": "google-apna-time-aayega",
-    "title": "Google \u2014 Apna Time Aayega",
-    "tagline": "Viral commercial campaign edit celebrating dreamers, technology, and next-gen momentum.",
+    "id": "tv-commercial-2",
+    "title": "TV Commercial 2",
+    "typeLabel": "TV COMMERCIAL",
+    "credit": "Nikhil Ingle",
+    "tagline": "Television commercial spot edited for broadcast rotation.",
     "category": [
-      "commercials",
-      "editing"
+      "commercials"
     ],
     "roles": [
-      "Lead Video Editor",
-      "Offline & Online Editor"
+      "Commercial Editor",
+      "Post-Production"
     ],
-    "client": "Google India",
-    "year": "2024",
-    "duration": "1 min 30 sec",
-    "laurels": "Google India Viral Campaign Showcase",
-    "platform": "YouTube",
-    "youtubeId": "YdQPvLKQm2I",
-    "externalUrl": "https://www.youtube.com/watch?v=YdQPvLKQm2I",
-    "coverImage": "https://img.youtube.com/vi/YdQPvLKQm2I/hqdefault.jpg",
-    "fallbackCover": "linear-gradient(135deg, #1e293b 0%, #0284c7 50%, #f59e0b 100%)",
-    "synopsis": "An inspirational commercial film exploring how everyday Indian youth leverage Google tools to turn ambition into reality. Fast-paced editorial cuts paired with emotional storytelling.",
-    "technicalSpecs": {
-      "camera": "ARRI Alexa Mini & Cooke S4 Primes",
-      "aspectRatio": "16:9 Broadcast & 1:1 Social",
-      "grade": "Clean Commercial Pop Rec.709",
-      "sound": "Dolby Digital 5.1 & TV Broadcast"
-    }
-  },
-  {
-    "id": "high-impact-commercial-spot",
-    "title": "Cinematic Commercial Spot",
-    "tagline": "Sleek commercial film featuring precision cinematography, lighting, and seamless edit flow.",
-    "category": [
-      "commercials",
-      "editing",
-      "direction"
-    ],
-    "roles": [
-      "Director",
-      "Editor",
-      "Color Science"
-    ],
-    "client": "National Commercial Brand",
+    "client": "Broadcast TVC",
     "year": "2025",
-    "duration": "1 min 15 sec",
-    "laurels": "Commercial Broadcast Spot",
-    "platform": "YouTube",
-    "youtubeId": "GgLEgGogzBg",
-    "externalUrl": "https://youtu.be/GgLEgGogzBg",
-    "coverImage": "https://img.youtube.com/vi/GgLEgGogzBg/hqdefault.jpg",
-    "fallbackCover": "linear-gradient(135deg, #09090b 0%, #1e1b4b 50%, #4338ca 100%)",
-    "synopsis": "Precision product presentation and lifestyle emotion crafted for high-end television and OTT advertising, featuring dynamic match cuts and polished color grades.",
-    "technicalSpecs": {
-      "camera": "RED V-Raptor 8K VV",
-      "aspectRatio": "2.39:1 Anamorphic",
-      "grade": "DaVinci Resolve Commercial Master",
-      "sound": "Stereo Mastered at 24-bit 96kHz"
-    }
-  },
-  {
-    "id": "lifestyle-brand-tvc",
-    "title": "Premium Lifestyle Commercial Spot",
-    "tagline": "Kinetic visual pacing and urban elegance designed for cross-platform broadcasting.",
-    "category": [
-      "commercials",
-      "editing"
-    ],
-    "roles": [
-      "Lead Video Editor",
-      "VFX Cleanups"
-    ],
-    "client": "Lifestyle & Apparel Brand",
-    "year": "2025",
-    "duration": "1 min 00 sec",
-    "laurels": "Brand Television Showcase",
+    "duration": "YouTube",
     "platform": "YouTube",
     "youtubeId": "tZuBG3SEETI",
     "externalUrl": "https://www.youtube.com/watch?v=tZuBG3SEETI",
     "coverImage": "https://img.youtube.com/vi/tZuBG3SEETI/hqdefault.jpg",
-    "fallbackCover": "linear-gradient(135deg, #1c1917 0%, #44403c 50%, #78716c 100%)",
-    "synopsis": "Refined editorial rhythm combining fluid camera movements, model performances, and crisp sound effects to create an unforgettable commercial identity.",
+    "fallbackCover": "radial-gradient(circle at 50% 45%, rgba(180,120,45,0.28), #120d08 75%)",
+    "synopsis": "Commercial film cut focusing on fluid visual pacing and clean brand communication.",
     "technicalSpecs": {
-      "camera": "ARRI Amira Full HD / 4K",
-      "aspectRatio": "16:9 DCI",
-      "grade": "Soft Highlights & Deep Neutral Blacks",
-      "sound": "Broadcast Master 24-bit"
-    }
-  },
-  {
-    "id": "broadcast-commercial-feature",
-    "title": "Broadcast TVC Feature Campaign",
-    "tagline": "Polished television commercial spotlighting crisp storytelling and brand recall.",
-    "category": [
-      "commercials",
-      "editing"
-    ],
-    "roles": [
-      "Lead Editor",
-      "Online Finishing"
-    ],
-    "client": "Broadcast Brand Partner",
-    "year": "2024",
-    "duration": "0 min 55 sec",
-    "laurels": "National TVC Broadcast",
-    "platform": "YouTube",
-    "youtubeId": "agwBWXFwquM",
-    "externalUrl": "https://youtu.be/agwBWXFwquM",
-    "coverImage": "https://img.youtube.com/vi/agwBWXFwquM/hqdefault.jpg",
-    "fallbackCover": "linear-gradient(135deg, #0f172a 0%, #334155 50%, #d97706 100%)",
-    "synopsis": "Tightly paced television spot engineered for maximum visual clarity, emotive performance framing, and punchy broadcast finishing.",
-    "technicalSpecs": {
-      "camera": "ARRI Alexa Mini",
+      "camera": "Commercial Cinema Source",
       "aspectRatio": "16:9 Broadcast",
-      "grade": "Rec.709 Commercial Master",
+      "grade": "Broadcast Rec.709",
       "sound": "TV Broadcast Mix"
     }
   },
   {
-    "id": "urban-velocity-commercial",
-    "title": "Commercial Film: Urban Velocity",
-    "tagline": "Fast-paced commercial storytelling engineered for high-energy modern audiences.",
+    "id": "tv-commercial-3",
+    "title": "TV Commercial 3",
+    "typeLabel": "TV COMMERCIAL",
+    "credit": "Nikhil Ingle",
+    "tagline": "National television commercial spot.",
     "category": [
-      "commercials",
-      "direction"
+      "commercials"
     ],
     "roles": [
-      "Director",
-      "Lead Editor"
+      "Commercial Editor",
+      "Online Finishing"
     ],
-    "client": "Automotive & Velocity Brand",
+    "client": "Broadcast TVC",
     "year": "2024",
-    "duration": "1 min 20 sec",
-    "laurels": "Digital Campaign Winner",
+    "duration": "YouTube",
+    "platform": "YouTube",
+    "youtubeId": "agwBWXFwquM",
+    "externalUrl": "https://youtu.be/agwBWXFwquM",
+    "coverImage": "https://img.youtube.com/vi/agwBWXFwquM/hqdefault.jpg",
+    "fallbackCover": "radial-gradient(circle at 50% 45%, rgba(180,120,45,0.28), #120d08 75%)",
+    "synopsis": "Broadcast television spot engineered for crisp storytelling and strong brand recall.",
+    "technicalSpecs": {
+      "camera": "Commercial Cinema Source",
+      "aspectRatio": "16:9 Broadcast",
+      "grade": "Broadcast Rec.709",
+      "sound": "TV Broadcast Mix"
+    }
+  },
+  {
+    "id": "tv-commercial-4",
+    "title": "TV Commercial 4",
+    "typeLabel": "TV COMMERCIAL",
+    "credit": "Nikhil Ingle",
+    "tagline": "Fast-paced commercial film cut.",
+    "category": [
+      "commercials"
+    ],
+    "roles": [
+      "Commercial Editor",
+      "Pacing"
+    ],
+    "client": "Broadcast TVC",
+    "year": "2024",
+    "duration": "YouTube",
     "platform": "YouTube",
     "youtubeId": "8IdUlQpdTNQ",
     "externalUrl": "https://www.youtube.com/watch?v=8IdUlQpdTNQ",
     "coverImage": "https://img.youtube.com/vi/8IdUlQpdTNQ/hqdefault.jpg",
-    "fallbackCover": "linear-gradient(135deg, #030712 0%, #1f2937 50%, #b45309 100%)",
-    "synopsis": "Speed, architecture, and human drive converge in this commercial film featuring night-city visuals, neon reflections, and seamless transitions.",
+    "fallbackCover": "radial-gradient(circle at 50% 45%, rgba(180,120,45,0.28), #120d08 75%)",
+    "synopsis": "Dynamic commercial spot crafted with sharp rhythmic transitions and polished sound sync.",
     "technicalSpecs": {
-      "camera": "Sony FX6 & Zeiss Supreme Primes",
-      "aspectRatio": "2.39:1 CinemaScope",
-      "grade": "Neo-Noir Teal & Amber Curve",
-      "sound": "5.1 Surround"
+      "camera": "Commercial Cinema Source",
+      "aspectRatio": "16:9 Broadcast",
+      "grade": "Broadcast Rec.709",
+      "sound": "TV Broadcast Mix"
     }
   },
   {
-    "id": "brand-commercial-campaign-spot",
-    "title": "Brand Narrative Commercial Film",
-    "tagline": "Warm visual storytelling tailored for pan-India television and digital audiences.",
+    "id": "tv-commercial-5",
+    "title": "TV Commercial 5",
+    "typeLabel": "TV COMMERCIAL",
+    "credit": "Nikhil Ingle",
+    "tagline": "Brand television commercial spot.",
     "category": [
-      "commercials",
-      "editing"
+      "commercials"
     ],
     "roles": [
-      "Editor",
-      "Colorist"
+      "Commercial Editor",
+      "Post-Production"
     ],
-    "client": "National Consumer Brand",
+    "client": "Broadcast TVC",
     "year": "2024",
-    "duration": "1 min 05 sec",
-    "laurels": "Official TVC Release",
+    "duration": "YouTube",
     "platform": "YouTube",
     "youtubeId": "0AblKkyFDTo",
     "externalUrl": "https://www.youtube.com/watch?v=0AblKkyFDTo",
     "coverImage": "https://img.youtube.com/vi/0AblKkyFDTo/hqdefault.jpg",
-    "fallbackCover": "linear-gradient(135deg, #18181b 0%, #3f3f46 50%, #f59e0b 100%)",
-    "synopsis": "Balancing relatable human emotion with clean product staging to deliver a high-retention broadcast commercial.",
+    "fallbackCover": "radial-gradient(circle at 50% 45%, rgba(180,120,45,0.28), #120d08 75%)",
+    "synopsis": "Television commercial cut balancing relatable storytelling with crisp product staging.",
     "technicalSpecs": {
-      "camera": "ARRI Alexa Mini",
+      "camera": "Commercial Cinema Source",
       "aspectRatio": "16:9 Broadcast",
-      "grade": "Warm Daylight Commercial LUT",
-      "sound": "Stereo Broadcast Master"
+      "grade": "Broadcast Rec.709",
+      "sound": "TV Broadcast Mix"
     }
   },
   {
-    "id": "tvc-cut-4a27",
-    "title": "Television Commercial \u2014 Lifestyle Cut",
-    "tagline": "Crisp narrative TVC cut blending everyday moments with refined visual rhythm.",
+    "id": "tv-commercial-6",
+    "title": "TV Commercial 6",
+    "typeLabel": "TV COMMERCIAL",
+    "credit": "Nikhil Ingle",
+    "tagline": "Broadcast commercial film edit.",
     "category": [
-      "commercials",
-      "editing"
+      "commercials"
     ],
     "roles": [
-      "Video Editor",
+      "Commercial Editor",
       "Post-Production"
     ],
-    "client": "Consumer Lifestyle Brand",
+    "client": "Broadcast TVC",
     "year": "2024",
-    "duration": "0 min 50 sec",
-    "laurels": "Broadcast Campaign Cut",
+    "duration": "YouTube",
     "platform": "YouTube",
     "youtubeId": "4a27DVH_lpM",
     "externalUrl": "https://www.youtube.com/watch?v=4a27DVH_lpM",
     "coverImage": "https://img.youtube.com/vi/4a27DVH_lpM/hqdefault.jpg",
-    "fallbackCover": "linear-gradient(135deg, #09090b 0%, #1e293b 50%, #0284c7 100%)",
-    "synopsis": "Concise 50-second commercial edit crafted for national broadcast rotation and social media cutdowns.",
+    "fallbackCover": "radial-gradient(circle at 50% 45%, rgba(180,120,45,0.28), #120d08 75%)",
+    "synopsis": "Concise television commercial crafted for broadcast and digital campaign rollout.",
     "technicalSpecs": {
-      "camera": "Cinema Digital 4K",
+      "camera": "Commercial Cinema Source",
       "aspectRatio": "16:9 Broadcast",
-      "grade": "Clean Rec.709 Master",
-      "sound": "Broadcast Stereo"
+      "grade": "Broadcast Rec.709",
+      "sound": "TV Broadcast Mix"
     }
   },
   {
-    "id": "tvc-spot-yved",
-    "title": "National Brand TVC Spotlight",
-    "tagline": "Story-first commercial film cut with precision audio cues and clean pacing.",
+    "id": "tv-commercial-7",
+    "title": "TV Commercial 7",
+    "typeLabel": "TV COMMERCIAL",
+    "credit": "Nikhil Ingle",
+    "tagline": "Story-driven television commercial cut.",
     "category": [
-      "commercials",
-      "editing"
+      "commercials"
     ],
     "roles": [
-      "Lead Editor",
+      "Commercial Editor",
       "Sound Sync"
     ],
-    "client": "Commercial Campaign",
+    "client": "Broadcast TVC",
     "year": "2024",
-    "duration": "1 min 00 sec",
-    "laurels": "Broadcast TVC Feature",
+    "duration": "YouTube",
     "platform": "YouTube",
     "youtubeId": "yVedFu3ZFdI",
     "externalUrl": "https://www.youtube.com/watch?v=yVedFu3ZFdI",
     "coverImage": "https://img.youtube.com/vi/yVedFu3ZFdI/hqdefault.jpg",
-    "fallbackCover": "linear-gradient(135deg, #1c1917 0%, #57534e 50%, #eab308 100%)",
-    "synopsis": "Structured around clean visual transitions and crisp voiceover pacing to maximize audience engagement.",
+    "fallbackCover": "radial-gradient(circle at 50% 45%, rgba(180,120,45,0.28), #120d08 75%)",
+    "synopsis": "Television commercial cut structured around clean transitions and clear voiceover pacing.",
     "technicalSpecs": {
-      "camera": "ARRI Digital Cinema",
+      "camera": "Commercial Cinema Source",
       "aspectRatio": "16:9 Broadcast",
-      "grade": "Naturalistic Contrast Grade",
-      "sound": "TV Mix 24-bit"
+      "grade": "Broadcast Rec.709",
+      "sound": "TV Broadcast Mix"
     }
   },
   {
-    "id": "tvc-spot-n3fri",
-    "title": "Consumer Brand Showcase TVC",
-    "tagline": "Contemporary commercial production emphasizing kinetic energy and visual polish.",
+    "id": "tv-commercial-8",
+    "title": "TV Commercial 8",
+    "typeLabel": "TV COMMERCIAL",
+    "credit": "Nikhil Ingle",
+    "tagline": "Commercial advertising film cut.",
     "category": [
-      "commercials",
-      "editing"
+      "commercials"
     ],
     "roles": [
-      "Editor",
-      "Online Finishing"
+      "Commercial Editor",
+      "Finishing"
     ],
-    "client": "Brand Advertising Campaign",
+    "client": "Broadcast TVC",
     "year": "2024",
-    "duration": "0 min 45 sec",
-    "laurels": "Commercial Broadcast Release",
+    "duration": "YouTube",
     "platform": "YouTube",
     "youtubeId": "n3fRi2kcqS0",
     "externalUrl": "https://www.youtube.com/watch?v=n3fRi2kcqS0",
     "coverImage": "https://img.youtube.com/vi/n3fRi2kcqS0/hqdefault.jpg",
-    "fallbackCover": "linear-gradient(135deg, #020617 0%, #312e81 50%, #f59e0b 100%)",
-    "synopsis": "High-impact 45-second TVC designed for rapid hook delivery and crystal-clear product recall.",
+    "fallbackCover": "radial-gradient(circle at 50% 45%, rgba(180,120,45,0.28), #120d08 75%)",
+    "synopsis": "High-impact commercial cut designed for rapid hook delivery and brand recall.",
     "technicalSpecs": {
-      "camera": "RED Cinema 6K",
-      "aspectRatio": "16:9 UHD",
-      "grade": "Vibrant Commercial LUT",
-      "sound": "Broadcast Stereo"
+      "camera": "Commercial Cinema Source",
+      "aspectRatio": "16:9 Broadcast",
+      "grade": "Broadcast Rec.709",
+      "sound": "TV Broadcast Mix"
     }
   },
   {
-    "id": "tvc-spot-thubc",
-    "title": "High-Impact Broadcast Commercial",
-    "tagline": "Dynamic television spot crafted with seamless editorial flow and rich sonic texture.",
+    "id": "tv-commercial-9",
+    "title": "TV Commercial 9",
+    "typeLabel": "TV COMMERCIAL",
+    "credit": "Nikhil Ingle",
+    "tagline": "Broadcast television spot.",
     "category": [
-      "commercials",
-      "editing"
+      "commercials"
     ],
     "roles": [
-      "Lead Editor",
+      "Commercial Editor",
       "Post-Production"
     ],
-    "client": "Television Commercial Series",
+    "client": "Broadcast TVC",
     "year": "2024",
-    "duration": "1 min 00 sec",
-    "laurels": "TVC Portfolio Selection",
+    "duration": "YouTube",
     "platform": "YouTube",
     "youtubeId": "thuBcJssD8o",
     "externalUrl": "https://www.youtube.com/watch?v=thuBcJssD8o",
     "coverImage": "https://img.youtube.com/vi/thuBcJssD8o/hqdefault.jpg",
-    "fallbackCover": "linear-gradient(135deg, #09090b 0%, #78350f 50%, #f59e0b 100%)",
-    "synopsis": "Engineered for prime-time commercial television with polished transitions, tactile foley, and cohesive brand tone.",
+    "fallbackCover": "radial-gradient(circle at 50% 45%, rgba(180,120,45,0.28), #120d08 75%)",
+    "synopsis": "Television commercial spot crafted with seamless editorial pacing and broadcast finishing.",
     "technicalSpecs": {
-      "camera": "ARRI Alexa Package",
+      "camera": "Commercial Cinema Source",
       "aspectRatio": "16:9 Broadcast",
-      "grade": "DaVinci Resolve Rec.709",
-      "sound": "Broadcast Master"
-    }
-  },
-  {
-    "id": "tuborg-pop-the-bottle",
-    "title": "Tuborg \u2014 Pop The Bottle",
-    "tagline": "High-octane commercial music video celebrating party culture, dance, and electric beats.",
-    "category": [
-      "songs",
-      "editing",
-      "direction"
-    ],
-    "roles": [
-      "Direction",
-      "Lead Editor",
-      "Colorist"
-    ],
-    "client": "Tuborg India",
-    "year": "2024",
-    "duration": "3 min 20 sec",
-    "laurels": "Multi-Million Views Music Campaign",
-    "platform": "YouTube",
-    "youtubeId": "1EirCiX2ejU",
-    "externalUrl": "https://www.youtube.com/watch?v=1EirCiX2ejU",
-    "coverImage": "https://img.youtube.com/vi/1EirCiX2ejU/hqdefault.jpg",
-    "fallbackCover": "linear-gradient(135deg, #052e16 0%, #166534 50%, #eab308 100%)",
-    "synopsis": "An explosion of green lasers, vibrant crowd choreography, and bass-heavy editorial cuts that define the Tuborg sound and brand energy.",
-    "technicalSpecs": {
-      "camera": "RED Komodo 6K & Anamorphic Optics",
-      "aspectRatio": "2.39:1 Widescreen",
-      "grade": "Electric Neon & Emerald Green Emulation",
-      "sound": "Dolby Atmos Mastered Music"
+      "grade": "Broadcast Rec.709",
+      "sound": "TV Broadcast Mix"
     }
   },
   {
     "id": "crazy-yaa-music-video",
-    "title": "Crazy Yaa (Official Music Video)",
-    "tagline": "Vibrant musical production with rhythmic match-cuts, choreography, and stylized grade.",
+    "title": "Crazy Yaa",
+    "typeLabel": "MUSIC VIDEO",
+    "credit": "Nikhil Ingle",
+    "tagline": "Official music video featuring kinetic dance cuts and rhythmic pacing.",
     "category": [
-      "songs",
-      "editing"
+      "songs"
     ],
     "roles": [
       "Video Editor",
-      "Rhythm Assembly",
-      "Colorist"
+      "Rhythm Assembly"
     ],
-    "client": "Official Music Release",
+    "client": "Music Video",
     "year": "2024",
-    "duration": "3 min 45 sec",
-    "laurels": "Chart-Topping Music Track Feature",
+    "duration": "YouTube",
     "platform": "YouTube",
     "youtubeId": "Vl5NtFS3xNo",
     "externalUrl": "https://www.youtube.com/watch?v=Vl5NtFS3xNo",
     "coverImage": "https://img.youtube.com/vi/Vl5NtFS3xNo/hqdefault.jpg",
-    "fallbackCover": "linear-gradient(135deg, #18181b 0%, #831843 50%, #db2777 100%)",
-    "synopsis": "Fast-paced musical edit full of kinetic dance choreography, eye-catching sets, and vibrant color harmonies timed to perfection with every synth beat.",
+    "fallbackCover": "radial-gradient(circle at 50% 45%, rgba(180,120,45,0.28), #120d08 75%)",
+    "synopsis": "Beat-synced musical edit blending vibrant choreography and stylized transitions.",
     "technicalSpecs": {
-      "camera": "ARRI Alexa Mini & Master Anamorphic",
-      "aspectRatio": "2.39:1 CinemaScope",
-      "grade": "Vibrant Pop Color Palette",
-      "sound": "Lossless 24-bit 96kHz Master"
+      "camera": "Cinema Production",
+      "aspectRatio": "2.39:1 Scope",
+      "grade": "Music Video Master",
+      "sound": "Stereo Music Master"
     }
   },
   {
     "id": "aaj-mood-ishqholic-hai",
     "title": "Aaj Mood Ishqholic Hai",
-    "tagline": "Blockbuster track visual treatment featuring synchronized dance edits and romantic visual flair.",
+    "typeLabel": "MUSIC VIDEO",
+    "credit": "Nikhil Ingle",
+    "tagline": "Hit music video featuring synchronized dance edits and vibrant styling.",
     "category": [
-      "songs",
-      "editing"
+      "songs"
     ],
     "roles": [
-      "Lead Video Editor",
+      "Video Editor",
       "Visual Treatment"
     ],
-    "client": "T-Series / Hit Music Track",
+    "client": "T-Series / Music Video",
     "year": "2024",
-    "duration": "4 min 10 sec",
-    "laurels": "Over 50M+ Views Across Channels",
+    "duration": "YouTube",
     "platform": "YouTube",
     "youtubeId": "RQzZQsI97II",
     "externalUrl": "https://www.youtube.com/watch?v=RQzZQsI97II",
     "coverImage": "https://img.youtube.com/vi/RQzZQsI97II/hqdefault.jpg",
-    "fallbackCover": "linear-gradient(135deg, #3b0764 0%, #7e22ce 50%, #f43f5e 100%)",
-    "synopsis": "Energetic romantic visual cut, weaving stunning beach landscapes, luxury sports cars, and stellar artist performances into a seamless party anthem.",
+    "fallbackCover": "radial-gradient(circle at 50% 45%, rgba(180,120,45,0.28), #120d08 75%)",
+    "synopsis": "Energetic musical cut weaving coastal visuals and performance choreography.",
     "technicalSpecs": {
-      "camera": "RED Epic-W 8K Helium",
+      "camera": "Cinema Production",
       "aspectRatio": "2.35:1 Scope",
-      "grade": "Sun-Drenched Golden Hour LUT",
-      "sound": "Stereo High-Fidelity Audio"
+      "grade": "Golden Hour Music Grade",
+      "sound": "Stereo Music Master"
     }
   },
   {
     "id": "tuborg-khul-jaaye-masti",
-    "title": "Tuborg \u2014 Khul Jaaye Masti",
-    "tagline": "Youth lifestyle anthem driven by dynamic color contrast, celebration, and festive energy.",
+    "title": "Tuborg: Khul Jaaye Masti",
+    "typeLabel": "MUSIC VIDEO",
+    "credit": "Nikhil Ingle",
+    "tagline": "Tuborg music video campaign driven by upbeat celebration and rhythm.",
     "category": [
-      "songs",
-      "editing"
+      "songs"
     ],
     "roles": [
       "Video Editor",
@@ -1477,346 +1587,253 @@ const portfolioProjects = [
     ],
     "client": "Tuborg",
     "year": "2024",
-    "duration": "3 min 05 sec",
-    "laurels": "Brand Music Feature",
+    "duration": "YouTube",
     "platform": "YouTube",
     "youtubeId": "uOSinF3TKVE",
     "externalUrl": "https://www.youtube.com/watch?v=uOSinF3TKVE",
     "coverImage": "https://img.youtube.com/vi/uOSinF3TKVE/hqdefault.jpg",
-    "fallbackCover": "linear-gradient(135deg, #022c22 0%, #15803d 50%, #ca8a04 100%)",
-    "synopsis": "Capturing carefree laughter, impromptu party dance-offs, and radiant night-lights in this high-energy campaign film for Tuborg.",
+    "fallbackCover": "radial-gradient(circle at 50% 45%, rgba(180,120,45,0.28), #120d08 75%)",
+    "synopsis": "High-energy Tuborg music video capturing party celebration and festive pacing.",
     "technicalSpecs": {
-      "camera": "Sony FX9 & G-Master Primes",
+      "camera": "Cinema Production",
       "aspectRatio": "16:9 DCI",
-      "grade": "Vivid Party Lights Spectrum Balance",
-      "sound": "Studio Master 24-bit"
+      "grade": "Vibrant Party Grade",
+      "sound": "Stereo Music Master"
     }
   },
   {
-    "id": "dil-warda-song-aj-singh",
+    "id": "dil-warda-aj-singh",
     "title": "Dil Warda \u2014 Aj Singh",
-    "tagline": "Soulful acoustic narrative film blending romantic scenery and cinematic DaVinci grade.",
+    "typeLabel": "MUSIC VIDEO",
+    "credit": "Nikhil Ingle",
+    "tagline": "Narrative music video for Aj Singh.",
     "category": [
-      "songs",
-      "direction",
-      "editing"
+      "songs"
     ],
     "roles": [
-      "Director",
-      "Cinematography",
-      "Lead Editor"
+      "Video Editor",
+      "Storytelling"
     ],
-    "client": "Aj Singh Music / Independent Record",
+    "client": "Aj Singh Music",
     "year": "2024",
-    "duration": "4 min 30 sec",
-    "laurels": "Indie Music Film Feature",
+    "duration": "YouTube",
     "platform": "YouTube",
     "youtubeId": "iZeVPvWSqcg",
     "externalUrl": "https://www.youtube.com/watch?v=iZeVPvWSqcg",
     "coverImage": "https://img.youtube.com/vi/iZeVPvWSqcg/hqdefault.jpg",
-    "fallbackCover": "linear-gradient(135deg, #451a03 0%, #78350f 50%, #b45309 100%)",
-    "synopsis": "A heartfelt visual ballad framed against misty mountain meadows and rustic wooden bridges, captured with poetic anamorphic lighting.",
+    "fallbackCover": "radial-gradient(circle at 50% 45%, rgba(180,120,45,0.28), #120d08 75%)",
+    "synopsis": "Soulful visual narrative music video for Dil Warda by Aj Singh.",
     "technicalSpecs": {
-      "camera": "Blackmagic URSA Mini Pro 12K & Atlas Anamorphic",
-      "aspectRatio": "2.39:1 CinemaScope",
-      "grade": "Earthy Warm Tones & Filmic Glow",
-      "sound": "Dolby Atmos Master"
+      "camera": "Cinema Production",
+      "aspectRatio": "2.39:1 Scope",
+      "grade": "Warm Filmic Grade",
+      "sound": "Stereo Music Master"
     }
   },
   {
-    "id": "valentines-day-cinematic-teaser",
-    "title": "Valentine\u2019s Day Cinematic Teaser I",
-    "tagline": "Short-form romantic teaser capturing mood, soft lighting, and emotional warmth for digital platforms.",
+    "id": "valentines-day-teaser-2",
+    "title": "Valentine\u2019s Day Teaser 2",
+    "typeLabel": "DIGITAL TEASER",
+    "credit": "Sahil Tagotra",
+    "tagline": "Short-form Valentine\u2019s Day teaser edit capturing romantic visuals and mood.",
     "category": [
-      "digital",
-      "editing"
+      "digital"
     ],
     "roles": [
-      "Editor",
-      "Colorist"
+      "Digital Editor",
+      "Mood & Pacing"
     ],
-    "client": "Digital Media Promotions",
+    "client": "Digital Campaign",
     "year": "2025",
-    "duration": "0 min 45 sec",
-    "laurels": "Social Media Viral Cut",
-    "platform": "YouTube",
-    "youtubeId": "c6Ch3Vr_0dI",
-    "externalUrl": "https://youtu.be/c6Ch3Vr_0dI",
-    "coverImage": "https://img.youtube.com/vi/c6Ch3Vr_0dI/hqdefault.jpg",
-    "fallbackCover": "linear-gradient(135deg, #4c0519 0%, #881337 50%, #e11d48 100%)",
-    "synopsis": "Short-form Valentine\u2019s Day teaser edits capturing romantic visuals, candlelight glows, and intimate expressions, ideal for high engagement social media promotions.",
-    "technicalSpecs": {
-      "camera": "Sony A7S III & Vintage 50mm f/1.2",
-      "aspectRatio": "9:16 Social & 16:9 Landscape",
-      "grade": "Warm Candlelight Glow with Velvety Shadows",
-      "sound": "Acoustic Lo-Fi Romantic Mix"
-    }
-  },
-  {
-    "id": "valentines-day-cinematic-teaser-2",
-    "title": "Valentine\u2019s Day Cinematic Teaser II",
-    "tagline": "Companion romantic short-form edit crafted for social media engagement and mood storytelling.",
-    "category": [
-      "digital",
-      "editing"
-    ],
-    "roles": [
-      "Editor",
-      "Colorist"
-    ],
-    "client": "Digital Media Promotions",
-    "year": "2025",
-    "duration": "0 min 40 sec",
-    "laurels": "Social Media Campaign Cut",
+    "duration": "YouTube",
     "platform": "YouTube",
     "youtubeId": "V-j1oyLh6Ts",
     "externalUrl": "https://youtu.be/V-j1oyLh6Ts",
     "coverImage": "https://img.youtube.com/vi/V-j1oyLh6Ts/hqdefault.jpg",
-    "fallbackCover": "linear-gradient(135deg, #3b0764 0%, #831843 50%, #f43f5e 100%)",
-    "synopsis": "Poetic short-form Valentine's edit combining intimate close-ups, warm golden bokeh, and lyrical pacing for maximum social shareability.",
+    "fallbackCover": "radial-gradient(circle at 50% 45%, rgba(180,120,45,0.28), #120d08 75%)",
+    "synopsis": "Companion short-form Valentine\u2019s Day teaser edit ideal for social media promotions and audience engagement.",
     "technicalSpecs": {
-      "camera": "Sony A7S III & Prime Optics",
-      "aspectRatio": "9:16 Social & 16:9 Landscape",
-      "grade": "Soft Romantic Halation LUT",
-      "sound": "Romantic Score Mix"
+      "camera": "Digital Cinema Source",
+      "aspectRatio": "16:9 / Social",
+      "grade": "Warm Romantic Tone",
+      "sound": "Stereo Social Mix"
     }
   },
   {
-    "id": "shivsena-election-campaign-2025",
-    "title": "Shivsena Election Campaign 2025 TVC",
-    "tagline": "State-wide election campaign film blending historic imagery, public rally energy, and leadership vision.",
+    "id": "midnight-sun-studios-reel-2",
+    "title": "Midnight Sun Studios Reel 2",
+    "typeLabel": "MIDNIGHT SUN STUDIOS REEL",
+    "credit": "Midnight Sun Studios",
+    "tagline": "Short-form vertical reel crafted for Instagram reach.",
     "category": [
-      "political",
-      "editing",
-      "direction"
-    ],
-    "roles": [
-      "Director & Editor",
-      "Campaign Visuals",
-      "Sound Master"
-    ],
-    "client": "Shivsena State Campaign 2025",
-    "year": "2025",
-    "duration": "2 min 40 sec",
-    "laurels": "Official State Election Film Series",
-    "platform": "YouTube",
-    "youtubeId": "OPlyUWJrcW8",
-    "externalUrl": "https://www.youtube.com/watch?v=OPlyUWJrcW8&list=PL4pQzpfIP6cmumBOJsgaSWTzPpnko3ZTV",
-    "coverImage": "https://img.youtube.com/vi/OPlyUWJrcW8/hqdefault.jpg",
-    "fallbackCover": "linear-gradient(135deg, #451a03 0%, #c2410c 50%, #f97316 100%)",
-    "synopsis": "A monumental political visual treatment capturing mammoth rallies across Maharashtra, landmark development projects, and charismatic mass appeals, driven by rousing orchestral brass.",
-    "technicalSpecs": {
-      "camera": "Multi-Drone 4K & Broadcast Shoulder Rigs",
-      "aspectRatio": "16:9 Broadcast & Social",
-      "grade": "Saffron & Gold High-Impact Grade",
-      "sound": "Stadium Orchestral Surround 5.1"
-    }
-  },
-  {
-    "id": "shivsena-lok-sabha-campaign-2024",
-    "title": "Shivsena Lok Sabha Campaign 2024",
-    "tagline": "National election campaign series featuring emotionally stirring narrative arcs and grassroots connection.",
-    "category": [
-      "political",
-      "editing"
-    ],
-    "roles": [
-      "Lead Video Editor",
-      "Narrative Assembly"
-    ],
-    "client": "Shivsena Lok Sabha Campaign",
-    "year": "2024",
-    "duration": "3 min 15 sec",
-    "laurels": "Broadcast Campaign Marquee",
-    "platform": "YouTube",
-    "youtubeId": "Audt99LaDDk",
-    "externalUrl": "https://www.youtube.com/watch?v=Audt99LaDDk&list=PL4pQzpfIP6cljW5zSl4jneTUFPuqJNpUB",
-    "coverImage": "https://img.youtube.com/vi/Audt99LaDDk/hqdefault.jpg",
-    "fallbackCover": "linear-gradient(135deg, #18181b 0%, #7c2d12 50%, #ea580c 100%)",
-    "synopsis": "Documenting the grassroots pulse of Maharashtra: farmers, workers, youth, and visionary leaders presented through moving testimonials and powerful editorial cadence.",
-    "technicalSpecs": {
-      "camera": "Sony FX6 & Cinema Zooms",
-      "aspectRatio": "16:9 Broadcast",
-      "grade": "Warm Naturalistic Daylight Profile",
-      "sound": "Broadcast Master 24-bit 48kHz"
-    }
-  },
-  {
-    "id": "maharashtra-cmo-milestone-films",
-    "title": "Maharashtra CMO (2019\u20132022) Milestone Films",
-    "tagline": "Official governance and state milestone documentary films capturing historical state achievements.",
-    "category": [
-      "political",
-      "editing"
-    ],
-    "roles": [
-      "Documentary Editor",
-      "Archival Restoration"
-    ],
-    "client": "Chief Minister's Office Maharashtra",
-    "year": "2024",
-    "duration": "5 min 20 sec",
-    "laurels": "Official CMO Government Archive",
-    "platform": "YouTube",
-    "youtubeId": "Z6thbsMib8c",
-    "externalUrl": "https://www.youtube.com/watch?v=Z6thbsMib8c&list=PL4pQzpfIP6clMKAiJMqlCBTYl4W721vFE",
-    "coverImage": "https://img.youtube.com/vi/Z6thbsMib8c/hqdefault.jpg",
-    "fallbackCover": "linear-gradient(135deg, #09090b 0%, #1e293b 50%, #475569 100%)",
-    "synopsis": "A comprehensive archival documentary chronicling crisis management, industrial infrastructure expansion, and social welfare programs executed across Maharashtra.",
-    "technicalSpecs": {
-      "camera": "Archival 4K Broadcast & News Feeds",
-      "aspectRatio": "16:9 Theatrical Documentary",
-      "grade": "Clean Archival Contrast Correction",
-      "sound": "Stereo Documentary Speech Master"
-    }
-  },
-  {
-    "id": "state-leadership-campaign-film",
-    "title": "Maharashtra Leadership Campaign Film",
-    "tagline": "High-impact political narrative film spotlighting public outreach and state development.",
-    "category": [
-      "political",
-      "editing"
-    ],
-    "roles": [
-      "Lead Editor",
-      "Campaign Storytelling"
-    ],
-    "client": "Maharashtra State Campaign",
-    "year": "2024",
-    "duration": "2 min 30 sec",
-    "laurels": "Official Campaign Film",
-    "platform": "YouTube",
-    "youtubeId": "1xDSTURlNg0",
-    "externalUrl": "https://www.youtube.com/watch?v=1xDSTURlNg0",
-    "coverImage": "https://img.youtube.com/vi/1xDSTURlNg0/hqdefault.jpg",
-    "fallbackCover": "linear-gradient(135deg, #18181b 0%, #9a3412 50%, #f59e0b 100%)",
-    "synopsis": "Woven from field testimonials, aerial infrastructure visuals, and commanding speech highlights to communicate governance impact.",
-    "technicalSpecs": {
-      "camera": "4K Cinema & Drone Package",
-      "aspectRatio": "16:9 Broadcast",
-      "grade": "Crisp Documentary Rec.709",
-      "sound": "Speech & Score Stereo Master"
-    }
-  },
-  {
-    "id": "mns-campaign-reel-1",
-    "title": "MNS Political Digital Campaign Reel I",
-    "tagline": "Vertical-first political campaign reel engineered for high-velocity social reach.",
-    "category": [
-      "political",
       "digital"
     ],
     "roles": [
       "Digital Editor",
-      "Reels Pacing"
+      "Reels Finishing"
     ],
-    "client": "Maharashtra Navnirman Sena (MNS)",
+    "client": "Midnight Sun Studios",
     "year": "2025",
-    "duration": "0 min 45 sec",
-    "laurels": "Digital Political Campaign",
-    "platform": "Instagram",
-    "instagramCode": "DV4-gnJCGQ4",
-    "instagramUrl": "https://www.instagram.com/reel/DV4-gnJCGQ4/",
-    "externalUrl": "https://www.instagram.com/reel/DV4-gnJCGQ4/?utm_source=ig_web_copy_link&igsh=MzRlODBiNWFlZA==",
-    "coverImage": "",
-    "fallbackCover": "linear-gradient(135deg, #18181b 0%, #9a3412 50%, #f97316 100%)",
-    "synopsis": "Fast-cut vertical campaign reel crafted for mobile-first voter engagement, pairing punchy soundbites with dynamic kinetic typography.",
-    "technicalSpecs": {
-      "camera": "4K Vertical & Broadcast Crop",
-      "aspectRatio": "9:16 Instagram Reel",
-      "grade": "High-Contrast Mobile HDR",
-      "sound": "Normalized Social Audio Mix"
-    }
-  },
-  {
-    "id": "mns-campaign-reel-2",
-    "title": "MNS Political Digital Campaign Reel II",
-    "tagline": "Sharp social campaign cut amplifying grassroots momentum and rally highlights.",
-    "category": [
-      "political",
-      "digital"
-    ],
-    "roles": [
-      "Digital Editor",
-      "Sound Design"
-    ],
-    "client": "Maharashtra Navnirman Sena (MNS)",
-    "year": "2025",
-    "duration": "0 min 50 sec",
-    "laurels": "Digital Political Campaign",
+    "duration": "Instagram",
     "platform": "Instagram",
     "instagramCode": "DV7jl2sCPhV",
     "instagramUrl": "https://www.instagram.com/reel/DV7jl2sCPhV/",
     "externalUrl": "https://www.instagram.com/reel/DV7jl2sCPhV/?utm_source=ig_web_copy_link&igsh=MzRlODBiNWFlZA==",
     "coverImage": "",
-    "fallbackCover": "linear-gradient(135deg, #27272a 0%, #b45309 50%, #ea580c 100%)",
-    "synopsis": "Distilling live speech intensity and crowd energy into an incisive Instagram Reel optimized for organic social sharing.",
+    "fallbackCover": "radial-gradient(circle at 50% 45%, rgba(175,118,45,0.34), #110c07 78%)",
+    "synopsis": "Vertical Instagram Reel edited for sharp pacing and strong audience retention.",
     "technicalSpecs": {
-      "camera": "Multi-Cam Event Coverage",
+      "camera": "Digital Cinema Vertical",
       "aspectRatio": "9:16 Instagram Reel",
-      "grade": "Bold Saffron Contrast",
+      "grade": "Social HDR Profile",
       "sound": "Social Loudness Master"
     }
   },
   {
-    "id": "mns-campaign-reel-3",
-    "title": "MNS Political Digital Campaign Reel III",
-    "tagline": "Impact-driven vertical reel highlighting public connect and campaign messaging.",
+    "id": "midnight-sun-studios-reel-3",
+    "title": "Midnight Sun Studios Reel 3",
+    "typeLabel": "MIDNIGHT SUN STUDIOS REEL",
+    "credit": "Midnight Sun Studios",
+    "tagline": "Vertical Instagram reel cut with kinetic pacing.",
     "category": [
-      "political",
       "digital"
     ],
     "roles": [
       "Digital Editor",
-      "Motion Graphics"
+      "Reels Finishing"
     ],
-    "client": "Maharashtra Navnirman Sena (MNS)",
+    "client": "Midnight Sun Studios",
     "year": "2025",
-    "duration": "0 min 45 sec",
-    "laurels": "Digital Political Campaign",
+    "duration": "Instagram",
     "platform": "Instagram",
     "instagramCode": "DV-J2vViHH6",
     "instagramUrl": "https://www.instagram.com/reel/DV-J2vViHH6/",
     "externalUrl": "https://www.instagram.com/reel/DV-J2vViHH6/?utm_source=ig_web_copy_link&igsh=MzRlODBiNWFlZA==",
     "coverImage": "",
-    "fallbackCover": "linear-gradient(135deg, #09090b 0%, #7c2d12 50%, #f59e0b 100%)",
-    "synopsis": "Concise social-first political messaging edit built around rapid pacing, sharp audio hooks, and crisp visual framing.",
+    "fallbackCover": "radial-gradient(circle at 50% 45%, rgba(175,118,45,0.34), #110c07 78%)",
+    "synopsis": "Short-form social reel cut for Midnight Sun Studios Instagram showcase.",
     "technicalSpecs": {
-      "camera": "4K Digital Cinema",
+      "camera": "Digital Cinema Vertical",
       "aspectRatio": "9:16 Instagram Reel",
-      "grade": "Vibrant Social Grade",
-      "sound": "Stereo Social Mix"
+      "grade": "Social HDR Profile",
+      "sound": "Social Loudness Master"
     }
   },
   {
-    "id": "mns-campaign-reel-4",
-    "title": "MNS Political Digital Campaign Reel IV",
-    "tagline": "Closing campaign reel uniting rally atmosphere with rhythmic editorial cadence.",
+    "id": "midnight-sun-studios-reel-4",
+    "title": "Midnight Sun Studios Reel 4",
+    "typeLabel": "MIDNIGHT SUN STUDIOS REEL",
+    "credit": "Midnight Sun Studios",
+    "tagline": "Social-first Instagram reel highlighting rhythmic visual storytelling.",
     "category": [
-      "political",
       "digital"
     ],
     "roles": [
       "Digital Editor",
-      "Finishing"
+      "Reels Finishing"
     ],
-    "client": "Maharashtra Navnirman Sena (MNS)",
+    "client": "Midnight Sun Studios",
     "year": "2025",
-    "duration": "0 min 48 sec",
-    "laurels": "Digital Political Campaign",
+    "duration": "Instagram",
     "platform": "Instagram",
     "instagramCode": "DWDYZdECM_z",
     "instagramUrl": "https://www.instagram.com/reel/DWDYZdECM_z/",
     "externalUrl": "https://www.instagram.com/reel/DWDYZdECM_z/?utm_source=ig_web_copy_link&igsh=MzRlODBiNWFlZA==",
     "coverImage": "",
-    "fallbackCover": "linear-gradient(135deg, #1c1917 0%, #c2410c 50%, #eab308 100%)",
-    "synopsis": "High-retention Instagram Reel cut blending street-level visuals, bold commentary clips, and driving background percussion.",
+    "fallbackCover": "radial-gradient(circle at 50% 45%, rgba(175,118,45,0.34), #110c07 78%)",
+    "synopsis": "High-retention Instagram Reel cut for Midnight Sun Studios.",
     "technicalSpecs": {
-      "camera": "4K Handheld & Drone",
+      "camera": "Digital Cinema Vertical",
       "aspectRatio": "9:16 Instagram Reel",
-      "grade": "Warm Cinematic Contrast",
-      "sound": "Social Stereo Master"
+      "grade": "Social HDR Profile",
+      "sound": "Social Loudness Master"
+    }
+  },
+  {
+    "id": "shivsena-lok-sabha-campaign-2024",
+    "title": "Shiv Sena Lok Sabha Campaign 2024",
+    "typeLabel": "CAMPAIGN FILM",
+    "credit": "Nikhil Ingle",
+    "tagline": "Shiv Sena Lok Sabha Election Campaign 2024 film series.",
+    "category": [
+      "political"
+    ],
+    "roles": [
+      "Campaign Editor",
+      "Narrative Assembly"
+    ],
+    "client": "Shiv Sena Lok Sabha Campaign 2024",
+    "year": "2024",
+    "duration": "YouTube",
+    "platform": "YouTube",
+    "youtubeId": "Audt99LaDDk",
+    "externalUrl": "https://www.youtube.com/watch?v=Audt99LaDDk&list=PL4pQzpfIP6cljW5zSl4jneTUFPuqJNpUB",
+    "coverImage": "https://img.youtube.com/vi/Audt99LaDDk/hqdefault.jpg",
+    "fallbackCover": "radial-gradient(circle at 50% 45%, rgba(180,120,45,0.28), #120d08 75%)",
+    "synopsis": "Official 2024 Lok Sabha election campaign series spotlighting grassroots voices and outreach.",
+    "technicalSpecs": {
+      "camera": "Broadcast & Field Coverage",
+      "aspectRatio": "16:9 Broadcast",
+      "grade": "Campaign Master",
+      "sound": "Broadcast Stereo Mix"
+    }
+  },
+  {
+    "id": "cmo-2019-2022-campaign-1",
+    "title": "CMO 2019\u20132022 Campaign Film 1",
+    "typeLabel": "CAMPAIGN FILM",
+    "credit": "Nikhil Ingle",
+    "tagline": "Chief Minister's Office (2019\u20132022) governance milestone film series.",
+    "category": [
+      "political"
+    ],
+    "roles": [
+      "Campaign Editor",
+      "Documentary Assembly"
+    ],
+    "client": "CMO 2019\u20132022",
+    "year": "2022",
+    "duration": "YouTube",
+    "platform": "YouTube",
+    "youtubeId": "Z6thbsMib8c",
+    "externalUrl": "https://www.youtube.com/watch?v=Z6thbsMib8c&list=PL4pQzpfIP6clMKAiJMqlCBTYl4W721vFE",
+    "coverImage": "https://img.youtube.com/vi/Z6thbsMib8c/hqdefault.jpg",
+    "fallbackCover": "radial-gradient(circle at 50% 45%, rgba(180,120,45,0.28), #120d08 75%)",
+    "synopsis": "Official CMO 2019\u20132022 film playlist chronicling state initiatives and public milestones.",
+    "technicalSpecs": {
+      "camera": "Broadcast & Archival Feeds",
+      "aspectRatio": "16:9 Broadcast",
+      "grade": "Documentary Rec.709",
+      "sound": "Broadcast Mix"
+    }
+  },
+  {
+    "id": "cmo-2019-2022-campaign-2",
+    "title": "CMO 2019\u20132022 Campaign Film 2",
+    "typeLabel": "CAMPAIGN FILM",
+    "credit": "Nikhil Ingle",
+    "tagline": "CMO 2019\u20132022 governance and public outreach film.",
+    "category": [
+      "political"
+    ],
+    "roles": [
+      "Campaign Editor",
+      "Storytelling"
+    ],
+    "client": "CMO 2019\u20132022",
+    "year": "2022",
+    "duration": "YouTube",
+    "platform": "YouTube",
+    "youtubeId": "1xDSTURlNg0",
+    "externalUrl": "https://www.youtube.com/watch?v=1xDSTURlNg0",
+    "coverImage": "https://img.youtube.com/vi/1xDSTURlNg0/hqdefault.jpg",
+    "fallbackCover": "radial-gradient(circle at 50% 45%, rgba(180,120,45,0.28), #120d08 75%)",
+    "synopsis": "Governance campaign film highlighting state infrastructure and citizen initiatives.",
+    "technicalSpecs": {
+      "camera": "Broadcast & Drone Coverage",
+      "aspectRatio": "16:9 Broadcast",
+      "grade": "Documentary Rec.709",
+      "sound": "Broadcast Mix"
     }
   }
 ];

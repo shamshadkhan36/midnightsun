@@ -288,29 +288,37 @@ function initAlienaddaScrollBlurAnimations() {
   });
 }
 
+let portfolioCardTriggers = [];
 function initPortfolioCardsBlur() {
   if (typeof gsap === "undefined" || typeof ScrollTrigger === "undefined") return;
+  portfolioCardTriggers.forEach(st => st.kill());
+  portfolioCardTriggers = [];
+
   const cards = document.querySelectorAll("#portfolioGrid .project-card");
   cards.forEach((card) => {
     const tl = gsap.timeline({
       scrollTrigger: {
         trigger: card,
-        start: "top 95%",
-        end: "bottom 5%",
+        start: "top 98%",
+        end: "bottom 2%",
         scrub: 1,
       }
     });
 
     tl.fromTo(card,
-      { opacity: 0.2, y: 45, filter: "blur(12px)", scale: 0.96 },
-      { opacity: 1, y: 0, filter: "blur(0px)", scale: 1, ease: "power1.out", duration: 1 }
+      { opacity: 0.25, y: 35, filter: "blur(10px)", scale: 0.97 },
+      { opacity: 1, y: 0, filter: "blur(0px)", scale: 1, ease: "power1.out", duration: 0.8 }
     )
     .to(card, {
-      opacity: 1, y: 0, filter: "blur(0px)", scale: 1, duration: 1.4
+      opacity: 1, y: 0, filter: "blur(0px)", scale: 1, duration: 1.8
     })
     .to(card, {
-      opacity: 0.2, y: -45, filter: "blur(12px)", scale: 0.96, ease: "power1.in", duration: 1
+      opacity: 0.25, y: -35, filter: "blur(10px)", scale: 0.97, ease: "power1.in", duration: 0.8
     });
+
+    if (tl.scrollTrigger) {
+      portfolioCardTriggers.push(tl.scrollTrigger);
+    }
   });
 }
 
@@ -441,16 +449,41 @@ function initSpatialProcessNodes() {
 /* --------------------------------------------------------------------------
    6. PORTFOLIO GRID & RENDERING
    -------------------------------------------------------------------------- */
-function renderPortfolio(filterCategory = "all") {
+let activeWorkCategory = "all";
+const ALL_WORK_LIMIT = 10;
+const SECTION_INITIAL_LIMIT = 6;
+
+function renderPortfolio(filterCategory = "all", expandAll = false) {
   const container = document.getElementById("portfolioGrid");
+  const showMoreWrap = document.getElementById("portfolioShowMoreWrap");
+  const showMoreBtn = document.getElementById("btnShowMoreWork");
   if (!container) return;
 
+  activeWorkCategory = filterCategory;
   const projects = window.portfolioProjects || [];
-  const filtered = filterCategory === "all" 
-    ? projects 
-    : projects.filter(p => p.category.includes(filterCategory));
+  let filtered;
+  let visibleProjects;
 
-  if (filtered.length === 0) {
+  if (filterCategory === "all") {
+    const featured = projects.filter(p => p.featured === true);
+    filtered = (featured.length ? featured : projects).slice(0, ALL_WORK_LIMIT);
+    visibleProjects = filtered;
+  } else {
+    filtered = projects.filter(p => p.category.includes(filterCategory));
+    visibleProjects = expandAll ? filtered : filtered.slice(0, SECTION_INITIAL_LIMIT);
+  }
+
+  if (showMoreWrap && showMoreBtn) {
+    const remaining = filtered.length - visibleProjects.length;
+    if (filterCategory !== "all" && remaining > 0) {
+      showMoreWrap.classList.remove("hidden");
+      showMoreBtn.innerHTML = `<span>Show More Work (${remaining} more)</span>`;
+    } else {
+      showMoreWrap.classList.add("hidden");
+    }
+  }
+
+  if (visibleProjects.length === 0) {
     container.innerHTML = `
       <div class="col-span-full py-16 text-center text-white/40 tracking-widest text-xs uppercase font-mono">
         <p>No projects match this category at present.</p>
@@ -460,63 +493,55 @@ function renderPortfolio(filterCategory = "all") {
     return;
   }
 
-  container.innerHTML = filtered.map(project => {
-    const rolesMarkup = project.roles.map(r => `<span class="project-role-tag">${r}</span>`).join("");
+  container.innerHTML = visibleProjects.map(project => {
     const platformLabel = project.platform || (project.youtubeId ? "YouTube" : project.facebookUrl ? "Facebook" : project.instagramUrl ? "Instagram" : "Video");
+    const typeLabel = project.typeLabel || (project.category?.[0] || "Production");
+    const creditLabel = project.credit || "Midnight Sun Studios";
 
-    const mediaVisual = project.coverImage
+    const primaryImg = project.youtubeId
+      ? `https://img.youtube.com/vi/${project.youtubeId}/maxresdefault.jpg`
+      : project.coverImage;
+    const fallbackImg = project.youtubeId
+      ? `https://img.youtube.com/vi/${project.youtubeId}/hqdefault.jpg`
+      : "";
+
+    const mediaVisual = primaryImg
       ? `<img 
-          src="${project.coverImage}" 
+          src="${primaryImg}" 
           alt="${project.title} - Midnight Sun Studios" 
           loading="lazy"
-          onerror="this.onerror=null; this.parentElement.style.background='${project.fallbackCover}'; this.style.display='none';" 
+          onload="if(this.naturalWidth && this.naturalWidth <= 120 && '${fallbackImg}' && this.dataset.triedFallback !== '1'){ this.dataset.triedFallback='1'; this.src='${fallbackImg}'; }"
+          onerror="if('${fallbackImg}' && this.dataset.triedFallback !== '1'){ this.dataset.triedFallback='1'; this.src='${fallbackImg}'; } else { this.onerror=null; this.parentElement.style.background='${project.fallbackCover}'; this.style.display='none'; }" 
         />`
       : `<div class="w-full h-full flex items-center justify-center relative" style="background: ${project.fallbackCover};">
-          <div class="absolute inset-0 bg-[radial-gradient(circle_at_center,rgba(230,167,60,0.16),transparent_65%)]"></div>
-          <div class="flex flex-col items-center gap-2 opacity-40 group-hover:opacity-75 transition-opacity duration-500 -translate-y-4">
-            <svg class="w-10 h-10 text-amber-300" fill="none" stroke="currentColor" stroke-width="1.4" viewBox="0 0 24 24">
-              <polygon points="5 3 19 12 5 21 5 3"></polygon>
-            </svg>
-            <span class="text-[9px] font-mono uppercase tracking-[0.35em] text-amber-200">${platformLabel} Production</span>
-          </div>
+          <div class="w-28 h-28 rounded-full border border-white/10 bg-white/[0.02] pointer-events-none"></div>
         </div>`;
 
     return `
       <article class="project-card group" onclick="openProjectModal('${project.id}')" tabindex="0" role="button" aria-label="View ${project.title} details">
         <div class="img-container">
           ${mediaVisual}
-          <div class="overlay">
-            <div class="w-full">
-              <div class="flex flex-wrap items-center mb-1">
-                ${rolesMarkup}
-              </div>
-              <h3 class="text-xl md:text-2xl font-black tracking-[0.2em] text-white uppercase group-hover:text-amber-300 transition-colors">
-                ${project.title}
-              </h3>
-              <p class="text-xs text-white/70 line-clamp-1 mt-1 font-light tracking-wider italic">
-                ${project.tagline}
-              </p>
+          <!-- Centered Circular Play Indicator -->
+          <div class="absolute inset-0 flex items-center justify-center pointer-events-none">
+            <div class="w-12 h-12 rounded-full bg-black/50 backdrop-blur-[2px] border border-white/55 text-white flex items-center justify-center group-hover:bg-[#e6a73c] group-hover:text-black group-hover:border-[#e6a73c] group-hover:scale-110 transition-all duration-300 shadow-lg">
+              <svg class="w-4 h-4 fill-current ml-0.5" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
             </div>
-          </div>
-          <!-- Platform Tag -->
-          <div class="absolute top-3.5 left-3.5 bg-black/75 backdrop-blur-md px-2.5 py-1 rounded-full border border-white/10 text-[9px] font-mono uppercase tracking-[0.22em] text-white/75 group-hover:border-amber-400/40 group-hover:text-amber-300 transition-colors">
-            ${platformLabel}
-          </div>
-          <!-- Center Play Indicator on Hover -->
-          <div class="absolute inset-0 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-300 pointer-events-none">
-            <div class="w-12 h-12 rounded-full bg-amber-400/90 text-black flex items-center justify-center shadow-[0_0_24px_rgba(230,167,60,0.6)] transform group-hover:scale-110 transition-transform">
-              <svg class="w-5 h-5 fill-current ml-0.5" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
-            </div>
-          </div>
-          <div class="absolute top-4 right-4 opacity-0 group-hover:opacity-100 transition-opacity bg-black/80 backdrop-blur-md rounded-full p-2.5 text-amber-400 border border-amber-400/30">
-            <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
-              <path d="M15 3h6v6M10 14L21 3M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6"/>
-            </svg>
           </div>
         </div>
-        <div class="p-4 bg-[#030611] flex justify-between items-center text-[10px] uppercase tracking-widest text-white/50 border-t border-white/5 font-mono">
-          <span>${project.client}</span>
-          <span class="text-amber-400/90">${project.duration}</span>
+
+        <!-- Clean Editorial Card Footer -->
+        <div class="px-5 py-4 bg-[#141311] flex-1 flex flex-col justify-between gap-2 border-t border-white/5">
+          <div class="space-y-1.5">
+            <div class="text-[10px] font-medium uppercase tracking-[0.16em] text-[#d4a253]">
+              ${typeLabel}
+            </div>
+            <h3 class="project-card-title group-hover:text-[#e6a73c] transition-colors line-clamp-2">
+              ${project.title}
+            </h3>
+          </div>
+          <div class="text-xs text-white/45 font-normal pt-0.5">
+            ${creditLabel} &middot; ${platformLabel}
+          </div>
         </div>
       </article>
     `;
@@ -525,6 +550,9 @@ function renderPortfolio(filterCategory = "all") {
   // Re-initialize blur scrub for newly injected cards
   setTimeout(() => {
     initPortfolioCardsBlur();
+    if (typeof ScrollTrigger !== "undefined") {
+      ScrollTrigger.refresh();
+    }
   }, 100);
 }
 
@@ -538,9 +566,16 @@ function initFilterButtons() {
       buttons.forEach(b => b.classList.remove("active"));
       btn.classList.add("active");
       const category = btn.dataset.filter || "all";
-      renderPortfolio(category);
+      renderPortfolio(category, false);
     });
   });
+
+  const showMoreBtn = document.getElementById("btnShowMoreWork");
+  if (showMoreBtn) {
+    showMoreBtn.addEventListener("click", () => {
+      renderPortfolio(activeWorkCategory, true);
+    });
+  }
 }
 
 /* --------------------------------------------------------------------------
