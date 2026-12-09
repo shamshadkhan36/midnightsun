@@ -8,12 +8,12 @@
 
 const portfolioProjects = [
   {
-    "id": "battle-of-sixes-2026",
-    "title": "Battle of Sixes: 2026 T20 World Cup",
+    "id": "abhishek-sharma-t20-phenom",
+    "title": "Abhishek Sharma: The T20 Phenom",
     "typeLabel": "CRICKET",
     "credit": "Sahil Tagotra",
     "featured": true,
-    "tagline": "2026 ICC Men's T20 World Cup \u2014 502+ massive sixes highlight edit.",
+    "tagline": "2026 T20 World Cup montage showcasing Abhishek Sharma's explosive hitting.",
     "category": [
       "sports",
       "digital"
@@ -26,16 +26,16 @@ const portfolioProjects = [
     "year": "2026",
     "duration": "YouTube",
     "platform": "YouTube",
-    "youtubeId": "zCwTyFZ0hHs",
-    "externalUrl": "https://www.youtube.com/watch?v=zCwTyFZ0hHs",
-    "coverImage": "https://img.youtube.com/vi/zCwTyFZ0hHs/hqdefault.jpg",
+    "youtubeId": "ylK0vqdr6nw",
+    "externalUrl": "https://www.youtube.com/watch?v=ylK0vqdr6nw",
+    "coverImage": "https://img.youtube.com/vi/ylK0vqdr6nw/hqdefault.jpg",
     "fallbackCover": "radial-gradient(circle at 50% 45%, rgba(180,120,45,0.28), #120d08 75%)",
-    "synopsis": "The 2026 ICC Men's T20 World Cup is officially the most explosive ever, featuring a massive showcase of 502+ tournament sixes.",
+    "synopsis": "Player montage highlighting Abhishek Sharma's fearless strokeplay during the 2026 T20 World Cup.",
     "technicalSpecs": {
-      "camera": "Tournament Broadcast Feeds",
+      "camera": "4K Broadcast Feeds",
       "aspectRatio": "16:9 Broadcast",
-      "grade": "Sports Broadcast Profile",
-      "sound": "Stereo Broadcast Mix"
+      "grade": "Sports Broadcast",
+      "sound": "Broadcast Audio"
     }
   },
   {
@@ -487,11 +487,11 @@ const portfolioProjects = [
     }
   },
   {
-    "id": "abhishek-sharma-t20-phenom",
-    "title": "Abhishek Sharma: The T20 Phenom",
+    "id": "battle-of-sixes-2026",
+    "title": "Battle of Sixes: 2026 T20 World Cup",
     "typeLabel": "CRICKET",
     "credit": "Sahil Tagotra",
-    "tagline": "2026 T20 World Cup montage showcasing Abhishek Sharma's explosive hitting.",
+    "tagline": "2026 ICC Men's T20 World Cup \u2014 502+ massive sixes highlight edit.",
     "category": [
       "sports",
       "digital"
@@ -504,16 +504,16 @@ const portfolioProjects = [
     "year": "2026",
     "duration": "YouTube",
     "platform": "YouTube",
-    "youtubeId": "ylK0vqdr6nw",
-    "externalUrl": "https://www.youtube.com/watch?v=ylK0vqdr6nw",
-    "coverImage": "https://img.youtube.com/vi/ylK0vqdr6nw/hqdefault.jpg",
+    "youtubeId": "zCwTyFZ0hHs",
+    "externalUrl": "https://www.youtube.com/watch?v=zCwTyFZ0hHs",
+    "coverImage": "https://img.youtube.com/vi/zCwTyFZ0hHs/hqdefault.jpg",
     "fallbackCover": "radial-gradient(circle at 50% 45%, rgba(180,120,45,0.28), #120d08 75%)",
-    "synopsis": "Player montage highlighting Abhishek Sharma's fearless strokeplay during the 2026 T20 World Cup.",
+    "synopsis": "The 2026 ICC Men's T20 World Cup is officially the most explosive ever, featuring a massive showcase of 502+ tournament sixes.",
     "technicalSpecs": {
-      "camera": "4K Broadcast Feeds",
+      "camera": "Tournament Broadcast Feeds",
       "aspectRatio": "16:9 Broadcast",
-      "grade": "Sports Broadcast",
-      "sound": "Broadcast Audio"
+      "grade": "Sports Broadcast Profile",
+      "sound": "Stereo Broadcast Mix"
     }
   },
   {

@@ -730,15 +730,30 @@
           </div>
           <span class="text-[10px] font-mono text-white/50 tracking-widest">4K DCI &bull; 2.39:1</span>
         </div>
-        <div class="relative aspect-video rounded-xl overflow-hidden bg-black border border-white/10">
-          <video 
-            id="showreelVideoPlayer" 
-            class="w-full h-full object-cover" 
-            controls 
-            playsinline>
-            <source src="https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/TearsOfSteel.mp4" type="video/mp4">
-            Your browser does not support HTML5 video.
-          </video>
+        <div class="relative aspect-video rounded-xl overflow-hidden bg-black border border-amber-400/20 flex flex-col items-center justify-center p-6 sm:p-10 text-center">
+          <div class="pointer-events-none absolute inset-0 bg-[radial-gradient(circle_at_center,rgba(230,167,60,0.14),transparent_65%)]"></div>
+          <div class="relative z-10 max-w-lg space-y-4">
+            <img src="assets/images/logo-v2-emblem.png" alt="Midnight Sun Studios" class="h-12 sm:h-14 w-auto mx-auto opacity-90 filter drop-shadow-[0_0_18px_rgba(230,167,60,0.35)]" />
+            <div class="space-y-2">
+              <span class="inline-block text-[10px] font-mono uppercase tracking-[0.45em] text-amber-400/90">
+                Midnight Sun Studios
+              </span>
+              <h4 class="text-2xl sm:text-4xl font-heading font-bold text-white tracking-[0.18em] uppercase">
+                Coming Soon
+              </h4>
+              <p class="text-sm sm:text-base font-light tracking-wider text-amber-300/90">
+                (Edit is in the Process)
+              </p>
+            </div>
+            <p class="text-xs text-white/50 font-light tracking-wide leading-relaxed">
+              Our 2026 Studio Showreel is currently in post-production. Meanwhile, explore our full catalog of films, sports, music videos, commercials, and campaigns.
+            </p>
+            <div class="pt-2">
+              <a href="#works" onclick="closeShowreelModal()" class="btn-primary text-[10px] py-2.5 px-6 tracking-[0.25em]">
+                Explore Our Work
+              </a>
+            </div>
+          </div>
         </div>
       </div>
     </div>
