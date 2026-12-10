@@ -8,6 +8,37 @@
 
 const portfolioProjects = [
   {
+    "id": "virat-vt-song",
+    "title": "Virat VT Song",
+    "typeLabel": "CRICKET",
+    "credit": "Sahil Tagotra",
+    "featured": true,
+    "tagline": "A visual treatment combining music and sports persona for an energetic fan engagement video.",
+    "category": [
+      "sports",
+      "digital"
+    ],
+    "roles": [
+      "Sports Video Editor",
+      "Visual Treatment"
+    ],
+    "client": "Cricket Persona Campaign",
+    "year": "2026",
+    "duration": "YouTube",
+    "platform": "YouTube",
+    "youtubeId": "BlSlIu88CrI",
+    "externalUrl": "https://youtu.be/BlSlIu88CrI",
+    "coverImage": "https://img.youtube.com/vi/BlSlIu88CrI/hqdefault.jpg",
+    "fallbackCover": "radial-gradient(circle at 50% 45%, rgba(180,120,45,0.28), #120d08 75%)",
+    "synopsis": "A visual treatment combining music and sports persona for an energetic fan engagement video.",
+    "technicalSpecs": {
+      "camera": "4K Broadcast Feeds",
+      "aspectRatio": "16:9 Broadcast",
+      "grade": "Sports Broadcast",
+      "sound": "Music & Commentary Mix"
+    }
+  },
+  {
     "id": "abhishek-sharma-t20-phenom",
     "title": "Abhishek Sharma: The T20 Phenom",
     "typeLabel": "CRICKET",
@@ -284,7 +315,6 @@ const portfolioProjects = [
     "title": "Valentine\u2019s Day Teaser \u2014 Red Dress",
     "typeLabel": "DIGITAL TEASER",
     "credit": "Sahil Tagotra",
-    "featured": true,
     "tagline": "Short-form Valentine\u2019s Day teaser capturing romantic visuals and mood.",
     "category": [
       "digital"

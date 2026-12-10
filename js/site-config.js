@@ -15,8 +15,8 @@
       videoUrl: ""
     },
     about: {
-      headline: "A stadium holding its breath. A punchline that lands. A trailer that makes you look up.",
-      closing: "Bring us the idea you’ve been sitting on. We’d like to see it on a screen.",
+      headline: "A STADIUM HOLDING ITS BREATH. A PUNCHLINE THAT LANDS. A TRAILER THAT MAKES YOU LOOK UP.",
+      closing: "BRING US THE IDEA YOU’VE BEEN SITTING ON. WE’D LIKE TO SEE IT ON A SCREEN.",
       stats: [
         { key: "experience", label: "Experience", target: 10, suffix: "y+" },
         { key: "team", label: "Creative Team", target: 10, suffix: "+" },
