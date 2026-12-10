@@ -1,0 +1,501 @@
+<!DOCTYPE html>
+<html lang="en" class="bg-black">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="robots" content="noindex, nofollow" />
+  <title>MIDNIGHT SUN STUDIOS | Studio Admin</title>
+
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/images/favicon.png?v=2" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Lora:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            black: '#000000',
+            void: '#050507',
+            card: '#141311',
+            gold: {
+              400: '#fbbf24',
+              500: '#e6a73c',
+              600: '#d97706',
+            }
+          },
+          fontFamily: {
+            sans: ['Inter', 'sans-serif'],
+            serif: ['Lora', 'Georgia', 'serif'],
+            mono: ['JetBrains Mono', 'monospace'],
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    body { background: #050507; color: #f5f2eb; font-family: 'Inter', sans-serif; }
+    .admin-input {
+      width: 100%;
+      background: rgba(255, 255, 255, 0.04);
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      border-radius: 6px;
+      padding: 0.65rem 0.9rem;
+      color: #ffffff;
+      font-size: 0.875rem;
+      outline: none;
+      transition: border-color 0.2s, background 0.2s;
+    }
+    .admin-input:focus {
+      border-color: #e6a73c;
+      background: rgba(255, 255, 255, 0.06);
+    }
+    .admin-select {
+      width: 100%;
+      background: #121215;
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      border-radius: 6px;
+      padding: 0.65rem 0.9rem;
+      color: #ffffff;
+      font-size: 0.875rem;
+      outline: none;
+    }
+    .admin-select:focus { border-color: #e6a73c; }
+    .admin-btn-gold {
+      background: #e6a73c;
+      color: #000000;
+      font-weight: 700;
+      border-radius: 6px;
+      transition: filter 0.2s, transform 0.15s;
+    }
+    .admin-btn-gold:hover { filter: brightness(1.08); }
+    .admin-btn-ghost {
+      background: rgba(255, 255, 255, 0.04);
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      color: rgba(255, 255, 255, 0.82);
+      border-radius: 6px;
+      transition: border-color 0.2s, color 0.2s, background 0.2s;
+    }
+    .admin-btn-ghost:hover {
+      border-color: rgba(230, 167, 60, 0.55);
+      color: #ffffff;
+      background: rgba(230, 167, 60, 0.08);
+    }
+    .admin-tab.active {
+      background: #e6a73c;
+      color: #000000;
+      border-color: #e6a73c;
+      font-weight: 700;
+    }
+  </style>
+</head>
+<body class="min-h-screen antialiased selection:bg-amber-500/30 selection:text-white">
+
+  <!-- ====================================================================== -->
+  <!-- PASSCODE LOCK SCREEN -->
+  <!-- ====================================================================== -->
+  <div id="adminLockScreen" class="fixed inset-0 z-50 flex items-center justify-center bg-black px-6">
+    <div class="pointer-events-none absolute inset-0 bg-[radial-gradient(circle_at_center,rgba(230,167,60,0.12),transparent_60%)]"></div>
+    <form id="adminUnlockForm" class="relative z-10 w-full max-w-md rounded-xl border border-white/10 bg-[#0d0d10] p-8 shadow-2xl space-y-6">
+      <div class="text-center space-y-3">
+        <img src="assets/images/logo-v2-emblem.png" alt="Midnight Sun Studios" class="h-12 w-auto mx-auto opacity-95" />
+        <div class="text-[10px] font-mono uppercase tracking-[0.4em] text-amber-400/80">Restricted Console</div>
+        <h1 class="text-2xl font-bold tracking-tight text-white">Studio Admin Access</h1>
+        <p class="text-xs text-white/50">Enter your studio passcode to manage works, sections, and publishing.</p>
+      </div>
+
+      <div class="space-y-2">
+        <label for="adminPasscodeInput" class="block text-[10px] font-mono uppercase tracking-widest text-white/50">Passcode</label>
+        <input id="adminPasscodeInput" type="password" autocomplete="current-password" required placeholder="Enter passcode" class="admin-input text-center tracking-widest" />
+        <p id="adminLockError" class="hidden text-xs text-red-400 text-center pt-1">Incorrect passcode. Please try again.</p>
+      </div>
+
+      <button type="submit" class="admin-btn-gold w-full py-3 text-xs uppercase tracking-[0.22em]">
+        Unlock Studio Panel
+      </button>
+    </form>
+  </div>
+
+  <!-- ====================================================================== -->
+  <!-- ADMIN WORKSPACE -->
+  <!-- ====================================================================== -->
+  <div id="adminDashboard" class="hidden min-h-screen flex flex-col">
+
+    <!-- Top Header Bar -->
+    <header class="sticky top-0 z-30 border-b border-white/10 bg-[#09090c]/95 backdrop-blur-md">
+      <div class="max-w-7xl mx-auto px-4 sm:px-8 py-4 flex flex-wrap items-center justify-between gap-4">
+        <div class="flex items-center gap-3.5">
+          <img src="assets/images/logo-v2-emblem.png" alt="Midnight Sun Studios" class="h-8 w-auto" />
+          <div>
+            <div class="text-[10px] font-mono uppercase tracking-[0.35em] text-amber-400">Midnight Sun Studios</div>
+            <h1 class="text-sm sm:text-base font-bold text-white tracking-wide">Portfolio &amp; Content Admin</h1>
+          </div>
+        </div>
+
+        <div class="flex flex-wrap items-center gap-2.5">
+          <span id="draftStatusBadge" class="hidden px-3 py-1.5 rounded-full bg-amber-400/15 border border-amber-400/35 text-[10px] font-mono uppercase tracking-wider text-amber-300">
+            Local Preview Active
+          </span>
+          <a href="index.html" target="_blank" rel="noopener" class="admin-btn-ghost px-3.5 py-2 text-xs font-medium inline-flex items-center gap-1.5">
+            <span>Preview Site</span>
+            <svg width="13" height="13" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6M15 3h6v6M10 14L21 3"/></svg>
+          </a>
+          <button id="btnSaveLocalPreview" class="admin-btn-ghost px-3.5 py-2 text-xs font-medium">
+            Save Preview
+          </button>
+          <button id="btnOpenPublishModal" class="admin-btn-gold px-4 py-2 text-xs uppercase tracking-wider">
+            Publish / Export
+          </button>
+          <button id="btnLockAdmin" title="Lock Admin" class="admin-btn-ghost px-3 py-2 text-xs text-white/60">
+            Lock
+          </button>
+        </div>
+      </div>
+
+      <!-- Primary Navigation Tabs -->
+      <div class="max-w-7xl mx-auto px-4 sm:px-8 pb-3 flex items-center gap-2 overflow-x-auto">
+        <button class="admin-tab active admin-btn-ghost px-4 py-1.5 text-xs" data-admin-panel="works">Works Catalog</button>
+        <button class="admin-tab admin-btn-ghost px-4 py-1.5 text-xs" data-admin-panel="settings">About, Showreel &amp; Contact</button>
+      </div>
+    </header>
+
+    <!-- Main Container -->
+    <main class="max-w-7xl w-full mx-auto px-4 sm:px-8 py-8 flex-1 space-y-8">
+
+      <!-- ================================================================== -->
+      <!-- PANEL 1: WORKS CATALOG -->
+      <!-- ================================================================== -->
+      <section id="panelWorks" class="space-y-6">
+
+        <!-- Metrics Strip -->
+        <div class="grid grid-cols-2 sm:grid-cols-5 gap-3">
+          <div class="rounded-lg border border-white/10 bg-[#111013] p-4">
+            <div class="text-[10px] font-mono uppercase tracking-wider text-white/45">Total Works</div>
+            <div id="statTotalWorks" class="text-2xl font-bold text-white mt-1">0</div>
+          </div>
+          <div class="rounded-lg border border-amber-400/25 bg-[#141311] p-4">
+            <div class="text-[10px] font-mono uppercase tracking-wider text-amber-300/80">In "All work"</div>
+            <div id="statFeaturedWorks" class="text-2xl font-bold text-amber-400 mt-1">0 / 10</div>
+          </div>
+          <div class="rounded-lg border border-white/10 bg-[#111013] p-4">
+            <div class="text-[10px] font-mono uppercase tracking-wider text-white/45">YouTube</div>
+            <div id="statYoutubeWorks" class="text-2xl font-bold text-white mt-1">0</div>
+          </div>
+          <div class="rounded-lg border border-white/10 bg-[#111013] p-4">
+            <div class="text-[10px] font-mono uppercase tracking-wider text-white/45">Facebook</div>
+            <div id="statFacebookWorks" class="text-2xl font-bold text-white mt-1">0</div>
+          </div>
+          <div class="rounded-lg border border-white/10 bg-[#111013] p-4">
+            <div class="text-[10px] font-mono uppercase tracking-wider text-white/45">Instagram</div>
+            <div id="statInstagramWorks" class="text-2xl font-bold text-white mt-1">0</div>
+          </div>
+        </div>
+
+        <!-- Toolbar: Search + Filter + Add Work -->
+        <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-4 rounded-lg border border-white/10 bg-[#101013] p-4">
+          <div class="flex flex-wrap items-center gap-2">
+            <button class="admin-work-filter active admin-tab admin-btn-ghost px-3 py-1.5 text-xs" data-cat="all">All (<span data-count="all">0</span>)</button>
+            <button class="admin-work-filter admin-btn-ghost px-3 py-1.5 text-xs" data-cat="featured">All work Mix (<span data-count="featured">0</span>)</button>
+            <button class="admin-work-filter admin-btn-ghost px-3 py-1.5 text-xs" data-cat="films">Films</button>
+            <button class="admin-work-filter admin-btn-ghost px-3 py-1.5 text-xs" data-cat="sports">Sports</button>
+            <button class="admin-work-filter admin-btn-ghost px-3 py-1.5 text-xs" data-cat="commercials">Commercials</button>
+            <button class="admin-work-filter admin-btn-ghost px-3 py-1.5 text-xs" data-cat="songs">Music</button>
+            <button class="admin-work-filter admin-btn-ghost px-3 py-1.5 text-xs" data-cat="digital">Digital</button>
+            <button class="admin-work-filter admin-btn-ghost px-3 py-1.5 text-xs" data-cat="political">Political</button>
+          </div>
+
+          <div class="flex items-center gap-3">
+            <input id="adminSearchInput" type="search" placeholder="Search title, client, credit..." class="admin-input sm:w-64" />
+            <button id="btnAddNewWork" class="admin-btn-gold px-4 py-2.5 text-xs uppercase tracking-wider shrink-0">
+              + Add Work
+            </button>
+          </div>
+        </div>
+
+        <!-- Works List -->
+        <div id="adminWorksList" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5">
+          <!-- Rendered by js/admin.js -->
+        </div>
+      </section>
+
+      <!-- ================================================================== -->
+      <!-- PANEL 2: ABOUT, SHOWREEL & CONTACT SETTINGS -->
+      <!-- ================================================================== -->
+      <section id="panelSettings" class="hidden space-y-6">
+
+        <!-- Showreel Settings -->
+        <div class="rounded-xl border border-white/10 bg-[#101013] p-6 space-y-5">
+          <div class="flex items-center justify-between border-b border-white/10 pb-3">
+            <div>
+              <h2 class="text-base font-bold text-white">Showreel Modal Settings</h2>
+              <p class="text-xs text-white/50">Control what opens when visitors click "Watch Reel" or "Who We Are/Showreel".</p>
+            </div>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+            <div class="space-y-1.5">
+              <label class="text-[10px] font-mono uppercase tracking-wider text-white/50">Display Mode</label>
+              <select id="cfgShowreelMode" class="admin-select">
+                <option value="coming_soon">Coming Soon (Edit is in the Process)</option>
+                <option value="youtube">YouTube Video / Link</option>
+                <option value="video">Direct MP4 Video URL</option>
+              </select>
+            </div>
+            <div class="space-y-1.5">
+              <label class="text-[10px] font-mono uppercase tracking-wider text-white/50">Coming Soon Heading</label>
+              <input id="cfgShowreelHeading" type="text" class="admin-input" />
+            </div>
+            <div class="space-y-1.5">
+              <label class="text-[10px] font-mono uppercase tracking-wider text-white/50">Coming Soon Subtext</label>
+              <input id="cfgShowreelSubtext" type="text" class="admin-input" />
+            </div>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+            <div class="space-y-1.5">
+              <label class="text-[10px] font-mono uppercase tracking-wider text-white/50">Live Showreel URL (YouTube or MP4)</label>
+              <input id="cfgShowreelUrl" type="url" placeholder="https://www.youtube.com/watch?v=..." class="admin-input" />
+            </div>
+            <div class="space-y-1.5">
+              <label class="text-[10px] font-mono uppercase tracking-wider text-white/50">Coming Soon Description</label>
+              <input id="cfgShowreelDesc" type="text" class="admin-input" />
+            </div>
+          </div>
+        </div>
+
+        <!-- About Us & Metrics -->
+        <div class="rounded-xl border border-white/10 bg-[#101013] p-6 space-y-5">
+          <div class="border-b border-white/10 pb-3">
+            <h2 class="text-base font-bold text-white">About Us &amp; Studio Stats</h2>
+            <p class="text-xs text-white/50">Update the About Us headline, closing line, and the 6 yellow metric counters.</p>
+          </div>
+
+          <div class="grid grid-cols-1 gap-4">
+            <div class="space-y-1.5">
+              <label class="text-[10px] font-mono uppercase tracking-wider text-white/50">About Us Headline</label>
+              <input id="cfgAboutHeadline" type="text" class="admin-input" />
+            </div>
+            <div class="space-y-1.5">
+              <label class="text-[10px] font-mono uppercase tracking-wider text-white/50">About Us Closing Line</label>
+              <input id="cfgAboutClosing" type="text" class="admin-input" />
+            </div>
+          </div>
+
+          <div id="cfgAboutStatsGrid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 pt-2">
+            <!-- Rendered by js/admin.js -->
+          </div>
+        </div>
+
+        <!-- Pagination & Contact Info -->
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-6">
+          <div class="rounded-xl border border-white/10 bg-[#101013] p-6 space-y-4">
+            <div class="border-b border-white/10 pb-3">
+              <h2 class="text-base font-bold text-white">Portfolio Display Limits</h2>
+            </div>
+            <div class="grid grid-cols-2 gap-4">
+              <div class="space-y-1.5">
+                <label class="text-[10px] font-mono uppercase tracking-wider text-white/50">"All work" Limit</label>
+                <input id="cfgAllWorkLimit" type="number" min="1" max="60" class="admin-input" />
+              </div>
+              <div class="space-y-1.5">
+                <label class="text-[10px] font-mono uppercase tracking-wider text-white/50">Section Initial Limit</label>
+                <input id="cfgSectionLimit" type="number" min="1" max="60" class="admin-input" />
+              </div>
+            </div>
+          </div>
+
+          <div class="rounded-xl border border-white/10 bg-[#101013] p-6 space-y-4">
+            <div class="border-b border-white/10 pb-3">
+              <h2 class="text-base font-bold text-white">Contact &amp; Social URLs</h2>
+            </div>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+              <div class="space-y-1 sm:col-span-2">
+                <label class="text-[10px] font-mono uppercase tracking-wider text-white/50">Studio Email</label>
+                <input id="cfgContactEmail" type="email" class="admin-input" />
+              </div>
+              <div class="space-y-1">
+                <label class="text-[10px] font-mono uppercase tracking-wider text-white/50">Instagram</label>
+                <input id="cfgSocialInstagram" type="url" class="admin-input" />
+              </div>
+              <div class="space-y-1">
+                <label class="text-[10px] font-mono uppercase tracking-wider text-white/50">Behance</label>
+                <input id="cfgSocialBehance" type="url" class="admin-input" />
+              </div>
+              <div class="space-y-1">
+                <label class="text-[10px] font-mono uppercase tracking-wider text-white/50">Vimeo</label>
+                <input id="cfgSocialVimeo" type="url" class="admin-input" />
+              </div>
+              <div class="space-y-1">
+                <label class="text-[10px] font-mono uppercase tracking-wider text-white/50">LinkedIn</label>
+                <input id="cfgSocialLinkedin" type="url" class="admin-input" />
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="flex flex-wrap justify-end gap-3">
+          <button id="btnApplySettingsPreview" class="admin-btn-gold px-5 py-2.5 text-xs uppercase tracking-wider">
+            Save Settings to Preview
+          </button>
+        </div>
+      </section>
+
+    </main>
+  </div>
+
+  <!-- ====================================================================== -->
+  <!-- ADD / EDIT WORK MODAL -->
+  <!-- ====================================================================== -->
+  <div id="workEditorOverlay" class="hidden fixed inset-0 z-50 bg-black/85 backdrop-blur-md flex items-center justify-center p-4 overflow-y-auto">
+    <div class="w-full max-w-2xl rounded-xl border border-white/15 bg-[#0e0e11] p-6 sm:p-8 space-y-5 my-8">
+      <div class="flex items-center justify-between border-b border-white/10 pb-3">
+        <h3 id="workEditorTitle" class="text-lg font-bold text-white">Add Work</h3>
+        <button id="btnCloseWorkEditor" class="text-white/50 hover:text-white text-xl leading-none px-2">&times;</button>
+      </div>
+
+      <form id="workEditorForm" class="space-y-4">
+        <input type="hidden" id="editWorkIndex" value="-1" />
+
+        <div class="space-y-1.5">
+          <label class="text-[10px] font-mono uppercase tracking-wider text-amber-300/90">Video URL (YouTube / Instagram Reel / Facebook Video) *</label>
+          <div class="flex gap-2">
+            <input id="workUrlInput" type="url" required placeholder="https://www.youtube.com/watch?v=..." class="admin-input" />
+            <button type="button" id="btnParseWorkUrl" class="admin-btn-ghost px-3 py-2 text-xs shrink-0">Detect</button>
+          </div>
+          <p id="workUrlDetectedInfo" class="text-[11px] font-mono text-white/45"></p>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+          <div class="space-y-1.5">
+            <label class="text-[10px] font-mono uppercase tracking-wider text-white/50">Work Title *</label>
+            <input id="workTitleInput" type="text" required placeholder="e.g. Abhishek Sharma: The T20 Phenom" class="admin-input" />
+          </div>
+          <div class="space-y-1.5">
+            <label class="text-[10px] font-mono uppercase tracking-wider text-white/50">Card Eyebrow Label *</label>
+            <input id="workTypeLabelInput" type="text" required placeholder="CRICKET / FILM PROMO / TV COMMERCIAL" class="admin-input uppercase" />
+          </div>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+          <div class="space-y-1.5">
+            <label class="text-[10px] font-mono uppercase tracking-wider text-white/50">Credit *</label>
+            <input id="workCreditInput" type="text" required list="creditPresets" placeholder="Sahil Tagotra" class="admin-input" />
+            <datalist id="creditPresets">
+              <option value="Sahil Tagotra"></option>
+              <option value="Nikhil Ingle"></option>
+              <option value="Midnight Sun Studios"></option>
+            </datalist>
+          </div>
+          <div class="space-y-1.5">
+            <label class="text-[10px] font-mono uppercase tracking-wider text-white/50">Client / Brand</label>
+            <input id="workClientInput" type="text" placeholder="ICC / Zee Studios / Tuborg" class="admin-input" />
+          </div>
+          <div class="space-y-1.5">
+            <label class="text-[10px] font-mono uppercase tracking-wider text-white/50">Year</label>
+            <input id="workYearInput" type="text" placeholder="2026" class="admin-input" />
+          </div>
+        </div>
+
+        <div class="space-y-1.5">
+          <label class="text-[10px] font-mono uppercase tracking-wider text-white/50">Section Categories *</label>
+          <div class="flex flex-wrap gap-3 pt-1 text-xs">
+            <label class="inline-flex items-center gap-1.5 cursor-pointer"><input type="checkbox" name="workCat" value="films" class="accent-amber-400" /> Films</label>
+            <label class="inline-flex items-center gap-1.5 cursor-pointer"><input type="checkbox" name="workCat" value="sports" class="accent-amber-400" /> Sports</label>
+            <label class="inline-flex items-center gap-1.5 cursor-pointer"><input type="checkbox" name="workCat" value="commercials" class="accent-amber-400" /> Commercials</label>
+            <label class="inline-flex items-center gap-1.5 cursor-pointer"><input type="checkbox" name="workCat" value="songs" class="accent-amber-400" /> Music</label>
+            <label class="inline-flex items-center gap-1.5 cursor-pointer"><input type="checkbox" name="workCat" value="digital" class="accent-amber-400" /> Digital</label>
+            <label class="inline-flex items-center gap-1.5 cursor-pointer"><input type="checkbox" name="workCat" value="political" class="accent-amber-400" /> Political</label>
+          </div>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 items-center">
+          <div class="space-y-1.5">
+            <label class="text-[10px] font-mono uppercase tracking-wider text-white/50">Custom Thumbnail Path/URL (optional)</label>
+            <input id="workThumbInput" type="text" placeholder="Auto for YouTube, or assets/images/thumbnails/..." class="admin-input" />
+          </div>
+          <div class="pt-4">
+            <label class="inline-flex items-center gap-2.5 cursor-pointer text-sm text-amber-300 font-medium">
+              <input id="workFeaturedInput" type="checkbox" class="w-4 h-4 accent-amber-400" />
+              <span>Feature in "All work" (top 10 mix)</span>
+            </label>
+          </div>
+        </div>
+
+        <div class="space-y-1.5">
+          <label class="text-[10px] font-mono uppercase tracking-wider text-white/50">Tagline / Short Description</label>
+          <textarea id="workTaglineInput" rows="2" placeholder="Brief summary shown inside the modal..." class="admin-input"></textarea>
+        </div>
+
+        <div class="flex justify-end gap-3 pt-3 border-t border-white/10">
+          <button type="button" id="btnCancelWorkEditor" class="admin-btn-ghost px-4 py-2 text-xs">Cancel</button>
+          <button type="submit" class="admin-btn-gold px-5 py-2 text-xs uppercase tracking-wider">Save Work</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- ====================================================================== -->
+  <!-- PUBLISH / EXPORT MODAL -->
+  <!-- ====================================================================== -->
+  <div id="publishModalOverlay" class="hidden fixed inset-0 z-50 bg-black/85 backdrop-blur-md flex items-center justify-center p-4 overflow-y-auto">
+    <div class="w-full max-w-xl rounded-xl border border-white/15 bg-[#0e0e11] p-6 sm:p-8 space-y-6 my-8">
+      <div class="flex items-center justify-between border-b border-white/10 pb-3">
+        <div>
+          <h3 class="text-lg font-bold text-white">Publish &amp; Export Changes</h3>
+          <p class="text-xs text-white/50">Push directly to GitHub or download updated JS files.</p>
+        </div>
+        <button id="btnClosePublishModal" class="text-white/50 hover:text-white text-xl leading-none px-2">&times;</button>
+      </div>
+
+      <!-- Direct GitHub Push -->
+      <div class="space-y-4 rounded-lg border border-amber-400/20 bg-amber-400/[0.03] p-4">
+        <div class="text-xs font-semibold text-amber-300 uppercase tracking-wider">Option 1: Push Live to GitHub Repository</div>
+        <div class="grid grid-cols-2 gap-3">
+          <div class="space-y-1">
+            <label class="text-[10px] font-mono uppercase tracking-wider text-white/50">Repository (owner/name)</label>
+            <input id="ghRepoInput" type="text" value="shamshadkhan36/midnightsun" class="admin-input text-xs font-mono" />
+          </div>
+          <div class="space-y-1">
+            <label class="text-[10px] font-mono uppercase tracking-wider text-white/50">Branch</label>
+            <input id="ghBranchInput" type="text" value="main" class="admin-input text-xs font-mono" />
+          </div>
+        </div>
+        <div class="space-y-1">
+          <label class="text-[10px] font-mono uppercase tracking-wider text-white/50">GitHub Personal Access Token (contents:write)</label>
+          <input id="ghTokenInput" type="password" placeholder="ghp_... (stored only in this browser session)" class="admin-input text-xs font-mono" />
+        </div>
+        <div class="space-y-1">
+          <label class="text-[10px] font-mono uppercase tracking-wider text-white/50">Commit Message</label>
+          <input id="ghCommitInput" type="text" value="Update portfolio works and studio config via Admin" class="admin-input text-xs" />
+        </div>
+        <button id="btnPublishGithub" class="admin-btn-gold w-full py-2.5 text-xs uppercase tracking-wider">
+          Publish Live to GitHub
+        </button>
+        <p id="ghPublishStatus" class="hidden text-xs font-mono pt-1"></p>
+      </div>
+
+      <!-- Download / Reset -->
+      <div class="space-y-3">
+        <div class="text-xs font-semibold text-white/80 uppercase tracking-wider">Option 2: Download Updated Files</div>
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+          <button id="btnDownloadPortfolioJs" class="admin-btn-ghost py-2.5 px-4 text-xs font-mono">Download portfolio-data.js</button>
+          <button id="btnDownloadSiteConfigJs" class="admin-btn-ghost py-2.5 px-4 text-xs font-mono">Download site-config.js</button>
+        </div>
+        <div class="pt-2 border-t border-white/10 flex items-center justify-between">
+          <span class="text-[11px] text-white/45">Discard local browser draft &amp; reload repo defaults:</span>
+          <button id="btnResetDraft" class="text-xs text-red-400 hover:text-red-300 font-mono underline">Reset Preview</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast -->
+  <div id="adminToast" class="hidden fixed bottom-6 right-6 z-50 rounded-lg border border-amber-400/50 bg-[#141311] px-4 py-3 text-xs font-mono text-white shadow-2xl"></div>
+
+  <script src="js/portfolio-data.js"></script>
+  <script src="js/site-config.js"></script>
+  <script src="js/admin.js"></script>
+</body>
+</html>

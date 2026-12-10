@@ -217,7 +217,7 @@
           <h2 class="text-xs uppercase tracking-[0.6em] text-amber-400/80 font-mono">
             About Us
           </h2>
-          <h3 class="text-2xl sm:text-4xl md:text-[42px] font-heading font-bold text-white tracking-tight leading-tight max-w-4xl mx-auto">
+          <h3 id="aboutHeadline" class="text-2xl sm:text-4xl md:text-[42px] font-heading font-bold text-white tracking-tight leading-tight max-w-4xl mx-auto">
             A stadium holding its breath. A punchline that lands. A trailer that makes you look up.
           </h3>
         </div>
@@ -231,7 +231,7 @@
             Some days we’re working out how to fit a whole story into fifteen seconds. Other days we’re arguing, quite happily, over what happens in one of them. Our creative, production and post teams work together from the first treatment to the final delivery, whether it’s a film campaign, a sports promo, a commercial, a music video or a digital film.
           </p>
 
-          <p class="text-base sm:text-lg font-normal leading-relaxed tracking-wide text-amber-300/95">
+          <p id="aboutClosing" class="text-base sm:text-lg font-normal leading-relaxed tracking-wide text-amber-300/95">
             Bring us the idea you’ve been sitting on. We’d like to see it on a screen.
           </p>
         </div>
@@ -239,28 +239,28 @@
 
       <!-- 3x2 Studio Metrics Grid (Centered, White Tags + Yellow Numbers) -->
       <div class="grid grid-cols-2 sm:grid-cols-3 gap-x-8 gap-y-10 pt-10 border-t border-white/10 max-w-4xl mx-auto text-center">
-        <div class="space-y-2">
-          <div class="text-xs sm:text-sm font-normal tracking-wide text-white">Experience</div>
+        <div class="space-y-2" data-stat-key="experience">
+          <div class="text-xs sm:text-sm font-normal tracking-wide text-white" data-stat-label>Experience</div>
           <div class="counter-number text-4xl sm:text-5xl font-bold tracking-tight text-amber-400 font-heading" data-target="10" data-suffix="y+">10y+</div>
         </div>
-        <div class="space-y-2">
-          <div class="text-xs sm:text-sm font-normal tracking-wide text-white">Creative Team</div>
+        <div class="space-y-2" data-stat-key="team">
+          <div class="text-xs sm:text-sm font-normal tracking-wide text-white" data-stat-label>Creative Team</div>
           <div class="counter-number text-4xl sm:text-5xl font-bold tracking-tight text-amber-400 font-heading" data-target="10" data-suffix="+">10+</div>
         </div>
-        <div class="space-y-2">
-          <div class="text-xs sm:text-sm font-normal tracking-wide text-white">AVs</div>
+        <div class="space-y-2" data-stat-key="avs">
+          <div class="text-xs sm:text-sm font-normal tracking-wide text-white" data-stat-label>AVs</div>
           <div class="counter-number text-4xl sm:text-5xl font-bold tracking-tight text-amber-400 font-heading" data-target="50" data-suffix="+">50+</div>
         </div>
-        <div class="space-y-2">
-          <div class="text-xs sm:text-sm font-normal tracking-wide text-white">Promos</div>
+        <div class="space-y-2" data-stat-key="promos">
+          <div class="text-xs sm:text-sm font-normal tracking-wide text-white" data-stat-label>Promos</div>
           <div class="counter-number text-4xl sm:text-5xl font-bold tracking-tight text-amber-400 font-heading" data-target="186" data-suffix="+">186+</div>
         </div>
-        <div class="space-y-2">
-          <div class="text-xs sm:text-sm font-normal tracking-wide text-white">Shoots</div>
+        <div class="space-y-2" data-stat-key="shoots">
+          <div class="text-xs sm:text-sm font-normal tracking-wide text-white" data-stat-label>Shoots</div>
           <div class="counter-number text-4xl sm:text-5xl font-bold tracking-tight text-amber-400 font-heading" data-target="40" data-suffix="+">40+</div>
         </div>
-        <div class="space-y-2">
-          <div class="text-xs sm:text-sm font-normal tracking-wide text-white">VFX</div>
+        <div class="space-y-2" data-stat-key="vfx">
+          <div class="text-xs sm:text-sm font-normal tracking-wide text-white" data-stat-label>VFX</div>
           <div class="counter-number text-4xl sm:text-5xl font-bold tracking-tight text-amber-400 font-heading" data-target="13" data-suffix="+">13+</div>
         </div>
       </div>
@@ -609,6 +609,7 @@
           Ready to begin?
         </h2>
         <a 
+          id="contactEmailLink"
           href="mailto:contact@midnightsunstudios.com" 
           class="block text-4xl sm:text-6xl md:text-7xl font-bold tracking-[0.16em] text-white hover:text-amber-300 transition-colors uppercase font-heading"
         >
@@ -673,16 +674,16 @@
 
       <!-- Social Channels -->
       <div class="grid grid-cols-2 sm:grid-cols-4 gap-6 text-center pt-8">
-        <a href="https://instagram.com" target="_blank" rel="noopener" class="text-[10px] uppercase tracking-[0.6em] text-white/40 hover:text-amber-300 transition-colors">
+        <a data-social="instagram" href="https://instagram.com" target="_blank" rel="noopener" class="text-[10px] uppercase tracking-[0.6em] text-white/40 hover:text-amber-300 transition-colors">
           Instagram
         </a>
-        <a href="https://behance.net" target="_blank" rel="noopener" class="text-[10px] uppercase tracking-[0.6em] text-white/40 hover:text-amber-300 transition-colors">
+        <a data-social="behance" href="https://behance.net" target="_blank" rel="noopener" class="text-[10px] uppercase tracking-[0.6em] text-white/40 hover:text-amber-300 transition-colors">
           Behance
         </a>
-        <a href="https://vimeo.com" target="_blank" rel="noopener" class="text-[10px] uppercase tracking-[0.6em] text-white/40 hover:text-amber-300 transition-colors">
+        <a data-social="vimeo" href="https://vimeo.com" target="_blank" rel="noopener" class="text-[10px] uppercase tracking-[0.6em] text-white/40 hover:text-amber-300 transition-colors">
           Vimeo
         </a>
-        <a href="https://linkedin.com" target="_blank" rel="noopener" class="text-[10px] uppercase tracking-[0.6em] text-white/40 hover:text-amber-300 transition-colors">
+        <a data-social="linkedin" href="https://linkedin.com" target="_blank" rel="noopener" class="text-[10px] uppercase tracking-[0.6em] text-white/40 hover:text-amber-300 transition-colors">
           LinkedIn
         </a>
       </div>
@@ -732,28 +733,30 @@
           </div>
           <span class="text-[10px] font-mono text-white/50 tracking-widest">4K DCI &bull; 2.39:1</span>
         </div>
-        <div class="relative aspect-video rounded-xl overflow-hidden bg-black border border-amber-400/20 flex flex-col items-center justify-center p-6 sm:p-10 text-center">
-          <div class="pointer-events-none absolute inset-0 bg-[radial-gradient(circle_at_center,rgba(230,167,60,0.14),transparent_65%)]"></div>
-          <div class="relative z-10 max-w-lg space-y-4">
-            <img src="assets/images/logo-v2-emblem.png" alt="Midnight Sun Studios" class="h-12 sm:h-14 w-auto mx-auto opacity-90 filter drop-shadow-[0_0_18px_rgba(230,167,60,0.35)]" />
-            <div class="space-y-2">
-              <span class="inline-block text-[10px] font-mono uppercase tracking-[0.45em] text-amber-400/90">
-                Midnight Sun Studios
-              </span>
-              <h4 class="text-2xl sm:text-4xl font-heading font-bold text-white tracking-[0.18em] uppercase">
-                Coming Soon
-              </h4>
-              <p class="text-sm sm:text-base font-light tracking-wider text-amber-300/90">
-                (Edit is in the Process)
+        <div id="showreelMediaContainer">
+          <div class="relative aspect-video rounded-xl overflow-hidden bg-black border border-amber-400/20 flex flex-col items-center justify-center p-6 sm:p-10 text-center">
+            <div class="pointer-events-none absolute inset-0 bg-[radial-gradient(circle_at_center,rgba(230,167,60,0.14),transparent_65%)]"></div>
+            <div class="relative z-10 max-w-lg space-y-4">
+              <img src="assets/images/logo-v2-emblem.png" alt="Midnight Sun Studios" class="h-12 sm:h-14 w-auto mx-auto opacity-90 filter drop-shadow-[0_0_18px_rgba(230,167,60,0.35)]" />
+              <div class="space-y-2">
+                <span class="inline-block text-[10px] font-mono uppercase tracking-[0.45em] text-amber-400/90">
+                  Midnight Sun Studios
+                </span>
+                <h4 data-showreel-heading class="text-2xl sm:text-4xl font-heading font-bold text-white tracking-[0.18em] uppercase">
+                  Coming Soon
+                </h4>
+                <p data-showreel-subtext class="text-sm sm:text-base font-light tracking-wider text-amber-300/90">
+                  (Edit is in the Process)
+                </p>
+              </div>
+              <p data-showreel-desc class="text-xs text-white/50 font-light tracking-wide leading-relaxed">
+                Our 2026 Studio Showreel is currently in post-production. Meanwhile, explore our full catalog of films, sports, music videos, commercials, and campaigns.
               </p>
-            </div>
-            <p class="text-xs text-white/50 font-light tracking-wide leading-relaxed">
-              Our 2026 Studio Showreel is currently in post-production. Meanwhile, explore our full catalog of films, sports, music videos, commercials, and campaigns.
-            </p>
-            <div class="pt-2">
-              <a href="#works" onclick="closeShowreelModal()" class="btn-primary text-[10px] py-2.5 px-6 tracking-[0.25em]">
-                Explore Our Work
-              </a>
+              <div class="pt-2">
+                <a href="#works" onclick="closeShowreelModal()" class="btn-primary text-[10px] py-2.5 px-6 tracking-[0.25em]">
+                  Explore Our Work
+                </a>
+              </div>
             </div>
           </div>
         </div>
@@ -774,6 +777,7 @@
   <script src="js/gsap.min.js"></script>
   <script src="js/ScrollTrigger.min.js"></script>
   <script src="js/portfolio-data.js"></script>
+  <script src="js/site-config.js"></script>
   <script src="js/color-slider.js"></script>
   <script src="js/modal.js"></script>
   <script src="js/main.js"></script>

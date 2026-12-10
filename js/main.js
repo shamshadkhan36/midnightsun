@@ -4,6 +4,9 @@
    ========================================================================== */
 
 document.addEventListener("DOMContentLoaded", () => {
+  if (typeof window.applyAdminDraftIfPresent === "function") {
+    window.applyAdminDraftIfPresent();
+  }
   initLenisSmoothScroll();
   initCustomCursor();
   initHeroEntranceAnimation();
@@ -450,14 +453,15 @@ function initSpatialProcessNodes() {
    6. PORTFOLIO GRID & RENDERING
    -------------------------------------------------------------------------- */
 let activeWorkCategory = "all";
-const ALL_WORK_LIMIT = 10;
-const SECTION_INITIAL_LIMIT = 6;
 
 function renderPortfolio(filterCategory = "all", expandAll = false) {
   const container = document.getElementById("portfolioGrid");
   const showMoreWrap = document.getElementById("portfolioShowMoreWrap");
   const showMoreBtn = document.getElementById("btnShowMoreWork");
   if (!container) return;
+
+  const allWorkLimit = (window.siteConfig && Number(window.siteConfig.allWorkLimit)) || 10;
+  const sectionInitialLimit = (window.siteConfig && Number(window.siteConfig.sectionInitialLimit)) || 6;
 
   activeWorkCategory = filterCategory;
   const projects = window.portfolioProjects || [];
@@ -466,11 +470,11 @@ function renderPortfolio(filterCategory = "all", expandAll = false) {
 
   if (filterCategory === "all") {
     const featured = projects.filter(p => p.featured === true);
-    filtered = (featured.length ? featured : projects).slice(0, ALL_WORK_LIMIT);
+    filtered = (featured.length ? featured : projects).slice(0, allWorkLimit);
     visibleProjects = filtered;
   } else {
     filtered = projects.filter(p => p.category.includes(filterCategory));
-    visibleProjects = expandAll ? filtered : filtered.slice(0, SECTION_INITIAL_LIMIT);
+    visibleProjects = expandAll ? filtered : filtered.slice(0, sectionInitialLimit);
   }
 
   if (showMoreWrap && showMoreBtn) {
