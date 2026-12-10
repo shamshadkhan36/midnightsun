@@ -149,7 +149,7 @@ const portfolioProjects = [
     "instagramCode": "DV4-gnJCGQ4",
     "instagramUrl": "https://www.instagram.com/reel/DV4-gnJCGQ4/",
     "externalUrl": "https://www.instagram.com/reel/DV4-gnJCGQ4/?utm_source=ig_web_copy_link&igsh=MzRlODBiNWFlZA==",
-    "coverImage": "",
+    "coverImage": "assets/images/thumbnails/midnight-sun-studios-reel-1.jpg",
     "fallbackCover": "radial-gradient(circle at 50% 45%, rgba(175,118,45,0.34), #110c07 78%)",
     "synopsis": "Short-form vertical reel produced for Instagram, driven by tight audio hooks and mobile-first framing.",
     "technicalSpecs": {
@@ -805,7 +805,7 @@ const portfolioProjects = [
     "platform": "Facebook",
     "facebookUrl": "https://www.facebook.com/IndianSuperLeague/videos/2012335972398145/",
     "externalUrl": "https://www.facebook.com/IndianSuperLeague/videos/2012335972398145/",
-    "coverImage": "",
+    "coverImage": "assets/images/thumbnails/isl-chennaiyin-vs-fc-goa.jpg",
     "fallbackCover": "radial-gradient(circle at 50% 45%, rgba(175,118,45,0.34), #110c07 78%)",
     "synopsis": "Official Indian Super League promotional video for Chennaiyin FC vs FC Goa.",
     "technicalSpecs": {
@@ -834,7 +834,7 @@ const portfolioProjects = [
     "platform": "Facebook",
     "facebookUrl": "https://www.facebook.com/IndianSuperLeague/videos/918222628377131/",
     "externalUrl": "https://www.facebook.com/IndianSuperLeague/videos/918222628377131/",
-    "coverImage": "",
+    "coverImage": "assets/images/thumbnails/isl-kbfc-vs-atk.jpg",
     "fallbackCover": "radial-gradient(circle at 50% 45%, rgba(175,118,45,0.34), #110c07 78%)",
     "synopsis": "Official Indian Super League promotional video for KBFC vs ATK.",
     "technicalSpecs": {
@@ -863,7 +863,7 @@ const portfolioProjects = [
     "platform": "Facebook",
     "facebookUrl": "https://www.facebook.com/IndianSuperLeague/videos/626049044519990/",
     "externalUrl": "https://www.facebook.com/IndianSuperLeague/videos/626049044519990/",
-    "coverImage": "",
+    "coverImage": "assets/images/thumbnails/isl-bengaluru-vs-fc-goa.jpg",
     "fallbackCover": "radial-gradient(circle at 50% 45%, rgba(175,118,45,0.34), #110c07 78%)",
     "synopsis": "Official Indian Super League promotional video for Bengaluru FC vs FC Goa.",
     "technicalSpecs": {
@@ -892,7 +892,7 @@ const portfolioProjects = [
     "platform": "Facebook",
     "facebookUrl": "https://www.facebook.com/IndianSuperLeague/videos/379199226214351/",
     "externalUrl": "https://www.facebook.com/IndianSuperLeague/videos/379199226214351/",
-    "coverImage": "",
+    "coverImage": "assets/images/thumbnails/isl-battle-of-spanish-masterminds.jpg",
     "fallbackCover": "radial-gradient(circle at 50% 45%, rgba(175,118,45,0.34), #110c07 78%)",
     "synopsis": "Official ISL feature highlighting the tactical coaching battle ahead of #BENGOA.",
     "technicalSpecs": {
@@ -921,7 +921,7 @@ const portfolioProjects = [
     "platform": "Facebook",
     "facebookUrl": "https://www.facebook.com/IndianSuperLeague/videos/926473827542465/",
     "externalUrl": "https://www.facebook.com/IndianSuperLeague/videos/926473827542465/",
-    "coverImage": "",
+    "coverImage": "assets/images/thumbnails/isl-mumbai-city-vs-bengaluru.jpg",
     "fallbackCover": "radial-gradient(circle at 50% 45%, rgba(175,118,45,0.34), #110c07 78%)",
     "synopsis": "Official Indian Super League matchday promo for Mumbai City FC vs Bengaluru FC.",
     "technicalSpecs": {
@@ -950,7 +950,7 @@ const portfolioProjects = [
     "platform": "Facebook",
     "facebookUrl": "https://www.facebook.com/IndianSuperLeague/videos/558877211253654/",
     "externalUrl": "https://www.facebook.com/IndianSuperLeague/videos/558877211253654/",
-    "coverImage": "",
+    "coverImage": "assets/images/thumbnails/isl-sunil-chhetri-padma-shri-promo.jpg",
     "fallbackCover": "radial-gradient(circle at 50% 45%, rgba(175,118,45,0.34), #110c07 78%)",
     "synopsis": "Tribute promo honoring Indian football icon Sunil Chhetri on his Padma Shri recognition.",
     "technicalSpecs": {
@@ -979,7 +979,7 @@ const portfolioProjects = [
     "platform": "Facebook",
     "facebookUrl": "https://www.facebook.com/IndianSuperLeague/videos/2129106487157792/",
     "externalUrl": "https://www.facebook.com/IndianSuperLeague/videos/2129106487157792/",
-    "coverImage": "",
+    "coverImage": "assets/images/thumbnails/isl-bengaluru-fc-team-hype.jpg",
     "fallbackCover": "radial-gradient(circle at 50% 45%, rgba(175,118,45,0.34), #110c07 78%)",
     "synopsis": "High-energy club hype video for Bengaluru FC in the Indian Super League.",
     "technicalSpecs": {
@@ -1008,7 +1008,7 @@ const portfolioProjects = [
     "platform": "Facebook",
     "facebookUrl": "https://www.facebook.com/IndianSuperLeague/videos/406229240178577/",
     "externalUrl": "https://www.facebook.com/IndianSuperLeague/videos/406229240178577/",
-    "coverImage": "",
+    "coverImage": "assets/images/thumbnails/isl-bengaluru-vs-fc-goa-final.jpg",
     "fallbackCover": "radial-gradient(circle at 50% 45%, rgba(175,118,45,0.34), #110c07 78%)",
     "synopsis": "Championship final promotional film for Bengaluru FC vs FC Goa in the ISL.",
     "technicalSpecs": {
@@ -1157,7 +1157,7 @@ const portfolioProjects = [
     "platform": "Facebook",
     "facebookUrl": "https://www.facebook.com/Fortunegiants/videos/170325073843815/",
     "externalUrl": "https://www.facebook.com/Fortunegiants/videos/170325073843815/",
-    "coverImage": "",
+    "coverImage": "assets/images/thumbnails/pkl-fortunegiants-promo-1.jpg",
     "fallbackCover": "radial-gradient(circle at 50% 45%, rgba(175,118,45,0.34), #110c07 78%)",
     "synopsis": "Official Gujarat Fortunegiants Pro Kabaddi promotional video.",
     "technicalSpecs": {
@@ -1186,7 +1186,7 @@ const portfolioProjects = [
     "platform": "Facebook",
     "facebookUrl": "https://www.facebook.com/Fortunegiants/videos/2095991603745677/",
     "externalUrl": "https://www.facebook.com/Fortunegiants/videos/2095991603745677/",
-    "coverImage": "",
+    "coverImage": "assets/images/thumbnails/pkl-fortunegiants-promo-2.jpg",
     "fallbackCover": "radial-gradient(circle at 50% 45%, rgba(175,118,45,0.34), #110c07 78%)",
     "synopsis": "Official Gujarat Fortunegiants Pro Kabaddi promotional video.",
     "technicalSpecs": {
@@ -1244,7 +1244,7 @@ const portfolioProjects = [
     "platform": "Facebook",
     "facebookUrl": "https://www.facebook.com/Fortunegiants/videos/516245738854514/",
     "externalUrl": "https://www.facebook.com/Fortunegiants/videos/516245738854514/",
-    "coverImage": "",
+    "coverImage": "assets/images/thumbnails/pkl-fortunegiants-promo-4.jpg",
     "fallbackCover": "radial-gradient(circle at 50% 45%, rgba(175,118,45,0.34), #110c07 78%)",
     "synopsis": "Official Gujarat Fortunegiants Pro Kabaddi promotional video.",
     "technicalSpecs": {
@@ -1273,7 +1273,7 @@ const portfolioProjects = [
     "platform": "Facebook",
     "facebookUrl": "https://www.facebook.com/Fortunegiants/videos/340208580133804/",
     "externalUrl": "https://www.facebook.com/Fortunegiants/videos/340208580133804/",
-    "coverImage": "",
+    "coverImage": "assets/images/thumbnails/pkl-fortunegiants-promo-5.jpg",
     "fallbackCover": "radial-gradient(circle at 50% 45%, rgba(175,118,45,0.34), #110c07 78%)",
     "synopsis": "Official Gujarat Fortunegiants Pro Kabaddi promotional video.",
     "technicalSpecs": {
@@ -1680,7 +1680,7 @@ const portfolioProjects = [
     "instagramCode": "DV7jl2sCPhV",
     "instagramUrl": "https://www.instagram.com/reel/DV7jl2sCPhV/",
     "externalUrl": "https://www.instagram.com/reel/DV7jl2sCPhV/?utm_source=ig_web_copy_link&igsh=MzRlODBiNWFlZA==",
-    "coverImage": "",
+    "coverImage": "assets/images/thumbnails/midnight-sun-studios-reel-2.jpg",
     "fallbackCover": "radial-gradient(circle at 50% 45%, rgba(175,118,45,0.34), #110c07 78%)",
     "synopsis": "Vertical Instagram Reel edited for sharp pacing and strong audience retention.",
     "technicalSpecs": {
@@ -1710,7 +1710,7 @@ const portfolioProjects = [
     "instagramCode": "DV-J2vViHH6",
     "instagramUrl": "https://www.instagram.com/reel/DV-J2vViHH6/",
     "externalUrl": "https://www.instagram.com/reel/DV-J2vViHH6/?utm_source=ig_web_copy_link&igsh=MzRlODBiNWFlZA==",
-    "coverImage": "",
+    "coverImage": "assets/images/thumbnails/midnight-sun-studios-reel-3.jpg",
     "fallbackCover": "radial-gradient(circle at 50% 45%, rgba(175,118,45,0.34), #110c07 78%)",
     "synopsis": "Short-form social reel cut for Midnight Sun Studios Instagram showcase.",
     "technicalSpecs": {
@@ -1740,7 +1740,7 @@ const portfolioProjects = [
     "instagramCode": "DWDYZdECM_z",
     "instagramUrl": "https://www.instagram.com/reel/DWDYZdECM_z/",
     "externalUrl": "https://www.instagram.com/reel/DWDYZdECM_z/?utm_source=ig_web_copy_link&igsh=MzRlODBiNWFlZA==",
-    "coverImage": "",
+    "coverImage": "assets/images/thumbnails/midnight-sun-studios-reel-4.jpg",
     "fallbackCover": "radial-gradient(circle at 50% 45%, rgba(175,118,45,0.34), #110c07 78%)",
     "synopsis": "High-retention Instagram Reel cut for Midnight Sun Studios.",
     "technicalSpecs": {
@@ -1839,31 +1839,5 @@ const portfolioProjects = [
   }
 ];
 
-// Testimonials data
-const studioTestimonials = [
-  {
-    quote: "Midnight Sun Studios brought an extraordinary cinematic voice to our brand campaign. Their command of anamorphic lighting and DaVinci Resolve grading elevated our project far above ordinary commercial work.",
-    author: "Aditi Mathur",
-    designation: "Executive Creative Director",
-    company: "Ogilvy / Lumina Collective",
-    avatar: "https://images.unsplash.com/photo-1534528741775-53994a69daeb?q=80&w=200&auto=format&fit=crop"
-  },
-  {
-    quote: "Finding a team that seamlessly excels at both story pacing and technical post-production color science is exceedingly rare. Midnight Sun Studios is the true filmmaker's studio.",
-    author: "Vikram Sengupta",
-    designation: "National Award-Winning Film Producer",
-    company: "Vanguard CineLabs",
-    avatar: "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?q=80&w=200&auto=format&fit=crop"
-  },
-  {
-    quote: "From the initial blank slate script draft to the final theatrical Dolby Vision grade, the dedication to visual poetry was relentless. Our music video crossed 8 million views with rave critical praise.",
-    author: "Kabir Rawat",
-    designation: "Music Director & Artist",
-    company: "Sufi Beats Worldwide",
-    avatar: "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?q=80&w=200&auto=format&fit=crop"
-  }
-];
-
 // Export to window
 window.portfolioProjects = portfolioProjects;
-window.studioTestimonials = studioTestimonials;
