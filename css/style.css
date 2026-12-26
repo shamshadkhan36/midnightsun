@@ -89,7 +89,7 @@ h1, h2, h3, h4, .font-heading {
   body {
     cursor: none;
   }
-  a, button, input, select, textarea, [role="button"], .project-card, .process-item, .filter-btn {
+  a, button, input, select, textarea, [role="button"], .project-card, .filter-btn {
     cursor: none;
   }
 }
@@ -99,7 +99,6 @@ h1, h2, h3, h4, .font-heading {
 .hero-content-wrapper, 
 #introStatementText, 
 .project-card, 
-.process-item, 
 .glass-card {
   will-change: transform, filter, opacity;
   transform: translateZ(0);
@@ -424,31 +423,6 @@ h1, h2, h3, h4, .font-heading {
   margin-bottom: 0.35rem;
 }
 
-/* The Sculpting Process (Spatial Floating Elements) */
-.process-item {
-  transition: transform 0.4s ease;
-}
-.process-item .process-line {
-  height: 1px;
-  width: 3rem;
-  background-color: rgba(255, 255, 255, 0.2);
-  transition: all 0.4s ease;
-}
-.process-item:hover .process-line {
-  width: 6rem;
-  background-color: var(--accent-gold);
-}
-.process-item .process-label {
-  font-size: 0.85rem;
-  letter-spacing: 0.35em;
-  color: rgba(255, 255, 255, 0.5);
-  transition: all 0.4s ease;
-}
-.process-item:hover .process-label {
-  color: var(--accent-gold);
-  transform: scale(1.08);
-}
-
 /* Color Grading Lab - Comparison Container */
 .comparison-container {
   position: relative;
@@ -671,7 +645,7 @@ h1, h2, h3, h4, .font-heading {
 }
 
 /* Scroll Blur Targets */
-.scroll-blur-target, .hero-content-wrapper, .project-card, .process-item, .contact-reveal {
+.scroll-blur-target, .hero-content-wrapper, .project-card, .contact-reveal {
   will-change: filter, transform, opacity;
 }
 

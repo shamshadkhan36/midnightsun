@@ -14,7 +14,6 @@ document.addEventListener("DOMContentLoaded", () => {
   renderPortfolio("all");
   initFilterButtons();
   initAlienaddaScrollBlurAnimations();
-  initSpatialProcessNodes();
   initContactForm();
   initStatsObserver();
   initMobileMenu();
@@ -271,26 +270,7 @@ function initAlienaddaScrollBlurAnimations() {
     });
   });
 
-  // 6. The Sculpting Process Spatial Nodes Blur (Alienadda Process.tsx)
-  const processItems = gsap.utils.toArray(".process-item");
-  processItems.forEach((item) => {
-    gsap.fromTo(item,
-      { opacity: 0.1, scale: 0.88, filter: "blur(14px)" },
-      {
-        opacity: 1,
-        scale: 1,
-        filter: "blur(0px)",
-        scrollTrigger: {
-          trigger: item,
-          start: "top 90%",
-          end: "top 60%",
-          scrub: 1,
-        }
-      }
-    );
-  });
-
-  // 7. Portfolio Cards Blur Scrub (Alienadda Projects.tsx)
+  // 6. Portfolio Cards Blur Scrub (Alienadda Projects.tsx)
   initPortfolioCardsBlur();
 
   // 8. Color Lab Container Blur Scrub
@@ -373,7 +353,7 @@ function initPortfolioCardsBlur() {
 
 /* Fallback if GSAP is offline */
 function initScrollBlurFallback() {
-  const elements = document.querySelectorAll(".hero-content-wrapper, .intro-word, #aboutPortrait, #services .glass-card, #portfolioGrid .project-card, .process-item");
+  const elements = document.querySelectorAll(".hero-content-wrapper, .intro-word, #aboutPortrait, #services .glass-card, #portfolioGrid .project-card");
   const observer = new IntersectionObserver((entries) => {
     entries.forEach(entry => {
       if (entry.isIntersecting) {
@@ -426,7 +406,7 @@ function initCustomCursor() {
   }
   requestAnimationFrame(renderCursor);
 
-  const hoverTargets = 'a, button, input, select, textarea, [role="button"], .project-card, .process-item, .filter-btn, .comparison-container';
+  const hoverTargets = 'a, button, input, select, textarea, [role="button"], .project-card, .filter-btn, .comparison-container';
   
   document.addEventListener("mouseover", (e) => {
     if (e.target.closest(hoverTargets)) {
@@ -474,29 +454,7 @@ function initNavbar() {
 }
 
 /* --------------------------------------------------------------------------
-   5. SPATIAL FLOATING PROCESS NODES (ALIENADDA PROCESS.TSX)
-   -------------------------------------------------------------------------- */
-function initSpatialProcessNodes() {
-  if (typeof gsap === "undefined") return;
-  const items = gsap.utils.toArray(".process-item");
-  if (!items.length) return;
-
-  items.forEach((item, index) => {
-    // Subtle ambient spatial drift (Alienadda Process.tsx style)
-    gsap.to(item, {
-      y: (index % 2 === 0 ? 1 : -1) * (6 + (index % 3) * 3),
-      x: (index % 3 === 0 ? -1 : 1) * (4 + (index % 2) * 2),
-      duration: 3.5 + (index % 3) * 0.8,
-      repeat: -1,
-      yoyo: true,
-      ease: "sine.inOut",
-      delay: index * 0.2,
-    });
-  });
-}
-
-/* --------------------------------------------------------------------------
-   6. PORTFOLIO GRID & RENDERING
+   5. PORTFOLIO GRID & RENDERING
    -------------------------------------------------------------------------- */
 let activeWorkCategory = "all";
 
