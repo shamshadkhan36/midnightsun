@@ -13,7 +13,7 @@
   const showreelTriggerBtn = document.getElementById("btnOpenShowreel");
 
   // Open Project Details Modal
-  window.openProjectModal = function (projectId) {
+  window.openProjectModal = function (projectId, initialStillIndex = 0) {
     const project = (window.portfolioProjects || []).find(p => p.id === projectId);
     if (!project || !projectModalOverlay || !projectModalContent) return;
 
@@ -30,24 +30,29 @@
     }
 
     const galleryItems = project.gallery || [];
+    const safeIdx = galleryItems.length
+      ? Math.max(0, Math.min(Number(initialStillIndex) || 0, galleryItems.length - 1))
+      : 0;
+    const isStillsOnly = !project.youtubeId && !project.youtubePlaylistId && !project.facebookUrl && !project.instagramCode && !project.videoSample && galleryItems.length > 0;
+
     const galleryHtml = galleryItems.length
       ? `
         <!-- Behind The Scenes Frame Stills -->
         <div class="space-y-3 pt-2">
-          <h4 class="text-sm font-semibold text-gray-200">Production & Color Stills</h4>
-          <div class="grid grid-cols-1 sm:grid-cols-3 gap-3">
-            ${galleryItems.map(img => `
-              <div class="rounded-xl overflow-hidden border border-white/10 aspect-video">
-                <img src="${img}" alt="Production still" class="w-full h-full object-cover hover:scale-105 transition-transform duration-500" loading="lazy" />
-              </div>
+          <h4 class="text-sm font-semibold text-gray-200">${isStillsOnly ? `Shoot Data Contact Sheet (${galleryItems.length} Frames)` : "Production & Color Stills"}</h4>
+          <div class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 gap-3">
+            ${galleryItems.map((img, idx) => `
+              <button type="button" data-still-thumb="${idx}" class="rounded-xl overflow-hidden border ${isStillsOnly && idx === safeIdx ? 'border-amber-400 ring-1 ring-amber-400/60' : 'border-white/10'} aspect-video bg-black/80 group cursor-pointer focus:outline-none">
+                <img src="${encodeURI(img)}" alt="Production still ${idx + 1}" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" loading="lazy" />
+              </button>
             `).join("")}
           </div>
         </div>
       `
       : "";
 
-    const platformName = project.platform || (project.youtubeId ? "YouTube" : project.facebookUrl ? "Facebook" : project.instagramUrl ? "Instagram" : "External");
-    const externalUrl = project.externalUrl || (project.youtubeId ? `https://www.youtube.com/watch?v=${project.youtubeId}` : project.facebookUrl || project.instagramUrl || "");
+    const platformName = project.platform || ((project.youtubeId || project.youtubePlaylistId) ? "YouTube" : project.facebookUrl ? "Facebook" : project.instagramUrl ? "Instagram" : "External");
+    const externalUrl = project.externalUrl || (project.youtubeId ? `https://www.youtube.com/watch?v=${project.youtubeId}` : project.youtubePlaylistId ? `https://www.youtube.com/playlist?list=${project.youtubePlaylistId}` : project.facebookUrl || project.instagramUrl || "");
 
     let mediaEmbedHtml = "";
     if (project.youtubeId) {
@@ -57,6 +62,20 @@
             id="projectDetailIframe" 
             class="w-full h-full" 
             src="https://www.youtube.com/embed/${project.youtubeId}?autoplay=1&rel=0&modestbranding=1" 
+            title="${project.title}" 
+            frameborder="0" 
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
+            allowfullscreen>
+          </iframe>
+        </div>
+      `;
+    } else if (project.youtubePlaylistId) {
+      mediaEmbedHtml = `
+        <div class="relative w-full aspect-video bg-black rounded-t-xl overflow-hidden border-b border-white/10">
+          <iframe 
+            id="projectDetailIframe" 
+            class="w-full h-full" 
+            src="https://www.youtube.com/embed/videoseries?list=${project.youtubePlaylistId}&autoplay=1&rel=0&modestbranding=1" 
             title="${project.title}" 
             frameborder="0" 
             allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
@@ -95,6 +114,26 @@
               allowtransparency="true" 
               allowfullscreen>
             </iframe>
+          </div>
+        </div>
+      `;
+    } else if (isStillsOnly) {
+      mediaEmbedHtml = `
+        <div class="relative w-full aspect-video bg-black rounded-t-xl overflow-hidden border-b border-white/10 flex items-center justify-center group">
+          <img
+            id="shootStageImg"
+            src="${encodeURI(galleryItems[safeIdx])}"
+            alt="${project.title} Frame ${safeIdx + 1}"
+            class="w-full h-full object-contain bg-black"
+          />
+          <button type="button" id="shootPrevBtn" aria-label="Previous still" class="absolute left-3 top-1/2 -translate-y-1/2 w-10 h-10 rounded-full bg-black/75 border border-white/20 text-white hover:border-amber-400 hover:text-amber-400 flex items-center justify-center transition-colors">
+            <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M15 18l-6-6 6-6"/></svg>
+          </button>
+          <button type="button" id="shootNextBtn" aria-label="Next still" class="absolute right-3 top-1/2 -translate-y-1/2 w-10 h-10 rounded-full bg-black/75 border border-white/20 text-white hover:border-amber-400 hover:text-amber-400 flex items-center justify-center transition-colors">
+            <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M9 18l6-6-6-6"/></svg>
+          </button>
+          <div id="shootStageCounter" class="absolute bottom-3 right-3 px-3 py-1 rounded-full bg-black/75 border border-white/15 text-[11px] font-mono text-amber-300 tracking-widest">
+            ${String(safeIdx + 1).padStart(2, "0")} / ${String(galleryItems.length).padStart(2, "0")}
           </div>
         </div>
       `;
@@ -217,6 +256,39 @@
         </div>
       </div>
     `;
+
+    if (isStillsOnly) {
+      let currentStill = safeIdx;
+      const stageImg = document.getElementById("shootStageImg");
+      const stageCounter = document.getElementById("shootStageCounter");
+      const prevBtn = document.getElementById("shootPrevBtn");
+      const nextBtn = document.getElementById("shootNextBtn");
+      const thumbButtons = Array.from(projectModalContent.querySelectorAll("[data-still-thumb]"));
+
+      const updateStill = (newIdx) => {
+        currentStill = (newIdx + galleryItems.length) % galleryItems.length;
+        if (stageImg) stageImg.src = encodeURI(galleryItems[currentStill]);
+        if (stageCounter) {
+          stageCounter.textContent = `${String(currentStill + 1).padStart(2, "0")} / ${String(galleryItems.length).padStart(2, "0")}`;
+        }
+        thumbButtons.forEach((btn, idx) => {
+          btn.classList.toggle("border-amber-400", idx === currentStill);
+          btn.classList.toggle("ring-1", idx === currentStill);
+          btn.classList.toggle("ring-amber-400/60", idx === currentStill);
+          btn.classList.toggle("border-white/10", idx !== currentStill);
+        });
+      };
+
+      if (prevBtn) prevBtn.addEventListener("click", () => updateStill(currentStill - 1));
+      if (nextBtn) nextBtn.addEventListener("click", () => updateStill(currentStill + 1));
+      thumbButtons.forEach((btn) => {
+        btn.addEventListener("click", () => {
+          const idx = Number(btn.getAttribute("data-still-thumb")) || 0;
+          updateStill(idx);
+          projectModalOverlay.scrollTo({ top: 0, behavior: "smooth" });
+        });
+      });
+    }
 
     projectModalOverlay.classList.add("active");
     document.body.style.overflow = "hidden";

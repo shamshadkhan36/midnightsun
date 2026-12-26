@@ -278,6 +278,15 @@
         coverImage: `https://img.youtube.com/vi/${ytMatch[1]}/hqdefault.jpg`
       };
     }
+    const plMatch = u.match(/youtube\.com\/playlist\?list=([A-Za-z0-9_-]+)/);
+    if (plMatch) {
+      return {
+        platform: "YouTube",
+        youtubePlaylistId: plMatch[1],
+        externalUrl: u,
+        coverImage: ""
+      };
+    }
     const igMatch = u.match(/instagram\.com\/(?:reel|p|tv)\/([A-Za-z0-9_-]+)/);
     if (igMatch) {
       return {
@@ -324,7 +333,7 @@
     if (idx >= 0 && works[idx]) {
       const w = works[idx];
       heading.textContent = "Edit Work";
-      urlInput.value = w.externalUrl || (w.youtubeId ? `https://www.youtube.com/watch?v=${w.youtubeId}` : w.facebookUrl || w.instagramUrl || "");
+      urlInput.value = w.externalUrl || (w.youtubeId ? `https://www.youtube.com/watch?v=${w.youtubeId}` : w.youtubePlaylistId ? `https://www.youtube.com/playlist?list=${w.youtubePlaylistId}` : w.facebookUrl || w.instagramUrl || "");
       titleInput.value = w.title || "";
       typeInput.value = w.typeLabel || "";
       creditInput.value = w.credit || "Nikhil Ingle";
@@ -709,10 +718,12 @@ window.portfolioProjects = portfolioProjects;
       };
 
       delete entry.youtubeId;
+      delete entry.youtubePlaylistId;
       delete entry.facebookUrl;
       delete entry.instagramCode;
       delete entry.instagramUrl;
       if (parsed.youtubeId) entry.youtubeId = parsed.youtubeId;
+      if (parsed.youtubePlaylistId) entry.youtubePlaylistId = parsed.youtubePlaylistId;
       if (parsed.facebookUrl) entry.facebookUrl = parsed.facebookUrl;
       if (parsed.instagramCode) {
         entry.instagramCode = parsed.instagramCode;

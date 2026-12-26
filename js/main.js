@@ -131,7 +131,53 @@ function initAlienaddaScrollBlurAnimations() {
     });
   }
 
-  // 2. Intro Statement Scrubbed Bidirectional Blur (Alienadda Intro.tsx)
+  // 2. Intro Shoot Data Strip & Statement Scrubbed Bidirectional Blur
+  const shootGallery = document.getElementById("introShootGallery");
+  const shootScrub = document.getElementById("introScrollScrub");
+  const shootTrack = document.getElementById("introShootTrack");
+  if (shootTrack && !shootTrack.dataset.cloned) {
+    const originals = Array.from(shootTrack.children);
+    originals.forEach((node) => {
+      const clone = node.cloneNode(true);
+      clone.setAttribute("aria-hidden", "true");
+      const img = clone.querySelector("img");
+      if (img) img.loading = "lazy";
+      shootTrack.appendChild(clone);
+    });
+    shootTrack.dataset.cloned = "true";
+    shootTrack.classList.add("is-looping");
+  }
+  if (shootGallery && shootScrub) {
+    gsap.fromTo(shootGallery,
+      { opacity: 0.15, y: 36, filter: "blur(10px)" },
+      {
+        opacity: 1,
+        y: 0,
+        filter: "blur(0px)",
+        ease: "power1.out",
+        scrollTrigger: {
+          trigger: "#intro",
+          start: "top 92%",
+          end: "top 45%",
+          scrub: 1,
+        }
+      }
+    );
+    gsap.fromTo(shootScrub,
+      { x: 60 },
+      {
+        x: -220,
+        ease: "none",
+        scrollTrigger: {
+          trigger: "#intro",
+          start: "top bottom",
+          end: "bottom top",
+          scrub: 1.1,
+        }
+      }
+    );
+  }
+
   // Enters from bottom blur -> holds crystal clear -> exits to top blur
   const introText = document.getElementById("introStatementText");
   if (introText) {
@@ -497,14 +543,15 @@ function renderPortfolio(filterCategory = "all", expandAll = false) {
     return;
   }
 
-  container.innerHTML = visibleProjects.map(project => {
+  const cardsHtml = visibleProjects.map(project => {
     const platformLabel = project.platform || (project.youtubeId ? "YouTube" : project.facebookUrl ? "Facebook" : project.instagramUrl ? "Instagram" : "Video");
     const typeLabel = project.typeLabel || (project.category?.[0] || "Production");
     const creditLabel = project.credit || "Midnight Sun Studios";
+    const isStillsProject = !project.youtubeId && !project.youtubePlaylistId && !project.facebookUrl && !project.instagramCode && !project.videoSample && Array.isArray(project.gallery) && project.gallery.length > 0;
 
     const primaryImg = project.youtubeId
       ? `https://img.youtube.com/vi/${project.youtubeId}/maxresdefault.jpg`
-      : project.coverImage;
+      : (project.coverImage ? encodeURI(project.coverImage) : "");
     const fallbackImg = project.youtubeId
       ? `https://img.youtube.com/vi/${project.youtubeId}/hqdefault.jpg`
       : "";
@@ -521,15 +568,20 @@ function renderPortfolio(filterCategory = "all", expandAll = false) {
           <div class="w-28 h-28 rounded-full border border-white/10 bg-white/[0.02] pointer-events-none"></div>
         </div>`;
 
+    const centerBadge = isStillsProject
+      ? `<div class="w-12 h-12 rounded-full bg-black/55 backdrop-blur-[2px] border border-white/55 text-white flex items-center justify-center group-hover:bg-[#e6a73c] group-hover:text-black group-hover:border-[#e6a73c] group-hover:scale-110 transition-all duration-300 shadow-lg">
+           <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="12" cy="12" r="3"/></svg>
+         </div>`
+      : `<div class="w-12 h-12 rounded-full bg-black/50 backdrop-blur-[2px] border border-white/55 text-white flex items-center justify-center group-hover:bg-[#e6a73c] group-hover:text-black group-hover:border-[#e6a73c] group-hover:scale-110 transition-all duration-300 shadow-lg">
+           <svg class="w-4 h-4 fill-current ml-0.5" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
+         </div>`;
+
     return `
       <article class="project-card group" onclick="openProjectModal('${project.id}')" tabindex="0" role="button" aria-label="View ${project.title} details">
         <div class="img-container">
           ${mediaVisual}
-          <!-- Centered Circular Play Indicator -->
           <div class="absolute inset-0 flex items-center justify-center pointer-events-none">
-            <div class="w-12 h-12 rounded-full bg-black/50 backdrop-blur-[2px] border border-white/55 text-white flex items-center justify-center group-hover:bg-[#e6a73c] group-hover:text-black group-hover:border-[#e6a73c] group-hover:scale-110 transition-all duration-300 shadow-lg">
-              <svg class="w-4 h-4 fill-current ml-0.5" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
-            </div>
+            ${centerBadge}
           </div>
         </div>
 
@@ -550,6 +602,36 @@ function renderPortfolio(filterCategory = "all", expandAll = false) {
       </article>
     `;
   }).join("");
+
+  let shootContactSheetHtml = "";
+  if (filterCategory === "shoots") {
+    const stillCards = [];
+    filtered.forEach(proj => {
+      (proj.gallery || []).forEach((imgPath, idx) => {
+        const frameTitle = idx === 0
+          ? "MindFuck — Official Poster"
+          : `MindFuck — On-Set Still ${String(idx).padStart(2, "0")}`;
+        stillCards.push(`
+          <article class="project-card group" onclick="openProjectModal('${proj.id}', ${idx})" tabindex="0" role="button" aria-label="View ${frameTitle}">
+            <div class="img-container">
+              <img src="${encodeURI(imgPath)}" alt="${frameTitle}" loading="lazy" />
+            </div>
+            <div class="px-5 py-3.5 bg-[#141311] flex-1 flex flex-col justify-between gap-1 border-t border-white/5">
+              <div class="text-[10px] font-medium uppercase tracking-[0.16em] text-[#d4a253]">
+                SHOOT DATA &middot; FRAME ${String(idx + 1).padStart(2, "0")}
+              </div>
+              <h3 class="project-card-title text-sm group-hover:text-[#e6a73c] transition-colors">
+                ${frameTitle}
+              </h3>
+            </div>
+          </article>
+        `);
+      });
+    });
+    shootContactSheetHtml = stillCards.join("");
+  }
+
+  container.innerHTML = filterCategory === "shoots" && shootContactSheetHtml ? shootContactSheetHtml : cardsHtml;
 
   // Re-initialize blur scrub for newly injected cards
   setTimeout(() => {
