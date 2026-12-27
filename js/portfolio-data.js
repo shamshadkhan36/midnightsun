@@ -1872,6 +1872,7 @@ const portfolioProjects = [
     "title": "Thackeray Song \u2014 Paksha Aapla Thackeray Shivshakti",
     "typeLabel": "CAMPAIGN FILM",
     "credit": "Nikhil Ingle",
+    "featured": true,
     "tagline": "Official Shivsena UBT | MNS campaign anthem video.",
     "category": [
       "political"
