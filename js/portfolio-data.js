@@ -191,6 +191,334 @@ const portfolioProjects = [
     }
   },
   {
+    "id": "thackeray-song-shivshakti",
+    "title": "Thackeray Song \u2014 Paksha Aapla Thackeray Shivshakti",
+    "typeLabel": "CAMPAIGN FILM",
+    "credit": "Nikhil Ingle",
+    "featured": true,
+    "tagline": "Official Shivsena UBT | MNS campaign anthem video.",
+    "category": [
+      "political"
+    ],
+    "roles": [
+      "Campaign Editor",
+      "Music & Visuals"
+    ],
+    "client": "Shivsena UBT | MNS",
+    "year": "2026",
+    "duration": "YouTube",
+    "platform": "YouTube",
+    "youtubeId": "Z_JMtb-DT-w",
+    "externalUrl": "https://www.youtube.com/watch?v=Z_JMtb-DT-w",
+    "coverImage": "https://img.youtube.com/vi/Z_JMtb-DT-w/hqdefault.jpg",
+    "fallbackCover": "radial-gradient(circle at 50% 45%, rgba(180,120,45,0.28), #120d08 75%)",
+    "synopsis": "Political campaign anthem video for Shivsena UBT & MNS.",
+    "technicalSpecs": {
+      "camera": "Broadcast & Rally Coverage",
+      "aspectRatio": "16:9 Broadcast",
+      "grade": "Campaign Master",
+      "sound": "Stereo Master"
+    }
+  },
+  {
+    "id": "shivtirtha-shivshakti-teaser",
+    "title": "Shivtirthavar Disnar, Shivshaktichi Takad! | Teaser",
+    "typeLabel": "CAMPAIGN FILM",
+    "credit": "Nikhil Ingle",
+    "tagline": "Official Shivsena UBT | MNS Shivtirtha rally teaser.",
+    "category": [
+      "political"
+    ],
+    "roles": [
+      "Campaign Editor",
+      "Teaser Cut"
+    ],
+    "client": "Shivsena UBT | MNS",
+    "year": "2026",
+    "duration": "YouTube",
+    "platform": "YouTube",
+    "youtubeId": "rOtKr51zOPQ",
+    "externalUrl": "https://www.youtube.com/watch?v=rOtKr51zOPQ",
+    "coverImage": "https://img.youtube.com/vi/rOtKr51zOPQ/hqdefault.jpg",
+    "fallbackCover": "radial-gradient(circle at 50% 45%, rgba(180,120,45,0.28), #120d08 75%)",
+    "synopsis": "High-impact political campaign teaser for Shivsena UBT & MNS Shivtirtha event.",
+    "technicalSpecs": {
+      "camera": "Broadcast & Rally Coverage",
+      "aspectRatio": "16:9 Broadcast",
+      "grade": "Campaign Master",
+      "sound": "Stereo Master"
+    }
+  },
+  {
+    "id": "pravas-aaplya-shivsenecha-playlist",
+    "title": "Pravas Aaplya Shivsenecha \u2014 Campaign Series",
+    "typeLabel": "CAMPAIGN PLAYLIST",
+    "credit": "Nikhil Ingle",
+    "tagline": "Official Shivsena UBT video playlist documenting the party's journey.",
+    "category": [
+      "political"
+    ],
+    "roles": [
+      "Campaign Editor",
+      "Documentary Series"
+    ],
+    "client": "Shivsena UBT",
+    "year": "2024",
+    "duration": "YouTube",
+    "platform": "YouTube",
+    "youtubePlaylistId": "PL3r2Loafythvr2rCNLHzkos3yCjm8TcjY",
+    "externalUrl": "https://www.youtube.com/playlist?list=PL3r2Loafythvr2rCNLHzkos3yCjm8TcjY",
+    "coverImage": "assets/images/thumbnails/political-playlist-pl3r2loafythvr2rcnlhzkos3ycjm8tcjy.jpg",
+    "fallbackCover": "radial-gradient(circle at 50% 45%, rgba(180,120,45,0.28), #120d08 75%)",
+    "synopsis": "Complete campaign playlist chronicling Pravas Aaplya Shivsenecha.",
+    "technicalSpecs": {
+      "camera": "Broadcast & Archival Feeds",
+      "aspectRatio": "16:9 Broadcast",
+      "grade": "Campaign Master",
+      "sound": "Broadcast Stereo Mix"
+    }
+  },
+  {
+    "id": "shivsena-geet-2019",
+    "title": "Shivsena Geet 2019 \u2014 Avadhoot Gupte & Swapnil Bandodkar",
+    "typeLabel": "CAMPAIGN ANTHEM",
+    "credit": "Nikhil Ingle",
+    "tagline": "Official Shivsena 2019 campaign anthem sung by Avadhoot Gupte & Swapnil Bandodkar.",
+    "category": [
+      "political"
+    ],
+    "roles": [
+      "Campaign Editor",
+      "Music Sync"
+    ],
+    "client": "Shivsena UBT",
+    "year": "2019",
+    "duration": "YouTube",
+    "platform": "YouTube",
+    "youtubeId": "PZ-DmwYndh0",
+    "externalUrl": "https://www.youtube.com/watch?v=PZ-DmwYndh0",
+    "coverImage": "https://img.youtube.com/vi/PZ-DmwYndh0/hqdefault.jpg",
+    "fallbackCover": "radial-gradient(circle at 50% 45%, rgba(180,120,45,0.28), #120d08 75%)",
+    "synopsis": "Official 2019 Shivsena campaign anthem featuring Avadhoot Gupte and Swapnil Bandodkar.",
+    "technicalSpecs": {
+      "camera": "Broadcast & Studio Production",
+      "aspectRatio": "16:9 Broadcast",
+      "grade": "Campaign Master",
+      "sound": "Stereo Music Master"
+    }
+  },
+  {
+    "id": "political-reel-dewi7net-dy",
+    "title": "Shivsena UBT \u2014 Shivtirtha Tradition Reel",
+    "typeLabel": "CAMPAIGN REEL",
+    "credit": "Nikhil Ingle",
+    "tagline": "Shivtirtha \u2014 Parampara Vicharanchi, Parampara Nishthechi.",
+    "category": [
+      "political"
+    ],
+    "roles": [
+      "Campaign Editor",
+      "Reels Pacing"
+    ],
+    "client": "Shivsena UBT",
+    "year": "2025",
+    "duration": "Instagram",
+    "platform": "Instagram",
+    "instagramCode": "Dewi7NeT-dY",
+    "instagramUrl": "https://www.instagram.com/reel/Dewi7NeT-dY/",
+    "externalUrl": "https://www.instagram.com/reel/Dewi7NeT-dY/?utm_source=ig_web_copy_link&knvt=MzRlODBiNWFlZA==&avpt=MzRlODBiNWFlZA==",
+    "coverImage": "assets/images/thumbnails/political-reel-dewi7net-dy.jpg",
+    "fallbackCover": "radial-gradient(circle at 50% 45%, rgba(175,118,45,0.34), #110c07 78%)",
+    "synopsis": "Vertical Instagram campaign reel highlighting Shivtirtha rally heritage.",
+    "technicalSpecs": {
+      "camera": "Digital Vertical",
+      "aspectRatio": "9:16 Instagram Reel",
+      "grade": "Social HDR Profile",
+      "sound": "Social Loudness Master"
+    }
+  },
+  {
+    "id": "political-reel-dentbbeolep",
+    "title": "Shivsena UBT \u2014 Mashal Constitution Rally Reel",
+    "typeLabel": "CAMPAIGN REEL",
+    "credit": "Nikhil Ingle",
+    "featured": true,
+    "tagline": "Samvidhan Rakshanachi Dhagdhagti Mashal \u2014 campaign rally reel.",
+    "category": [
+      "political"
+    ],
+    "roles": [
+      "Campaign Editor",
+      "Reels Pacing"
+    ],
+    "client": "Shivsena UBT",
+    "year": "2025",
+    "duration": "Instagram",
+    "platform": "Instagram",
+    "instagramCode": "DentBbEolep",
+    "instagramUrl": "https://www.instagram.com/reel/DentBbEolep/",
+    "externalUrl": "https://www.instagram.com/reel/DentBbEolep/?utm_source=ig_web_copy_link&jplx=MzRlODBiNWFlZA==&avpt=MzRlODBiNWFlZA==",
+    "coverImage": "assets/images/thumbnails/political-reel-dentbbeolep.jpg",
+    "fallbackCover": "radial-gradient(circle at 50% 45%, rgba(175,118,45,0.34), #110c07 78%)",
+    "synopsis": "Political rally invitation reel edited for social campaign outreach.",
+    "technicalSpecs": {
+      "camera": "Digital Vertical",
+      "aspectRatio": "9:16 Instagram Reel",
+      "grade": "Social HDR Profile",
+      "sound": "Social Loudness Master"
+    }
+  },
+  {
+    "id": "political-reel-dee-t8jiscv",
+    "title": "Shivsena UBT \u2014 Ladanar Ani Jinknarach Reel",
+    "typeLabel": "CAMPAIGN REEL",
+    "credit": "Nikhil Ingle",
+    "tagline": "Ladanar ani Jinknarach \u2014 democracy & constitution campaign reel.",
+    "category": [
+      "political"
+    ],
+    "roles": [
+      "Campaign Editor",
+      "Reels Pacing"
+    ],
+    "client": "Shivsena UBT",
+    "year": "2025",
+    "duration": "Instagram",
+    "platform": "Instagram",
+    "instagramCode": "DeE-t8jIscv",
+    "instagramUrl": "https://www.instagram.com/reel/DeE-t8jIscv/",
+    "externalUrl": "https://www.instagram.com/reel/DeE-t8jIscv/?utm_source=ig_web_copy_link&avpt=MzRlODBiNWFlZA==",
+    "coverImage": "assets/images/thumbnails/political-reel-dee-t8jiscv.jpg",
+    "fallbackCover": "radial-gradient(circle at 50% 45%, rgba(175,118,45,0.34), #110c07 78%)",
+    "synopsis": "High-energy election outreach Instagram Reel for Shivsena UBT.",
+    "technicalSpecs": {
+      "camera": "Digital Vertical",
+      "aspectRatio": "9:16 Instagram Reel",
+      "grade": "Social HDR Profile",
+      "sound": "Social Loudness Master"
+    }
+  },
+  {
+    "id": "political-reel-deglagnvgfa",
+    "title": "Shivsena UBT \u2014 Garjana Campaign Reel",
+    "typeLabel": "CAMPAIGN REEL",
+    "credit": "Nikhil Ingle",
+    "tagline": "Garjana \u2014 voter mobilization campaign reel.",
+    "category": [
+      "political"
+    ],
+    "roles": [
+      "Campaign Editor",
+      "Reels Pacing"
+    ],
+    "client": "Shivsena UBT",
+    "year": "2025",
+    "duration": "Instagram",
+    "platform": "Instagram",
+    "instagramCode": "DeGlagNvGfa",
+    "instagramUrl": "https://www.instagram.com/reel/DeGlagNvGfa/",
+    "externalUrl": "https://www.instagram.com/reel/DeGlagNvGfa/?utm_source=ig_web_copy_link&jplx=MzRlODBiNWFlZA==&avpt=MzRlODBiNWFlZA==",
+    "coverImage": "assets/images/thumbnails/political-reel-deglagnvgfa.jpg",
+    "fallbackCover": "radial-gradient(circle at 50% 45%, rgba(175,118,45,0.34), #110c07 78%)",
+    "synopsis": "Vertical campaign reel cut for voter engagement on Instagram.",
+    "technicalSpecs": {
+      "camera": "Digital Vertical",
+      "aspectRatio": "9:16 Instagram Reel",
+      "grade": "Social HDR Profile",
+      "sound": "Social Loudness Master"
+    }
+  },
+  {
+    "id": "political-reel-dcbk5admjjo",
+    "title": "Shivsena UBT \u2014 Yuvasena Campaign Reel",
+    "typeLabel": "CAMPAIGN REEL",
+    "credit": "Nikhil Ingle",
+    "tagline": "Yuvasena campaign outreach reel.",
+    "category": [
+      "political"
+    ],
+    "roles": [
+      "Campaign Editor",
+      "Reels Pacing"
+    ],
+    "client": "Shivsena UBT",
+    "year": "2024",
+    "duration": "Instagram",
+    "platform": "Instagram",
+    "instagramCode": "DcBk5aDMJJo",
+    "instagramUrl": "https://www.instagram.com/reel/DcBk5aDMJJo/",
+    "externalUrl": "https://www.instagram.com/reel/DcBk5aDMJJo/?utm_source=ig_web_copy_link&bqrl=MzRlODBiNWFlZA==&avpt=MzRlODBiNWFlZA==",
+    "coverImage": "assets/images/thumbnails/political-reel-dcbk5admjjo.jpg",
+    "fallbackCover": "radial-gradient(circle at 50% 45%, rgba(175,118,45,0.34), #110c07 78%)",
+    "synopsis": "Social-first Yuvasena campaign reel edited for Instagram.",
+    "technicalSpecs": {
+      "camera": "Digital Vertical",
+      "aspectRatio": "9:16 Instagram Reel",
+      "grade": "Social HDR Profile",
+      "sound": "Social Loudness Master"
+    }
+  },
+  {
+    "id": "political-reel-dbnitikmkpc",
+    "title": "Shivsena UBT \u2014 Jai Ho! Campaign Reel",
+    "typeLabel": "CAMPAIGN REEL",
+    "credit": "Nikhil Ingle",
+    "tagline": "Jai Ho! \u2014 official campaign Instagram reel.",
+    "category": [
+      "political"
+    ],
+    "roles": [
+      "Campaign Editor",
+      "Reels Pacing"
+    ],
+    "client": "Shivsena UBT",
+    "year": "2024",
+    "duration": "Instagram",
+    "platform": "Instagram",
+    "instagramCode": "DbNITIkMkPc",
+    "instagramUrl": "https://www.instagram.com/reel/DbNITIkMkPc/",
+    "externalUrl": "https://www.instagram.com/reel/DbNITIkMkPc/?utm_source=ig_web_copy_link&lqvp=MzRlODBiNWFlZA==&avpt=MzRlODBiNWFlZA==",
+    "coverImage": "assets/images/thumbnails/political-reel-dbnitikmkpc.jpg",
+    "fallbackCover": "radial-gradient(circle at 50% 45%, rgba(175,118,45,0.34), #110c07 78%)",
+    "synopsis": "Rhythmic vertical campaign reel for Shivsena UBT.",
+    "technicalSpecs": {
+      "camera": "Digital Vertical",
+      "aspectRatio": "9:16 Instagram Reel",
+      "grade": "Social HDR Profile",
+      "sound": "Social Loudness Master"
+    }
+  },
+  {
+    "id": "political-reel-dadf4syz-kf",
+    "title": "Shivsena UBT \u2014 Aata Palatwar Honar Reel",
+    "typeLabel": "CAMPAIGN REEL",
+    "credit": "Nikhil Ingle",
+    "tagline": "Aata Palatwar Honar \u2014 election campaign reel.",
+    "category": [
+      "political"
+    ],
+    "roles": [
+      "Campaign Editor",
+      "Reels Pacing"
+    ],
+    "client": "Shivsena UBT",
+    "year": "2024",
+    "duration": "Instagram",
+    "platform": "Instagram",
+    "instagramCode": "DaDf4syz-kf",
+    "instagramUrl": "https://www.instagram.com/reel/DaDf4syz-kf/",
+    "externalUrl": "https://www.instagram.com/reel/DaDf4syz-kf/?utm_source=ig_web_copy_link&avpt=MzRlODBiNWFlZA==",
+    "coverImage": "assets/images/thumbnails/political-reel-dadf4syz-kf.jpg",
+    "fallbackCover": "radial-gradient(circle at 50% 45%, rgba(175,118,45,0.34), #110c07 78%)",
+    "synopsis": "Hard-hitting election campaign reel cut for Instagram.",
+    "technicalSpecs": {
+      "camera": "Digital Vertical",
+      "aspectRatio": "9:16 Instagram Reel",
+      "grade": "Social HDR Profile",
+      "sound": "Social Loudness Master"
+    }
+  },
+  {
     "id": "shivsena-election-campaign-2025",
     "title": "Shiv Sena Election Campaign 2025",
     "typeLabel": "CAMPAIGN FILM",
@@ -1865,334 +2193,6 @@ const portfolioProjects = [
       "aspectRatio": "16:9 Broadcast",
       "grade": "Documentary Rec.709",
       "sound": "Broadcast Mix"
-    }
-  },
-  {
-    "id": "thackeray-song-shivshakti",
-    "title": "Thackeray Song \u2014 Paksha Aapla Thackeray Shivshakti",
-    "typeLabel": "CAMPAIGN FILM",
-    "credit": "Nikhil Ingle",
-    "featured": true,
-    "tagline": "Official Shivsena UBT | MNS campaign anthem video.",
-    "category": [
-      "political"
-    ],
-    "roles": [
-      "Campaign Editor",
-      "Music & Visuals"
-    ],
-    "client": "Shivsena UBT | MNS",
-    "year": "2026",
-    "duration": "YouTube",
-    "platform": "YouTube",
-    "youtubeId": "Z_JMtb-DT-w",
-    "externalUrl": "https://www.youtube.com/watch?v=Z_JMtb-DT-w",
-    "coverImage": "https://img.youtube.com/vi/Z_JMtb-DT-w/hqdefault.jpg",
-    "fallbackCover": "radial-gradient(circle at 50% 45%, rgba(180,120,45,0.28), #120d08 75%)",
-    "synopsis": "Political campaign anthem video for Shivsena UBT & MNS.",
-    "technicalSpecs": {
-      "camera": "Broadcast & Rally Coverage",
-      "aspectRatio": "16:9 Broadcast",
-      "grade": "Campaign Master",
-      "sound": "Stereo Master"
-    }
-  },
-  {
-    "id": "shivtirtha-shivshakti-teaser",
-    "title": "Shivtirthavar Disnar, Shivshaktichi Takad! | Teaser",
-    "typeLabel": "CAMPAIGN FILM",
-    "credit": "Nikhil Ingle",
-    "tagline": "Official Shivsena UBT | MNS Shivtirtha rally teaser.",
-    "category": [
-      "political"
-    ],
-    "roles": [
-      "Campaign Editor",
-      "Teaser Cut"
-    ],
-    "client": "Shivsena UBT | MNS",
-    "year": "2026",
-    "duration": "YouTube",
-    "platform": "YouTube",
-    "youtubeId": "rOtKr51zOPQ",
-    "externalUrl": "https://www.youtube.com/watch?v=rOtKr51zOPQ",
-    "coverImage": "https://img.youtube.com/vi/rOtKr51zOPQ/hqdefault.jpg",
-    "fallbackCover": "radial-gradient(circle at 50% 45%, rgba(180,120,45,0.28), #120d08 75%)",
-    "synopsis": "High-impact political campaign teaser for Shivsena UBT & MNS Shivtirtha event.",
-    "technicalSpecs": {
-      "camera": "Broadcast & Rally Coverage",
-      "aspectRatio": "16:9 Broadcast",
-      "grade": "Campaign Master",
-      "sound": "Stereo Master"
-    }
-  },
-  {
-    "id": "pravas-aaplya-shivsenecha-playlist",
-    "title": "Pravas Aaplya Shivsenecha \u2014 Campaign Series",
-    "typeLabel": "CAMPAIGN PLAYLIST",
-    "credit": "Nikhil Ingle",
-    "tagline": "Official Shivsena UBT video playlist documenting the party's journey.",
-    "category": [
-      "political"
-    ],
-    "roles": [
-      "Campaign Editor",
-      "Documentary Series"
-    ],
-    "client": "Shivsena UBT",
-    "year": "2024",
-    "duration": "YouTube",
-    "platform": "YouTube",
-    "youtubePlaylistId": "PL3r2Loafythvr2rCNLHzkos3yCjm8TcjY",
-    "externalUrl": "https://www.youtube.com/playlist?list=PL3r2Loafythvr2rCNLHzkos3yCjm8TcjY",
-    "coverImage": "assets/images/thumbnails/political-playlist-pl3r2loafythvr2rcnlhzkos3ycjm8tcjy.jpg",
-    "fallbackCover": "radial-gradient(circle at 50% 45%, rgba(180,120,45,0.28), #120d08 75%)",
-    "synopsis": "Complete campaign playlist chronicling Pravas Aaplya Shivsenecha.",
-    "technicalSpecs": {
-      "camera": "Broadcast & Archival Feeds",
-      "aspectRatio": "16:9 Broadcast",
-      "grade": "Campaign Master",
-      "sound": "Broadcast Stereo Mix"
-    }
-  },
-  {
-    "id": "shivsena-geet-2019",
-    "title": "Shivsena Geet 2019 \u2014 Avadhoot Gupte & Swapnil Bandodkar",
-    "typeLabel": "CAMPAIGN ANTHEM",
-    "credit": "Nikhil Ingle",
-    "tagline": "Official Shivsena 2019 campaign anthem sung by Avadhoot Gupte & Swapnil Bandodkar.",
-    "category": [
-      "political"
-    ],
-    "roles": [
-      "Campaign Editor",
-      "Music Sync"
-    ],
-    "client": "Shivsena UBT",
-    "year": "2019",
-    "duration": "YouTube",
-    "platform": "YouTube",
-    "youtubeId": "PZ-DmwYndh0",
-    "externalUrl": "https://www.youtube.com/watch?v=PZ-DmwYndh0",
-    "coverImage": "https://img.youtube.com/vi/PZ-DmwYndh0/hqdefault.jpg",
-    "fallbackCover": "radial-gradient(circle at 50% 45%, rgba(180,120,45,0.28), #120d08 75%)",
-    "synopsis": "Official 2019 Shivsena campaign anthem featuring Avadhoot Gupte and Swapnil Bandodkar.",
-    "technicalSpecs": {
-      "camera": "Broadcast & Studio Production",
-      "aspectRatio": "16:9 Broadcast",
-      "grade": "Campaign Master",
-      "sound": "Stereo Music Master"
-    }
-  },
-  {
-    "id": "political-reel-dewi7net-dy",
-    "title": "Shivsena UBT \u2014 Shivtirtha Tradition Reel",
-    "typeLabel": "CAMPAIGN REEL",
-    "credit": "Nikhil Ingle",
-    "tagline": "Shivtirtha \u2014 Parampara Vicharanchi, Parampara Nishthechi.",
-    "category": [
-      "political"
-    ],
-    "roles": [
-      "Campaign Editor",
-      "Reels Pacing"
-    ],
-    "client": "Shivsena UBT",
-    "year": "2025",
-    "duration": "Instagram",
-    "platform": "Instagram",
-    "instagramCode": "Dewi7NeT-dY",
-    "instagramUrl": "https://www.instagram.com/reel/Dewi7NeT-dY/",
-    "externalUrl": "https://www.instagram.com/reel/Dewi7NeT-dY/?utm_source=ig_web_copy_link&knvt=MzRlODBiNWFlZA==&avpt=MzRlODBiNWFlZA==",
-    "coverImage": "assets/images/thumbnails/political-reel-dewi7net-dy.jpg",
-    "fallbackCover": "radial-gradient(circle at 50% 45%, rgba(175,118,45,0.34), #110c07 78%)",
-    "synopsis": "Vertical Instagram campaign reel highlighting Shivtirtha rally heritage.",
-    "technicalSpecs": {
-      "camera": "Digital Vertical",
-      "aspectRatio": "9:16 Instagram Reel",
-      "grade": "Social HDR Profile",
-      "sound": "Social Loudness Master"
-    }
-  },
-  {
-    "id": "political-reel-dentbbeolep",
-    "title": "Shivsena UBT \u2014 Mashal Constitution Rally Reel",
-    "typeLabel": "CAMPAIGN REEL",
-    "credit": "Nikhil Ingle",
-    "featured": true,
-    "tagline": "Samvidhan Rakshanachi Dhagdhagti Mashal \u2014 campaign rally reel.",
-    "category": [
-      "political"
-    ],
-    "roles": [
-      "Campaign Editor",
-      "Reels Pacing"
-    ],
-    "client": "Shivsena UBT",
-    "year": "2025",
-    "duration": "Instagram",
-    "platform": "Instagram",
-    "instagramCode": "DentBbEolep",
-    "instagramUrl": "https://www.instagram.com/reel/DentBbEolep/",
-    "externalUrl": "https://www.instagram.com/reel/DentBbEolep/?utm_source=ig_web_copy_link&jplx=MzRlODBiNWFlZA==&avpt=MzRlODBiNWFlZA==",
-    "coverImage": "assets/images/thumbnails/political-reel-dentbbeolep.jpg",
-    "fallbackCover": "radial-gradient(circle at 50% 45%, rgba(175,118,45,0.34), #110c07 78%)",
-    "synopsis": "Political rally invitation reel edited for social campaign outreach.",
-    "technicalSpecs": {
-      "camera": "Digital Vertical",
-      "aspectRatio": "9:16 Instagram Reel",
-      "grade": "Social HDR Profile",
-      "sound": "Social Loudness Master"
-    }
-  },
-  {
-    "id": "political-reel-dee-t8jiscv",
-    "title": "Shivsena UBT \u2014 Ladanar Ani Jinknarach Reel",
-    "typeLabel": "CAMPAIGN REEL",
-    "credit": "Nikhil Ingle",
-    "tagline": "Ladanar ani Jinknarach \u2014 democracy & constitution campaign reel.",
-    "category": [
-      "political"
-    ],
-    "roles": [
-      "Campaign Editor",
-      "Reels Pacing"
-    ],
-    "client": "Shivsena UBT",
-    "year": "2025",
-    "duration": "Instagram",
-    "platform": "Instagram",
-    "instagramCode": "DeE-t8jIscv",
-    "instagramUrl": "https://www.instagram.com/reel/DeE-t8jIscv/",
-    "externalUrl": "https://www.instagram.com/reel/DeE-t8jIscv/?utm_source=ig_web_copy_link&avpt=MzRlODBiNWFlZA==",
-    "coverImage": "assets/images/thumbnails/political-reel-dee-t8jiscv.jpg",
-    "fallbackCover": "radial-gradient(circle at 50% 45%, rgba(175,118,45,0.34), #110c07 78%)",
-    "synopsis": "High-energy election outreach Instagram Reel for Shivsena UBT.",
-    "technicalSpecs": {
-      "camera": "Digital Vertical",
-      "aspectRatio": "9:16 Instagram Reel",
-      "grade": "Social HDR Profile",
-      "sound": "Social Loudness Master"
-    }
-  },
-  {
-    "id": "political-reel-deglagnvgfa",
-    "title": "Shivsena UBT \u2014 Garjana Campaign Reel",
-    "typeLabel": "CAMPAIGN REEL",
-    "credit": "Nikhil Ingle",
-    "tagline": "Garjana \u2014 voter mobilization campaign reel.",
-    "category": [
-      "political"
-    ],
-    "roles": [
-      "Campaign Editor",
-      "Reels Pacing"
-    ],
-    "client": "Shivsena UBT",
-    "year": "2025",
-    "duration": "Instagram",
-    "platform": "Instagram",
-    "instagramCode": "DeGlagNvGfa",
-    "instagramUrl": "https://www.instagram.com/reel/DeGlagNvGfa/",
-    "externalUrl": "https://www.instagram.com/reel/DeGlagNvGfa/?utm_source=ig_web_copy_link&jplx=MzRlODBiNWFlZA==&avpt=MzRlODBiNWFlZA==",
-    "coverImage": "assets/images/thumbnails/political-reel-deglagnvgfa.jpg",
-    "fallbackCover": "radial-gradient(circle at 50% 45%, rgba(175,118,45,0.34), #110c07 78%)",
-    "synopsis": "Vertical campaign reel cut for voter engagement on Instagram.",
-    "technicalSpecs": {
-      "camera": "Digital Vertical",
-      "aspectRatio": "9:16 Instagram Reel",
-      "grade": "Social HDR Profile",
-      "sound": "Social Loudness Master"
-    }
-  },
-  {
-    "id": "political-reel-dcbk5admjjo",
-    "title": "Shivsena UBT \u2014 Yuvasena Campaign Reel",
-    "typeLabel": "CAMPAIGN REEL",
-    "credit": "Nikhil Ingle",
-    "tagline": "Yuvasena campaign outreach reel.",
-    "category": [
-      "political"
-    ],
-    "roles": [
-      "Campaign Editor",
-      "Reels Pacing"
-    ],
-    "client": "Shivsena UBT",
-    "year": "2024",
-    "duration": "Instagram",
-    "platform": "Instagram",
-    "instagramCode": "DcBk5aDMJJo",
-    "instagramUrl": "https://www.instagram.com/reel/DcBk5aDMJJo/",
-    "externalUrl": "https://www.instagram.com/reel/DcBk5aDMJJo/?utm_source=ig_web_copy_link&bqrl=MzRlODBiNWFlZA==&avpt=MzRlODBiNWFlZA==",
-    "coverImage": "assets/images/thumbnails/political-reel-dcbk5admjjo.jpg",
-    "fallbackCover": "radial-gradient(circle at 50% 45%, rgba(175,118,45,0.34), #110c07 78%)",
-    "synopsis": "Social-first Yuvasena campaign reel edited for Instagram.",
-    "technicalSpecs": {
-      "camera": "Digital Vertical",
-      "aspectRatio": "9:16 Instagram Reel",
-      "grade": "Social HDR Profile",
-      "sound": "Social Loudness Master"
-    }
-  },
-  {
-    "id": "political-reel-dbnitikmkpc",
-    "title": "Shivsena UBT \u2014 Jai Ho! Campaign Reel",
-    "typeLabel": "CAMPAIGN REEL",
-    "credit": "Nikhil Ingle",
-    "tagline": "Jai Ho! \u2014 official campaign Instagram reel.",
-    "category": [
-      "political"
-    ],
-    "roles": [
-      "Campaign Editor",
-      "Reels Pacing"
-    ],
-    "client": "Shivsena UBT",
-    "year": "2024",
-    "duration": "Instagram",
-    "platform": "Instagram",
-    "instagramCode": "DbNITIkMkPc",
-    "instagramUrl": "https://www.instagram.com/reel/DbNITIkMkPc/",
-    "externalUrl": "https://www.instagram.com/reel/DbNITIkMkPc/?utm_source=ig_web_copy_link&lqvp=MzRlODBiNWFlZA==&avpt=MzRlODBiNWFlZA==",
-    "coverImage": "assets/images/thumbnails/political-reel-dbnitikmkpc.jpg",
-    "fallbackCover": "radial-gradient(circle at 50% 45%, rgba(175,118,45,0.34), #110c07 78%)",
-    "synopsis": "Rhythmic vertical campaign reel for Shivsena UBT.",
-    "technicalSpecs": {
-      "camera": "Digital Vertical",
-      "aspectRatio": "9:16 Instagram Reel",
-      "grade": "Social HDR Profile",
-      "sound": "Social Loudness Master"
-    }
-  },
-  {
-    "id": "political-reel-dadf4syz-kf",
-    "title": "Shivsena UBT \u2014 Aata Palatwar Honar Reel",
-    "typeLabel": "CAMPAIGN REEL",
-    "credit": "Nikhil Ingle",
-    "tagline": "Aata Palatwar Honar \u2014 election campaign reel.",
-    "category": [
-      "political"
-    ],
-    "roles": [
-      "Campaign Editor",
-      "Reels Pacing"
-    ],
-    "client": "Shivsena UBT",
-    "year": "2024",
-    "duration": "Instagram",
-    "platform": "Instagram",
-    "instagramCode": "DaDf4syz-kf",
-    "instagramUrl": "https://www.instagram.com/reel/DaDf4syz-kf/",
-    "externalUrl": "https://www.instagram.com/reel/DaDf4syz-kf/?utm_source=ig_web_copy_link&avpt=MzRlODBiNWFlZA==",
-    "coverImage": "assets/images/thumbnails/political-reel-dadf4syz-kf.jpg",
-    "fallbackCover": "radial-gradient(circle at 50% 45%, rgba(175,118,45,0.34), #110c07 78%)",
-    "synopsis": "Hard-hitting election campaign reel cut for Instagram.",
-    "technicalSpecs": {
-      "camera": "Digital Vertical",
-      "aspectRatio": "9:16 Instagram Reel",
-      "grade": "Social HDR Profile",
-      "sound": "Social Loudness Master"
     }
   },
   {
