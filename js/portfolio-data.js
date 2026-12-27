@@ -2019,6 +2019,7 @@ const portfolioProjects = [
     "title": "Shivsena UBT \u2014 Mashal Constitution Rally Reel",
     "typeLabel": "CAMPAIGN REEL",
     "credit": "Nikhil Ingle",
+    "featured": true,
     "tagline": "Samvidhan Rakshanachi Dhagdhagti Mashal \u2014 campaign rally reel.",
     "category": [
       "political"

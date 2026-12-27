@@ -5,7 +5,7 @@
 
 (function () {
   const DEFAULT_SITE_CONFIG = {
-    allWorkLimit: 11,
+    allWorkLimit: 12,
     sectionInitialLimit: 6,
     showreel: {
       mode: "coming_soon", // "coming_soon" | "youtube" | "video"
