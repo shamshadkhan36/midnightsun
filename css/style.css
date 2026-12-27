@@ -684,9 +684,6 @@ h1, h2, h3, h4, .font-heading {
   box-shadow: 0 12px 32px rgba(0, 0, 0, 0.75);
   transition: transform 0.45s cubic-bezier(0.16, 1, 0.3, 1), border-color 0.35s ease, box-shadow 0.35s ease;
 }
-.shoot-data-frame--poster {
-  aspect-ratio: 2 / 3;
-}
 .shoot-frame img,
 .shoot-data-frame img {
   width: 100%;
