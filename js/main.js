@@ -130,52 +130,9 @@ function initAlienaddaScrollBlurAnimations() {
     });
   }
 
-  // 2. Intro Shoot Data Strip & Statement Scrubbed Bidirectional Blur
-  const shootGallery = document.getElementById("introShootGallery");
-  const shootScrub = document.getElementById("introScrollScrub");
-  const shootTrack = document.getElementById("introShootTrack");
-  if (shootTrack && !shootTrack.dataset.cloned) {
-    const originals = Array.from(shootTrack.children);
-    originals.forEach((node) => {
-      const clone = node.cloneNode(true);
-      clone.setAttribute("aria-hidden", "true");
-      const img = clone.querySelector("img");
-      if (img) img.loading = "lazy";
-      shootTrack.appendChild(clone);
-    });
-    shootTrack.dataset.cloned = "true";
-    shootTrack.classList.add("is-looping");
-  }
-  if (shootGallery && shootScrub) {
-    gsap.fromTo(shootGallery,
-      { opacity: 0.15, y: 36, filter: "blur(10px)" },
-      {
-        opacity: 1,
-        y: 0,
-        filter: "blur(0px)",
-        ease: "power1.out",
-        scrollTrigger: {
-          trigger: "#intro",
-          start: "top 92%",
-          end: "top 45%",
-          scrub: 1,
-        }
-      }
-    );
-    gsap.fromTo(shootScrub,
-      { x: 60 },
-      {
-        x: -220,
-        ease: "none",
-        scrollTrigger: {
-          trigger: "#intro",
-          start: "top bottom",
-          end: "bottom top",
-          scrub: 1.1,
-        }
-      }
-    );
-  }
+  // 2. Horizontal Right-to-Left Marquee Strips (Intro Frames & Shoot Data)
+  initHorizontalMarquee("#intro", "introShootGallery", "introScrollScrub", "introShootTrack");
+  initHorizontalMarquee("#shootdata", "shootDataGallery", "shootDataScrub", "shootDataTrack");
 
   // Enters from bottom blur -> holds crystal clear -> exits to top blur
   const introText = document.getElementById("introStatementText");
@@ -318,6 +275,54 @@ function initAlienaddaScrollBlurAnimations() {
 }
 
 let portfolioCardTriggers = [];
+function initHorizontalMarquee(triggerSelector, galleryId, scrubId, trackId) {
+  const gallery = document.getElementById(galleryId);
+  const scrub = document.getElementById(scrubId);
+  const track = document.getElementById(trackId);
+  if (track && !track.dataset.cloned) {
+    const originals = Array.from(track.children);
+    originals.forEach((node) => {
+      const clone = node.cloneNode(true);
+      clone.setAttribute("aria-hidden", "true");
+      const img = clone.querySelector("img");
+      if (img) img.loading = "lazy";
+      track.appendChild(clone);
+    });
+    track.dataset.cloned = "true";
+    track.classList.add("is-looping");
+  }
+  if (gallery && scrub && typeof gsap !== "undefined" && typeof ScrollTrigger !== "undefined") {
+    gsap.fromTo(gallery,
+      { opacity: 0.15, y: 36, filter: "blur(10px)" },
+      {
+        opacity: 1,
+        y: 0,
+        filter: "blur(0px)",
+        ease: "power1.out",
+        scrollTrigger: {
+          trigger: triggerSelector,
+          start: "top 92%",
+          end: "top 45%",
+          scrub: 1,
+        }
+      }
+    );
+    gsap.fromTo(scrub,
+      { x: 60 },
+      {
+        x: -220,
+        ease: "none",
+        scrollTrigger: {
+          trigger: triggerSelector,
+          start: "top bottom",
+          end: "bottom top",
+          scrub: 1.1,
+        }
+      }
+    );
+  }
+}
+
 function initPortfolioCardsBlur() {
   if (typeof gsap === "undefined" || typeof ScrollTrigger === "undefined") return;
   portfolioCardTriggers.forEach(st => st.kill());
@@ -561,35 +566,7 @@ function renderPortfolio(filterCategory = "all", expandAll = false) {
     `;
   }).join("");
 
-  let shootContactSheetHtml = "";
-  if (filterCategory === "shoots") {
-    const stillCards = [];
-    filtered.forEach(proj => {
-      (proj.gallery || []).forEach((imgPath, idx) => {
-        const frameTitle = idx === 0
-          ? "MindFuck — Official Poster"
-          : `MindFuck — On-Set Still ${String(idx).padStart(2, "0")}`;
-        stillCards.push(`
-          <article class="project-card group" onclick="openProjectModal('${proj.id}', ${idx})" tabindex="0" role="button" aria-label="View ${frameTitle}">
-            <div class="img-container">
-              <img src="${encodeURI(imgPath)}" alt="${frameTitle}" loading="lazy" />
-            </div>
-            <div class="px-5 py-3.5 bg-[#141311] flex-1 flex flex-col justify-between gap-1 border-t border-white/5">
-              <div class="text-[10px] font-medium uppercase tracking-[0.16em] text-[#d4a253]">
-                SHOOT DATA &middot; FRAME ${String(idx + 1).padStart(2, "0")}
-              </div>
-              <h3 class="project-card-title text-sm group-hover:text-[#e6a73c] transition-colors">
-                ${frameTitle}
-              </h3>
-            </div>
-          </article>
-        `);
-      });
-    });
-    shootContactSheetHtml = stillCards.join("");
-  }
-
-  container.innerHTML = filterCategory === "shoots" && shootContactSheetHtml ? shootContactSheetHtml : cardsHtml;
+  container.innerHTML = cardsHtml;
 
   // Re-initialize blur scrub for newly injected cards
   setTimeout(() => {

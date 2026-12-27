@@ -649,7 +649,7 @@ h1, h2, h3, h4, .font-heading {
   will-change: filter, transform, opacity;
 }
 
-/* Intro Shoot Data Scroll Strip */
+/* Intro & Shoot Data Scroll Strips */
 .shoot-marquee-track {
   width: max-content;
 }
@@ -657,7 +657,11 @@ h1, h2, h3, h4, .font-heading {
   animation: shootMarqueeLoop 48s linear infinite;
   will-change: transform;
 }
-#introShootGallery:hover .shoot-marquee-track.is-looping {
+#shootDataTrack.is-looping {
+  animation-duration: 54s;
+}
+#introShootGallery:hover .shoot-marquee-track.is-looping,
+#shootDataGallery:hover .shoot-marquee-track.is-looping {
   animation-play-state: paused;
 }
 @keyframes shootMarqueeLoop {
@@ -668,9 +672,10 @@ h1, h2, h3, h4, .font-heading {
     transform: translate3d(-50%, 0, 0);
   }
 }
-.shoot-frame {
+.shoot-frame,
+.shoot-data-frame {
   flex: 0 0 auto;
-  height: 132px;
+  height: 175px;
   aspect-ratio: 16 / 9;
   border-radius: 0.75rem;
   overflow: hidden;
@@ -679,30 +684,38 @@ h1, h2, h3, h4, .font-heading {
   box-shadow: 0 12px 32px rgba(0, 0, 0, 0.75);
   transition: transform 0.45s cubic-bezier(0.16, 1, 0.3, 1), border-color 0.35s ease, box-shadow 0.35s ease;
 }
-.shoot-frame img {
+.shoot-data-frame--poster {
+  aspect-ratio: 2 / 3;
+}
+.shoot-frame img,
+.shoot-data-frame img {
   width: 100%;
   height: 100%;
   object-fit: cover;
   filter: contrast(1.06) brightness(0.92);
   transition: transform 0.55s cubic-bezier(0.16, 1, 0.3, 1), filter 0.4s ease;
 }
-.shoot-frame:hover {
+.shoot-frame:hover,
+.shoot-data-frame:hover {
   transform: translateY(-4px) scale(1.02);
   border-color: rgba(245, 196, 81, 0.45);
   box-shadow: 0 16px 36px rgba(0, 0, 0, 0.9), 0 0 24px rgba(245, 196, 81, 0.14);
 }
-.shoot-frame:hover img {
+.shoot-frame:hover img,
+.shoot-data-frame:hover img {
   transform: scale(1.06);
   filter: contrast(1.08) brightness(1.02);
 }
 @media (min-width: 640px) {
-  .shoot-frame {
-    height: 164px;
+  .shoot-frame,
+  .shoot-data-frame {
+    height: 225px;
   }
 }
 @media (min-width: 1024px) {
-  .shoot-frame {
-    height: 192px;
+  .shoot-frame,
+  .shoot-data-frame {
+    height: 268px;
   }
 }
 @media (prefers-reduced-motion: reduce) {

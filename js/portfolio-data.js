@@ -2199,10 +2199,7 @@ const portfolioProjects = [
     "typeLabel": "SHOOT DATA \u00b7 SHORT FILM",
     "credit": "Midnight Sun Studios",
     "tagline": "Behind-the-lens monochrome production stills and official poster from set.",
-    "category": [
-      "films",
-      "shoots"
-    ],
+    "category": [],
     "roles": [
       "Direction",
       "Cinematography",
