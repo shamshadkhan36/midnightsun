@@ -164,7 +164,6 @@ const portfolioProjects = [
     "title": "Midnight Sun Studios Reel 1",
     "typeLabel": "MIDNIGHT SUN STUDIOS REEL",
     "credit": "Midnight Sun Studios",
-    "featured": true,
     "tagline": "Vertical-first digital reel crafted for high-retention Instagram engagement.",
     "category": [
       "digital"
