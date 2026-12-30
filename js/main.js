@@ -62,7 +62,6 @@ function initHeroEntranceAnimation() {
 
   const heroLogo = document.getElementById("heroLogoImg");
   const heroGlow = document.querySelector(".hero-sun-glow") || document.querySelector(".ambient-gold-orb");
-  const scrollIndicator = document.querySelector("#home .animate-bounce");
 
   const tl = gsap.timeline();
 
@@ -88,15 +87,6 @@ function initHeroEntranceAnimation() {
       { opacity: 0, scale: 0.5 },
       { opacity: 1, scale: 1, duration: 2.5, ease: "power2.out" },
       "-=1.8"
-    );
-  }
-
-  if (scrollIndicator) {
-    tl.fromTo(
-      scrollIndicator,
-      { opacity: 0, y: -20 },
-      { opacity: 0.35, y: 0, duration: 1.2, ease: "power2.out" },
-      "-=0.8"
     );
   }
 }
@@ -230,31 +220,7 @@ function initAlienaddaScrollBlurAnimations() {
   // 6. Portfolio Cards Blur Scrub (Alienadda Projects.tsx)
   initPortfolioCardsBlur();
 
-  // 8. Color Lab Container Blur Scrub
-  const colorContainer = document.getElementById("colorComparisonContainer");
-  if (colorContainer) {
-    const tl = gsap.timeline({
-      scrollTrigger: {
-        trigger: colorContainer,
-        start: "top 90%",
-        end: "bottom 10%",
-        scrub: 1,
-      }
-    });
-
-    tl.fromTo(colorContainer,
-      { opacity: 0.2, scale: 0.94, filter: "blur(18px)" },
-      { opacity: 1, scale: 1, filter: "blur(0px)", ease: "power1.out", duration: 1 }
-    )
-    .to(colorContainer, {
-      opacity: 1, scale: 1, filter: "blur(0px)", duration: 1.5
-    })
-    .to(colorContainer, {
-      opacity: 0.2, scale: 0.94, filter: "blur(18px)", ease: "power1.in", duration: 1
-    });
-  }
-
-  // 9. Contact Section Enter The World Blur Reveal (Alienadda Contact.tsx)
+  // 7. Contact Section Enter The World Blur Reveal (Alienadda Contact.tsx)
   const contactTargets = document.querySelectorAll("#contact .glass-card");
   contactTargets.forEach((target) => {
     gsap.fromTo(target,
@@ -411,7 +377,7 @@ function initCustomCursor() {
   }
   requestAnimationFrame(renderCursor);
 
-  const hoverTargets = 'a, button, input, select, textarea, [role="button"], .project-card, .filter-btn, .comparison-container';
+  const hoverTargets = 'a, button, input, select, textarea, [role="button"], .project-card, .filter-btn';
   
   document.addEventListener("mouseover", (e) => {
     if (e.target.closest(hoverTargets)) {

@@ -159,11 +159,6 @@
       </div>
 
     </div>
-
-    <!-- Alienadda Bouncing Scroll Line -->
-    <div class="absolute bottom-8 left-1/2 -translate-x-1/2 animate-bounce opacity-25 z-10">
-      <div class="h-12 w-[1px] bg-white"></div>
-    </div>
   </section>
 
   <!-- ======================================================================== -->
@@ -587,65 +582,6 @@
   </section>
 
   <!-- ======================================================================== -->
-  <!-- 8. THE COLOR GRADING LAB (INTERACTIVE RAW vs GRADED) -->
-  <!-- ======================================================================== -->
-  <section id="colorlab" class="py-24 relative z-10 px-6 sm:px-12 bg-black border-t border-white/5">
-    <div class="max-w-7xl mx-auto space-y-12">
-      
-      <div class="text-center max-w-3xl mx-auto space-y-3 scroll-blur-target">
-        <h2 class="text-xs uppercase tracking-[0.6em] text-amber-400/80 font-mono">
-          Precision Grading
-        </h2>
-        <h3 class="text-3xl sm:text-5xl font-heading font-bold text-white tracking-tight uppercase">
-          The Color Lab
-        </h3>
-        <p class="text-white/60 text-xs sm:text-sm font-light tracking-wider">
-          Drag the interactive split handle to compare raw camera sensor data with the final Midnight Sun grade.
-        </p>
-      </div>
-
-      <!-- Scene Switchers -->
-      <div class="flex justify-center gap-3 flex-wrap">
-        <button class="filter-btn active" data-grade-scene="landscape">
-          01. Alpine Horizon (Log-C vs 35mm Master)
-        </button>
-        <button class="filter-btn" data-grade-scene="portrait">
-          02. Narrative Portrait (Flat Redcode vs Warm Curve)
-        </button>
-        <button class="filter-btn" data-grade-scene="neon">
-          03. Neo-Tokyo Night (S-Log3 vs Split Tone)
-        </button>
-      </div>
-
-      <!-- Split Container -->
-      <div id="colorComparisonContainer" class="comparison-container">
-        <div id="imgGraded" class="after-image"></div>
-        <div class="comparison-badge badge-graded font-mono">
-          Final Master Grade (ACEScc)
-        </div>
-
-        <div id="comparisonBefore" class="before-image">
-          <div id="imgRaw" class="w-[980px] h-full bg-cover bg-center"></div>
-        </div>
-        <div class="comparison-badge badge-raw font-mono">
-          Camera RAW Sensor Log
-        </div>
-
-        <div id="comparisonHandle" class="comparison-slider-handle">
-          <svg class="w-4 h-4 text-black" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
-            <path d="M8 9l-3 3 3 3m8-6l3 3-3 3"/>
-          </svg>
-        </div>
-      </div>
-
-      <div id="colorSceneSpecs" class="text-center text-xs font-mono text-white/50 max-w-2xl mx-auto p-3 rounded-lg bg-white/[0.02] border border-white/5">
-        <!-- Loaded via color-slider.js -->
-      </div>
-
-    </div>
-  </section>
-
-  <!-- ======================================================================== -->
   <!-- 9. CONTACT SCENE (ALIENADDA "ENTER THE WORLD" + RAAJ INQUIRY FORM) -->
   <!-- ======================================================================== -->
   <section id="contact" class="relative min-h-[90vh] w-full flex flex-col items-center justify-center bg-black px-6 sm:px-12 py-24 border-t border-white/5">
@@ -818,7 +754,6 @@
   <script src="js/ScrollTrigger.min.js"></script>
   <script src="js/portfolio-data.js"></script>
   <script src="js/site-config.js"></script>
-  <script src="js/color-slider.js"></script>
   <script src="js/modal.js"></script>
   <script src="js/main.js"></script>
 </body>
